@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">
+  <rect width="860" height="270" rx="12" fill="#0f172a"/>
+  <circle cx="22" cy="20" r="6" fill="#f87171"/><circle cx="42" cy="20" r="6" fill="#fbbf24"/><circle cx="62" cy="20" r="6" fill="#34d399"/>
+  <text x="24" y="62" fill="#94a3b8">$ <tspan fill="#e2e8f0">witness oversight decisions.jsonl</tspan></text>
+  <text x="24" y="94" fill="#e2e8f0" xml:space="preserve">model              decisions  reviewed  overrides  median review</text>
+  <text x="24" y="112" fill="#475569">────────────────────────────────────────────────────────────────</text>
+  <text x="24" y="132" fill="#e2e8f0" xml:space="preserve">fastlane-v1              150       85%       <tspan fill="#fbbf24">0.0%</tspan>             <tspan fill="#fbbf24">4s</tspan></text>
+  <text x="24" y="152" fill="#e2e8f0" xml:space="preserve">credit-v3                150       60%       7.8%           130s</text>
+  <text x="24" y="188" fill="#fbbf24">⚠ <tspan fill="#e2e8f0">fastlane-v1: rubber-stamp risk: median review 4s, 0 override(s) in 128 reviews</tspan></text>
+  <text x="24" y="210" fill="#fbbf24">⚠ <tspan fill="#e2e8f0">fastlane-v1: 8 adverse decision(s) with no human review</tspan></text>
+  <text x="24" y="232" fill="#fbbf24">⚠ <tspan fill="#e2e8f0">fastlane-v1: single reviewer: one person reviewed every case</tspan></text>
+</svg>
