@@ -1,0 +1,15 @@
+id,source,license,author,consent,pii
+city-skyline.jpg,https://commons.wikimedia.org/wiki/File:Skyline.jpg,CC BY-SA 4.0,J. Okafor,,
+sunset-beach.jpg,https://www.flickr.com/photos/ana/1201,CC BY-NC 2.0,Ana Ruiz,,
+market-street.jpg,https://www.flickr.com/photos/lee/88,cc-by 2.0,Lee Chen,,
+recipe-blog-post,https://tastyhome.example/blog/stew,,,,
+news-article-1142,https://dailyherald.example/2026/05/budget,All rights reserved,Daily Herald,,
+forum-thread-77,https://forum.example.org/t/77,CC BY 4.0,,,yes
+openstreetmap-tiles,https://www.openstreetmap.org,ODbL,OpenStreetMap contributors,,
+voice-clip-031,https://voices.example.org/clips/031,CC0,,no,yes
+gov-report-2025,https://data.gov/reports/2025,Public Domain,,,
+diagram-arch.png,https://commons.wikimedia.org/wiki/File:Arch.png,CC BY-ND 3.0,R. Patel,,
+lyrics-dataset,https://lyricsvault.example/dump,custom EULA,,,
+mit-code-snippets,https://github.com/example/snippets,MIT,Example Org,,
+artist-portfolio,https://www.artstation.example/maya,CC BY 4.0,Maya Ito,,
+city-skyline-dup,https://commons.wikimedia.org/wiki/File:Skyline.jpg/,CC BY-SA 4.0,J. Okafor,,

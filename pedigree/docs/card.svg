@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="180" viewBox="0 0 520 180" role="img" aria-label="Pedigree audit: 57% usable">
+<style>.t{font:13px system-ui,sans-serif;fill:#495057}.h{font:600 17px system-ui,sans-serif;fill:#212529}.n{font:700 30px system-ui,sans-serif;fill:#212529}</style>
+<rect width="520" height="180" rx="12" fill="#f8f9fa" stroke="#dee2e6"/>
+<text x="24" y="36" class="h">manifest · provenance audit</text>
+<text x="24" y="58" class="t">14 records · use=commercial · ship=model</text>
+<text x="496" y="52" class="n" text-anchor="end">57%</text>
+<text x="496" y="70" class="t" text-anchor="end">usable</text>
+<rect x="24" y="84" width="472" height="18" rx="4" fill="#e9ecef"/>
+<rect x="24.0" y="84" width="168.6" height="18" fill="#2f9e44"/><rect x="192.6" y="84" width="101.1" height="18" fill="#e8a317"/><rect x="293.7" y="84" width="202.3" height="18" fill="#d6336c"/>
+<circle cx="32" cy="128" r="5" fill="#2f9e44"/><text x="42" y="132" class="t">5 pass</text><circle cx="152" cy="128" r="5" fill="#e8a317"/><text x="162" y="132" class="t">3 warn</text><circle cx="272" cy="128" r="5" fill="#d6336c"/><text x="282" y="132" class="t">6 block</text>
+<text x="24" y="160" class="t">personal-data ×2 · non-commercial ×1 · no-license ×1</text>
+</svg>

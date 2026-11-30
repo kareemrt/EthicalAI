@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pedigree"
+version = "0.1.0"
+description = "Audit the licenses, consent and opt-outs behind AI training data."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+pedigree = "pedigree.cli:main"
+
+[tool.setuptools]
+packages = ["pedigree"]

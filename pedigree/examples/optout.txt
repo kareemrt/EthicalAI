@@ -1,0 +1,3 @@
+# Domains whose owners opted out of AI training
+# (from robots.txt, ai.txt, TDM-Reservation headers, or direct requests)
+artstation.example
