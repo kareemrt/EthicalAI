@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 194" width="720" height="194" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Impact ratios by gender">
+<rect width="720" height="194" rx="12" fill="#ffffff" stroke="#d9dee4"/>
+<text x="20" y="28" font-size="15" font-weight="600" fill="#1f2933">Impact ratio by gender</text>
+<text x="20" y="44" font-size="11" fill="#6b7785">Selection rate ÷ rate of reference group (Male). Below 0.80 fails the four-fifths rule.</text>
+<line x1="210.0" y1="66" x2="210.0" y2="164" stroke="#d9dee4" stroke-width="1"/>
+<text x="210.0" y="180" font-size="10" fill="#6b7785" text-anchor="middle">0.00</text>
+<line x1="294.0" y1="66" x2="294.0" y2="164" stroke="#d9dee4" stroke-width="1"/>
+<text x="294.0" y="180" font-size="10" fill="#6b7785" text-anchor="middle">0.25</text>
+<line x1="378.0" y1="66" x2="378.0" y2="164" stroke="#d9dee4" stroke-width="1"/>
+<text x="378.0" y="180" font-size="10" fill="#6b7785" text-anchor="middle">0.50</text>
+<line x1="462.0" y1="66" x2="462.0" y2="164" stroke="#d9dee4" stroke-width="1"/>
+<text x="462.0" y="180" font-size="10" fill="#6b7785" text-anchor="middle">0.75</text>
+<line x1="546.0" y1="66" x2="546.0" y2="164" stroke="#d9dee4" stroke-width="1"/>
+<text x="546.0" y="180" font-size="10" fill="#6b7785" text-anchor="middle">1.00</text>
+<text x="200" y="88" font-size="12" fill="#1f2933" text-anchor="end">Male</text>
+<rect x="210" y="76" width="336.0" height="17" rx="4" fill="#2a9d8f" fill-opacity="1"/>
+<text x="556" y="88" font-size="12" fill="#1f2933"><tspan font-weight="600">1.000</tspan><tspan fill="#6b7785">  41.8%</tspan></text>
+<text x="200" y="118" font-size="12" fill="#1f2933" text-anchor="end">Female</text>
+<rect x="210" y="106" width="278.9" height="17" rx="4" fill="#2a9d8f" fill-opacity="1"/>
+<text x="556" y="118" font-size="12" fill="#1f2933"><tspan font-weight="600">0.830</tspan><tspan fill="#6b7785">  34.7%</tspan></text>
+<text x="200" y="148" font-size="12" fill="#1f2933" text-anchor="end">Non-binary</text>
+<rect x="210" y="136" width="273.5" height="17" rx="4" fill="#2a9d8f" fill-opacity="1"/>
+<text x="556" y="148" font-size="12" fill="#1f2933"><tspan font-weight="600">0.814</tspan><tspan fill="#6b7785">  34.0%</tspan></text>
+<line x1="478.8" y1="62" x2="478.8" y2="164" stroke="#d1495b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="482.8" y="60" font-size="10" fill="#d1495b">4/5 rule</text>
+</svg>

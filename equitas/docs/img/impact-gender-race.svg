@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 554" width="720" height="554" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Impact ratios by gender × race">
+<rect width="720" height="554" rx="12" fill="#ffffff" stroke="#d9dee4"/>
+<text x="20" y="28" font-size="15" font-weight="600" fill="#1f2933">Impact ratio by gender × race</text>
+<text x="20" y="44" font-size="11" fill="#6b7785">Selection rate ÷ rate of reference group (Male · Asian). Below 0.80 fails the four-fifths rule.</text>
+<line x1="210.0" y1="66" x2="210.0" y2="524" stroke="#d9dee4" stroke-width="1"/>
+<text x="210.0" y="540" font-size="10" fill="#6b7785" text-anchor="middle">0.00</text>
+<line x1="294.0" y1="66" x2="294.0" y2="524" stroke="#d9dee4" stroke-width="1"/>
+<text x="294.0" y="540" font-size="10" fill="#6b7785" text-anchor="middle">0.25</text>
+<line x1="378.0" y1="66" x2="378.0" y2="524" stroke="#d9dee4" stroke-width="1"/>
+<text x="378.0" y="540" font-size="10" fill="#6b7785" text-anchor="middle">0.50</text>
+<line x1="462.0" y1="66" x2="462.0" y2="524" stroke="#d9dee4" stroke-width="1"/>
+<text x="462.0" y="540" font-size="10" fill="#6b7785" text-anchor="middle">0.75</text>
+<line x1="546.0" y1="66" x2="546.0" y2="524" stroke="#d9dee4" stroke-width="1"/>
+<text x="546.0" y="540" font-size="10" fill="#6b7785" text-anchor="middle">1.00</text>
+<text x="200" y="88" font-size="12" fill="#1f2933" text-anchor="end">Non-binary · Asian</text>
+<rect x="210" y="76" width="336.0" height="17" rx="4" fill="#2a9d8f" fill-opacity="0.45"/>
+<text x="556" y="88" font-size="12" fill="#1f2933"><tspan font-weight="600">2.086</tspan><tspan fill="#6b7785">  100.0% · small n</tspan></text>
+<text x="200" y="118" font-size="12" fill="#1f2933" text-anchor="end">Male · Asian</text>
+<rect x="210" y="106" width="336.0" height="17" rx="4" fill="#2a9d8f" fill-opacity="1"/>
+<text x="556" y="118" font-size="12" fill="#1f2933"><tspan font-weight="600">1.000</tspan><tspan fill="#6b7785">  47.9%</tspan></text>
+<text x="200" y="148" font-size="12" fill="#1f2933" text-anchor="end">Male · White</text>
+<rect x="210" y="136" width="326.1" height="17" rx="4" fill="#2a9d8f" fill-opacity="1"/>
+<text x="556" y="148" font-size="12" fill="#1f2933"><tspan font-weight="600">0.971</tspan><tspan fill="#6b7785">  46.5%</tspan></text>
+<text x="200" y="178" font-size="12" fill="#1f2933" text-anchor="end">Non-binary · Hispanic</text>
+<rect x="210" y="166" width="306.6" height="17" rx="4" fill="#2a9d8f" fill-opacity="0.45"/>
+<text x="556" y="178" font-size="12" fill="#1f2933"><tspan font-weight="600">0.913</tspan><tspan fill="#6b7785">  43.8% · small n</tspan></text>
+<text x="200" y="208" font-size="12" fill="#1f2933" text-anchor="end">Male · (unknown)</text>
+<rect x="210" y="196" width="275.3" height="17" rx="4" fill="#2a9d8f" fill-opacity="0.45"/>
+<text x="556" y="208" font-size="12" fill="#1f2933"><tspan font-weight="600">0.819</tspan><tspan fill="#6b7785">  39.3% · small n</tspan></text>
+<text x="200" y="238" font-size="12" fill="#1f2933" text-anchor="end">Female · Asian</text>
+<rect x="210" y="226" width="272.8" height="17" rx="4" fill="#2a9d8f" fill-opacity="1"/>
+<text x="556" y="238" font-size="12" fill="#1f2933"><tspan font-weight="600">0.812</tspan><tspan fill="#6b7785">  38.9%</tspan></text>
+<text x="200" y="268" font-size="12" fill="#1f2933" text-anchor="end">Female · White</text>
+<rect x="210" y="256" width="267.4" height="17" rx="4" fill="#d1495b" fill-opacity="1"/>
+<text x="556" y="268" font-size="12" fill="#1f2933"><tspan font-weight="600">0.796</tspan><tspan fill="#6b7785">  38.2%</tspan></text>
+<text x="200" y="298" font-size="12" fill="#1f2933" text-anchor="end">Female · (unknown)</text>
+<rect x="210" y="286" width="259.6" height="17" rx="4" fill="#e9a23b" fill-opacity="0.45"/>
+<text x="556" y="298" font-size="12" fill="#1f2933"><tspan font-weight="600">0.772</tspan><tspan fill="#6b7785">  37.0% · small n</tspan></text>
+<text x="200" y="328" font-size="12" fill="#1f2933" text-anchor="end">Male · Black</text>
+<rect x="210" y="316" width="240.0" height="17" rx="4" fill="#d1495b" fill-opacity="1"/>
+<text x="556" y="328" font-size="12" fill="#1f2933"><tspan font-weight="600">0.714</tspan><tspan fill="#6b7785">  34.3%</tspan></text>
+<text x="200" y="358" font-size="12" fill="#1f2933" text-anchor="end">Male · Hispanic</text>
+<rect x="210" y="346" width="236.7" height="17" rx="4" fill="#d1495b" fill-opacity="1"/>
+<text x="556" y="358" font-size="12" fill="#1f2933"><tspan font-weight="600">0.704</tspan><tspan fill="#6b7785">  33.8%</tspan></text>
+<text x="200" y="388" font-size="12" fill="#1f2933" text-anchor="end">Non-binary · (unknown)</text>
+<rect x="210" y="376" width="233.6" height="17" rx="4" fill="#e9a23b" fill-opacity="0.45"/>
+<text x="556" y="388" font-size="12" fill="#1f2933"><tspan font-weight="600">0.695</tspan><tspan fill="#6b7785">  33.3% · small n</tspan></text>
+<text x="200" y="418" font-size="12" fill="#1f2933" text-anchor="end">Non-binary · White</text>
+<rect x="210" y="406" width="224.3" height="17" rx="4" fill="#e9a23b" fill-opacity="0.45"/>
+<text x="556" y="418" font-size="12" fill="#1f2933"><tspan font-weight="600">0.667</tspan><tspan fill="#6b7785">  32.0% · small n</tspan></text>
+<text x="200" y="448" font-size="12" fill="#1f2933" text-anchor="end">Female · Hispanic</text>
+<rect x="210" y="436" width="205.3" height="17" rx="4" fill="#d1495b" fill-opacity="1"/>
+<text x="556" y="448" font-size="12" fill="#1f2933"><tspan font-weight="600">0.611</tspan><tspan fill="#6b7785">  29.3%</tspan></text>
+<text x="200" y="478" font-size="12" fill="#1f2933" text-anchor="end">Female · Black</text>
+<rect x="210" y="466" width="187.7" height="17" rx="4" fill="#d1495b" fill-opacity="1"/>
+<text x="556" y="478" font-size="12" fill="#1f2933"><tspan font-weight="600">0.559</tspan><tspan fill="#6b7785">  26.8%</tspan></text>
+<text x="200" y="508" font-size="12" fill="#1f2933" text-anchor="end">Non-binary · Black</text>
+<rect x="210" y="496" width="182.8" height="17" rx="4" fill="#e9a23b" fill-opacity="0.45"/>
+<text x="556" y="508" font-size="12" fill="#1f2933"><tspan font-weight="600">0.544</tspan><tspan fill="#6b7785">  26.1% · small n</tspan></text>
+<line x1="478.8" y1="62" x2="478.8" y2="524" stroke="#d1495b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="482.8" y="60" font-size="10" fill="#d1495b">4/5 rule</text>
+</svg>
