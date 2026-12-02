@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Bias Audit Report</title>
+<style>
+body{font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;max-width:760px;margin:2rem auto;padding:0 16px;color:#1f2328;background:#f6f8fa}
+section{background:#fff;border:1px solid #d0d7de;border-radius:10px;padding:1rem 1.25rem;margin:1.25rem 0}
+svg{width:100%;height:auto} table{width:100%;border-collapse:collapse;margin-top:.75rem;font-size:14px}
+th,td{text-align:left;padding:.35rem .5rem;border-bottom:1px solid #eaeef2}
+.verdict{background:#fff;border-left:4px solid #0969da;padding:.75rem 1rem;border-radius:6px}
+.pill{padding:.1rem .5rem;border-radius:99px;color:#fff;font-size:12px}
+.ok{background:#2f9e6e} .watch{background:#e0a100} .adverse{background:#d6453d}
+.note,footer{color:#57606a;font-size:13px}
+</style></head><body>
+<h1>Bias Audit Report</h1><p class=note>examples/hiring.csv</p><p class=verdict>Adverse impact detected in 3 of 3 attribute(s). Most affected: Female · Hispanic (impact ratio 0.47).</p>
+<section><h2>sex</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 136" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" role="img" aria-label="Impact ratios by sex">
+<rect width="640" height="136" fill="#ffffff" rx="8"/>
+<text x="16" y="21" font-size="14" font-weight="600" fill="#1f2328">Impact ratio by sex</text>
+<text x="162" y="49" text-anchor="end" fill="#1f2328">Nonbinary</text>
+<rect x="170" y="38" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="38" width="414.0" height="16" fill="#2f9e6e" rx="3"><title>Nonbinary: 1.08 (13/39 selected)</title></rect>
+<text x="590.0" y="50" fill="#57606a">1.08</text>
+<text x="162" y="75" text-anchor="end" fill="#1f2328">Male</text>
+<rect x="170" y="64" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="64" width="414.0" height="16" fill="#2f9e6e" rx="3"><title>Male: 1.00 (361/1171 selected)</title></rect>
+<text x="590.0" y="76" fill="#57606a">1.00</text>
+<text x="162" y="101" text-anchor="end" fill="#1f2328">Female</text>
+<rect x="170" y="90" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="90" width="284.4" height="16" fill="#d6453d" rx="3"><title>Female: 0.69 (252/1190 selected)</title></rect>
+<text x="460.4" y="102" fill="#57606a">0.69</text>
+<line x1="501.2" x2="501.2" y1="30" y2="118" stroke="#1f2328" stroke-dasharray="4 3"/>
+<text x="501.2" y="130" text-anchor="middle" fill="#57606a">four-fifths line (0.8)</text>
+</svg><table><tr><th>Group</th><th>N</th><th>Rate</th><th>Impact ratio</th><th>p</th><th>Status</th></tr><tr><td>Nonbinary</td><td>39</td><td>33.3%</td><td>1.08</td><td>0.739</td><td><span class="pill ok">ok</span></td></tr><tr><td>Male</td><td>1171</td><td>30.8%</td><td>1.00</td><td>ref</td><td><span class="pill ok">ok</span></td></tr><tr><td>Female</td><td>1190</td><td>21.2%</td><td>0.69</td><td><0.001</td><td><span class="pill adverse">adverse</span></td></tr></table><p class=note>Excluded from baseline (&lt;2% of data or unknown): Nonbinary</p></section><section><h2>race</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 188" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" role="img" aria-label="Impact ratios by race">
+<rect width="640" height="188" fill="#ffffff" rx="8"/>
+<text x="16" y="21" font-size="14" font-weight="600" fill="#1f2328">Impact ratio by race</text>
+<text x="162" y="49" text-anchor="end" fill="#1f2328">White</text>
+<rect x="170" y="38" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="38" width="414.0" height="16" fill="#2f9e6e" rx="3"><title>White: 1.00 (316/1068 selected)</title></rect>
+<text x="590.0" y="50" fill="#57606a">1.00</text>
+<text x="162" y="75" text-anchor="end" fill="#1f2328">Asian</text>
+<rect x="170" y="64" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="64" width="366.7" height="16" fill="#2f9e6e" rx="3"><title>Asian: 0.89 (92/351 selected)</title></rect>
+<text x="542.7" y="76" fill="#57606a">0.89</text>
+<text x="162" y="101" text-anchor="end" fill="#1f2328">Hispanic</text>
+<rect x="170" y="90" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="90" width="349.8" height="16" fill="#2f9e6e" rx="3"><title>Hispanic: 0.84 (120/480 selected)</title></rect>
+<text x="525.8" y="102" fill="#57606a">0.84</text>
+<text x="162" y="127" text-anchor="end" fill="#1f2328">(unknown)</text>
+<rect x="170" y="116" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="116" width="276.2" height="16" fill="#e0a100" rx="3"><title>(unknown): 0.67 (15/76 selected)</title></rect>
+<text x="452.2" y="128" fill="#57606a">0.67</text>
+<text x="162" y="153" text-anchor="end" fill="#1f2328">Black</text>
+<rect x="170" y="142" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="142" width="273.3" height="16" fill="#d6453d" rx="3"><title>Black: 0.66 (83/425 selected)</title></rect>
+<text x="449.3" y="154" fill="#57606a">0.66</text>
+<line x1="501.2" x2="501.2" y1="30" y2="170" stroke="#1f2328" stroke-dasharray="4 3"/>
+<text x="501.2" y="182" text-anchor="middle" fill="#57606a">four-fifths line (0.8)</text>
+</svg><table><tr><th>Group</th><th>N</th><th>Rate</th><th>Impact ratio</th><th>p</th><th>Status</th></tr><tr><td>White</td><td>1068</td><td>29.6%</td><td>1.00</td><td>ref</td><td><span class="pill ok">ok</span></td></tr><tr><td>Asian</td><td>351</td><td>26.2%</td><td>0.89</td><td>0.225</td><td><span class="pill ok">ok</span></td></tr><tr><td>Hispanic</td><td>480</td><td>25.0%</td><td>0.84</td><td>0.063</td><td><span class="pill ok">ok</span></td></tr><tr><td>(unknown)</td><td>76</td><td>19.7%</td><td>0.67</td><td>0.067</td><td><span class="pill watch">watch</span></td></tr><tr><td>Black</td><td>425</td><td>19.5%</td><td>0.66</td><td><0.001</td><td><span class="pill adverse">adverse</span></td></tr></table><p class=note>Excluded from baseline (&lt;2% of data or unknown): (unknown)</p></section><section><h2>sex × race</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 448" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" role="img" aria-label="Impact ratios by sex × race">
+<rect width="640" height="448" fill="#ffffff" rx="8"/>
+<text x="16" y="21" font-size="14" font-weight="600" fill="#1f2328">Impact ratio by sex × race</text>
+<text x="162" y="49" text-anchor="end" fill="#1f2328">Nonbinary · Black</text>
+<rect x="170" y="38" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="38" width="414.0" height="16" fill="#2f9e6e" rx="3"><title>Nonbinary · Black: 1.49 (1/2 selected)</title></rect>
+<text x="590.0" y="50" fill="#57606a">1.49</text>
+<text x="162" y="75" text-anchor="end" fill="#1f2328">Nonbinary · White</text>
+<rect x="170" y="64" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="64" width="414.0" height="16" fill="#2f9e6e" rx="3"><title>Nonbinary · White: 1.05 (6/17 selected)</title></rect>
+<text x="590.0" y="76" fill="#57606a">1.05</text>
+<text x="162" y="101" text-anchor="end" fill="#1f2328">Male · Hispanic</text>
+<rect x="170" y="90" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="90" width="414.0" height="16" fill="#2f9e6e" rx="3"><title>Male · Hispanic: 1.00 (80/239 selected)</title></rect>
+<text x="590.0" y="102" fill="#57606a">1.00</text>
+<text x="162" y="127" text-anchor="end" fill="#1f2328">Nonbinary · Asian</text>
+<rect x="170" y="116" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="116" width="412.3" height="16" fill="#2f9e6e" rx="3"><title>Nonbinary · Asian: 1.00 (2/6 selected)</title></rect>
+<text x="588.3" y="128" fill="#57606a">1.00</text>
+<text x="162" y="153" text-anchor="end" fill="#1f2328">Male · White</text>
+<rect x="170" y="142" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="142" width="402.9" height="16" fill="#2f9e6e" rx="3"><title>Male · White: 0.97 (171/525 selected)</title></rect>
+<text x="578.9" y="154" fill="#57606a">0.97</text>
+<text x="162" y="179" text-anchor="end" fill="#1f2328">Male · Asian</text>
+<rect x="170" y="168" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="168" width="380.6" height="16" fill="#2f9e6e" rx="3"><title>Male · Asian: 0.92 (56/182 selected)</title></rect>
+<text x="556.6" y="180" fill="#57606a">0.92</text>
+<text x="162" y="205" text-anchor="end" fill="#1f2328">Nonbinary · Hispanic</text>
+<rect x="170" y="194" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="194" width="380.6" height="16" fill="#2f9e6e" rx="3"><title>Nonbinary · Hispanic: 0.92 (4/13 selected)</title></rect>
+<text x="556.6" y="206" fill="#57606a">0.92</text>
+<text x="162" y="231" text-anchor="end" fill="#1f2328">Male · (unknown)</text>
+<rect x="170" y="220" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="220" width="343.6" height="16" fill="#2f9e6e" rx="3"><title>Male · (unknown): 0.83 (10/36 selected)</title></rect>
+<text x="519.6" y="232" fill="#57606a">0.83</text>
+<text x="162" y="257" text-anchor="end" fill="#1f2328">Female · White</text>
+<rect x="170" y="246" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="246" width="326.8" height="16" fill="#d6453d" rx="3"><title>Female · White: 0.79 (139/526 selected)</title></rect>
+<text x="502.8" y="258" fill="#57606a">0.79</text>
+<text x="162" y="283" text-anchor="end" fill="#1f2328">Male · Black</text>
+<rect x="170" y="272" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="272" width="287.9" height="16" fill="#d6453d" rx="3"><title>Male · Black: 0.70 (44/189 selected)</title></rect>
+<text x="463.9" y="284" fill="#57606a">0.70</text>
+<text x="162" y="309" text-anchor="end" fill="#1f2328">Female · Asian</text>
+<rect x="170" y="298" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="298" width="258.0" height="16" fill="#d6453d" rx="3"><title>Female · Asian: 0.62 (34/163 selected)</title></rect>
+<text x="434.0" y="310" fill="#57606a">0.62</text>
+<text x="162" y="335" text-anchor="end" fill="#1f2328">Female · Black</text>
+<rect x="170" y="324" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="324" width="200.9" height="16" fill="#d6453d" rx="3"><title>Female · Black: 0.49 (38/234 selected)</title></rect>
+<text x="376.9" y="336" fill="#57606a">0.49</text>
+<text x="162" y="361" text-anchor="end" fill="#1f2328">Female · Hispanic</text>
+<rect x="170" y="350" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="350" width="195.3" height="16" fill="#d6453d" rx="3"><title>Female · Hispanic: 0.47 (36/228 selected)</title></rect>
+<text x="371.3" y="362" fill="#57606a">0.47</text>
+<text x="162" y="387" text-anchor="end" fill="#1f2328">Female · (unknown)</text>
+<rect x="170" y="376" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="376" width="158.6" height="16" fill="#e0a100" rx="3"><title>Female · (unknown): 0.38 (5/39 selected)</title></rect>
+<text x="334.6" y="388" fill="#57606a">0.38</text>
+<text x="162" y="413" text-anchor="end" fill="#1f2328">Nonbinary · (unknown)</text>
+<rect x="170" y="402" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="402" width="0.0" height="16" fill="#e0a100" rx="3"><title>Nonbinary · (unknown): 0.00 (0/1 selected)</title></rect>
+<text x="176.0" y="414" fill="#57606a">0.00</text>
+<line x1="501.2" x2="501.2" y1="30" y2="430" stroke="#1f2328" stroke-dasharray="4 3"/>
+<text x="501.2" y="442" text-anchor="middle" fill="#57606a">four-fifths line (0.8)</text>
+</svg><table><tr><th>Group</th><th>N</th><th>Rate</th><th>Impact ratio</th><th>p</th><th>Status</th></tr><tr><td>Nonbinary · Black</td><td>2</td><td>50.0%</td><td>1.49</td><td>0.622</td><td><span class="pill ok">ok</span></td></tr><tr><td>Nonbinary · White</td><td>17</td><td>35.3%</td><td>1.05</td><td>0.878</td><td><span class="pill ok">ok</span></td></tr><tr><td>Male · Hispanic</td><td>239</td><td>33.5%</td><td>1.00</td><td>ref</td><td><span class="pill ok">ok</span></td></tr><tr><td>Nonbinary · Asian</td><td>6</td><td>33.3%</td><td>1.00</td><td>0.994</td><td><span class="pill ok">ok</span></td></tr><tr><td>Male · White</td><td>525</td><td>32.6%</td><td>0.97</td><td>0.806</td><td><span class="pill ok">ok</span></td></tr><tr><td>Male · Asian</td><td>182</td><td>30.8%</td><td>0.92</td><td>0.557</td><td><span class="pill ok">ok</span></td></tr><tr><td>Nonbinary · Hispanic</td><td>13</td><td>30.8%</td><td>0.92</td><td>0.840</td><td><span class="pill ok">ok</span></td></tr><tr><td>Male · (unknown)</td><td>36</td><td>27.8%</td><td>0.83</td><td>0.497</td><td><span class="pill ok">ok</span></td></tr><tr><td>Female · White</td><td>526</td><td>26.4%</td><td>0.79</td><td>0.046</td><td><span class="pill adverse">adverse</span></td></tr><tr><td>Male · Black</td><td>189</td><td>23.3%</td><td>0.70</td><td>0.021</td><td><span class="pill adverse">adverse</span></td></tr><tr><td>Female · Asian</td><td>163</td><td>20.9%</td><td>0.62</td><td>0.006</td><td><span class="pill adverse">adverse</span></td></tr><tr><td>Female · Black</td><td>234</td><td>16.2%</td><td>0.49</td><td><0.001</td><td><span class="pill adverse">adverse</span></td></tr><tr><td>Female · Hispanic</td><td>228</td><td>15.8%</td><td>0.47</td><td><0.001</td><td><span class="pill adverse">adverse</span></td></tr><tr><td>Female · (unknown)</td><td>39</td><td>12.8%</td><td>0.38</td><td>0.009</td><td><span class="pill watch">watch</span></td></tr><tr><td>Nonbinary · (unknown)</td><td>1</td><td>0.0%</td><td>0.00</td><td>0.479</td><td><span class="pill watch">watch</span></td></tr></table><p class=note>Excluded from baseline (&lt;2% of data or unknown): Female · (unknown), Male · (unknown), Nonbinary · (unknown), Nonbinary · Asian, Nonbinary · Black, Nonbinary · Hispanic, Nonbinary · White</p></section>
+<footer>Impact ratio = group selection rate ÷ highest group's rate. Below 0.8 fails the four-fifths rule;
+“adverse” also requires p &lt; 0.05. Screening aid, not a legal determination.</footer>
+</body></html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 136" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" role="img" aria-label="Impact ratios by sex">
+<rect width="640" height="136" fill="#ffffff" rx="8"/>
+<text x="16" y="21" font-size="14" font-weight="600" fill="#1f2328">Impact ratio by sex</text>
+<text x="162" y="49" text-anchor="end" fill="#1f2328">Nonbinary</text>
+<rect x="170" y="38" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="38" width="414.0" height="16" fill="#2f9e6e" rx="3"><title>Nonbinary: 1.08 (13/39 selected)</title></rect>
+<text x="590.0" y="50" fill="#57606a">1.08</text>
+<text x="162" y="75" text-anchor="end" fill="#1f2328">Male</text>
+<rect x="170" y="64" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="64" width="414.0" height="16" fill="#2f9e6e" rx="3"><title>Male: 1.00 (361/1171 selected)</title></rect>
+<text x="590.0" y="76" fill="#57606a">1.00</text>
+<text x="162" y="101" text-anchor="end" fill="#1f2328">Female</text>
+<rect x="170" y="90" width="414" height="16" fill="#eef0f2" rx="3"/>
+<rect x="170" y="90" width="284.4" height="16" fill="#d6453d" rx="3"><title>Female: 0.69 (252/1190 selected)</title></rect>
+<text x="460.4" y="102" fill="#57606a">0.69</text>
+<line x1="501.2" x2="501.2" y1="30" y2="118" stroke="#1f2328" stroke-dasharray="4 3"/>
+<text x="501.2" y="130" text-anchor="middle" fill="#57606a">four-fifths line (0.8)</text>
+</svg>
