@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fineprint"
+version = "1.0.0"
+description = "Explainable, offline scanner for Terms of Service and privacy policies, with a diff mode that catches quiet AI-training clauses."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+keywords = ["privacy", "terms of service", "AI ethics", "consent", "policy"]
+
+[project.scripts]
+fineprint = "fineprint.cli:main"
+
+[tool.setuptools]
+packages = ["fineprint"]

@@ -1,0 +1,26 @@
+# Copy to .github/workflows/watch-terms.yml in any repo to get a weekly alert
+# when a vendor quietly adds risky clauses to its Terms of Service.
+name: watch-terms
+on:
+  schedule: [{ cron: "0 8 * * 1" }]   # Mondays 08:00 UTC
+  workflow_dispatch:
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    env:
+      TERMS_URL: https://example.com/terms   # ← the policy you depend on
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "git+https://github.com/kareemrt/EthicalAI@claude/elegant-meitner-9hecpa#subdirectory=fineprint"
+      - name: Fetch current terms
+        run: mkdir -p terms && curl -sL "$TERMS_URL" -o terms/new.html && { [ -f terms/last.html ] || cp terms/new.html terms/last.html; }  # first run = baseline
+      - name: Diff against last snapshot (fails on new high-severity risks)
+        run: fineprint diff terms/last.html terms/new.html -f md -o "$GITHUB_STEP_SUMMARY" --fail-on high
+      - name: Save snapshot
+        if: always()
+        run: |
+          mv terms/new.html terms/last.html
+          git config user.name terms-bot && git config user.email terms-bot@users.noreply.github.com
+          git add terms && git commit -m "Snapshot terms" && git push || true
