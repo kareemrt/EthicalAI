@@ -1,0 +1,182 @@
+{
+  "source": "hiring.csv",
+  "outcome": "advanced",
+  "mode": "binary",
+  "rows": 2400,
+  "dropped": 0,
+  "threshold": 0.8,
+  "alpha": 0.05,
+  "min_share": 0.02,
+  "cutoff": null,
+  "audits": [
+    {
+      "attribute": "sex",
+      "groups": [
+        {
+          "name": "Male",
+          "total": 1231,
+          "selected": 417,
+          "share": 0.5129166666666667,
+          "rate": 0.338748984565394,
+          "ci": [
+            0.3128477742435247,
+            0.365653500737817
+          ],
+          "impact_ratio": 1.0,
+          "p_value": null,
+          "status": "reference",
+          "note": ""
+        },
+        {
+          "name": "Female",
+          "total": 1144,
+          "selected": 296,
+          "share": 0.4766666666666667,
+          "rate": 0.25874125874125875,
+          "ci": [
+            0.23420014442491516,
+            0.2848972641373813
+          ],
+          "impact_ratio": 0.7638141235263538,
+          "p_value": 2.4929193858101753e-05,
+          "status": "adverse",
+          "note": ""
+        },
+        {
+          "name": "Non-binary",
+          "total": 25,
+          "selected": 8,
+          "share": 0.010416666666666666,
+          "rate": 0.32,
+          "ci": [
+            0.17204987516891143,
+            0.5159008626542329
+          ],
+          "impact_ratio": null,
+          "p_value": null,
+          "status": "excluded",
+          "note": "under 2% of sample"
+        }
+      ],
+      "reference": "Male"
+    },
+    {
+      "attribute": "race",
+      "groups": [
+        {
+          "name": "Asian",
+          "total": 292,
+          "selected": 95,
+          "share": 0.12166666666666667,
+          "rate": 0.3253424657534247,
+          "ci": [
+            0.274174930346204,
+            0.3810459716499994
+          ],
+          "impact_ratio": 1.0,
+          "p_value": null,
+          "status": "reference",
+          "note": ""
+        },
+        {
+          "name": "White",
+          "total": 1259,
+          "selected": 405,
+          "share": 0.5245833333333333,
+          "rate": 0.3216838760921366,
+          "ci": [
+            0.29645666494489115,
+            0.3479959726622323
+          ],
+          "impact_ratio": 0.988754650725304,
+          "p_value": 0.9446109933785034,
+          "status": "pass",
+          "note": ""
+        },
+        {
+          "name": "Hispanic",
+          "total": 417,
+          "selected": 125,
+          "share": 0.17375,
+          "rate": 0.2997601918465228,
+          "ci": [
+            0.25777682771080934,
+            0.3453992841564586
+          ],
+          "impact_ratio": 0.9213681686229963,
+          "p_value": 0.5094720734694794,
+          "status": "pass",
+          "note": ""
+        },
+        {
+          "name": "Black",
+          "total": 361,
+          "selected": 70,
+          "share": 0.15041666666666667,
+          "rate": 0.19390581717451524,
+          "ci": [
+            0.1564322056534977,
+            0.23782546671719684
+          ],
+          "impact_ratio": 0.59600524857851,
+          "p_value": 0.0001389838999579349,
+          "status": "adverse",
+          "note": ""
+        },
+        {
+          "name": "(unknown)",
+          "total": 71,
+          "selected": 26,
+          "share": 0.029583333333333333,
+          "rate": 0.36619718309859156,
+          "ci": [
+            0.2637005388157354,
+            0.4824299554548308
+          ],
+          "impact_ratio": null,
+          "p_value": null,
+          "status": "excluded",
+          "note": "category unknown"
+        }
+      ],
+      "reference": "Asian"
+    },
+    {
+      "attribute": "age_band",
+      "groups": [
+        {
+          "name": "Under 40",
+          "total": 1614,
+          "selected": 566,
+          "share": 0.6725,
+          "rate": 0.3506815365551425,
+          "ci": [
+            0.3277806929123169,
+            0.37429150006380646
+          ],
+          "impact_ratio": 1.0,
+          "p_value": null,
+          "status": "reference",
+          "note": ""
+        },
+        {
+          "name": "40 and over",
+          "total": 786,
+          "selected": 155,
+          "share": 0.3275,
+          "rate": 0.19720101781170485,
+          "ci": [
+            0.1708859145545928,
+            0.22646160423904893
+          ],
+          "impact_ratio": 0.562336471286381,
+          "p_value": 3.880190226203985e-15,
+          "status": "adverse",
+          "note": ""
+        }
+      ],
+      "reference": "Under 40"
+    }
+  ],
+  "summary": "3 groups show statistically significant adverse impact."
+}

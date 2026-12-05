@@ -1,0 +1,2401 @@
+applicant_id,sex,race,age_band,score,advanced
+A00001,Female,White,Under 40,70.4,yes
+A00002,Female,White,Under 40,63.5,yes
+A00003,Female,White,Under 40,67.6,yes
+A00004,Male,White,Under 40,66.8,yes
+A00005,Male,Asian,Under 40,33.9,no
+A00006,Female,Hispanic,Under 40,74.8,yes
+A00007,Female,White,Under 40,60.1,no
+A00008,Male,Black,Under 40,46.1,no
+A00009,Male,White,Under 40,65.0,yes
+A00010,Female,White,Under 40,74.4,yes
+A00011,Female,White,40 and over,48.2,no
+A00012,Male,Black,40 and over,38.5,no
+A00013,Male,White,40 and over,63.2,yes
+A00014,Male,White,Under 40,68.4,yes
+A00015,Female,Black,40 and over,22.0,no
+A00016,Female,Hispanic,Under 40,44.2,no
+A00017,Male,White,40 and over,66.8,yes
+A00018,Male,White,40 and over,49.4,no
+A00019,Male,,40 and over,51.4,no
+A00020,Male,White,Under 40,71.6,yes
+A00021,Female,White,Under 40,57.7,no
+A00022,Female,White,40 and over,44.7,no
+A00023,Female,White,Under 40,73.5,yes
+A00024,Male,White,Under 40,45.2,no
+A00025,Female,Asian,40 and over,55.4,no
+A00026,Female,White,Under 40,63.1,yes
+A00027,Male,White,Under 40,49.9,no
+A00028,Male,Asian,40 and over,59.6,no
+A00029,Male,Black,Under 40,77.3,yes
+A00030,Male,Asian,40 and over,62.6,yes
+A00031,Female,White,Under 40,54.1,no
+A00032,Female,White,Under 40,53.8,no
+A00033,Female,White,Under 40,60.2,no
+A00034,Female,White,40 and over,55.5,no
+A00035,Male,White,Under 40,53.4,no
+A00036,Female,Hispanic,40 and over,58.3,no
+A00037,Female,White,Under 40,65.8,yes
+A00038,Female,Hispanic,Under 40,61.6,no
+A00039,Female,Asian,Under 40,66.1,yes
+A00040,Female,Black,40 and over,56.0,no
+A00041,Male,Hispanic,Under 40,53.1,no
+A00042,Male,Black,40 and over,52.4,no
+A00043,Female,White,40 and over,74.4,yes
+A00044,Male,Hispanic,40 and over,49.8,no
+A00045,Female,White,Under 40,59.8,no
+A00046,Female,White,40 and over,51.5,no
+A00047,Male,White,40 and over,83.8,yes
+A00048,Female,White,Under 40,54.8,no
+A00049,Female,White,Under 40,75.6,yes
+A00050,Female,Black,40 and over,30.5,no
+A00051,Female,Black,40 and over,48.0,no
+A00052,Female,White,40 and over,31.4,no
+A00053,Female,Hispanic,40 and over,39.4,no
+A00054,Male,Hispanic,Under 40,65.4,yes
+A00055,Female,White,40 and over,53.3,no
+A00056,Male,,Under 40,53.7,no
+A00057,Female,Black,Under 40,81.8,yes
+A00058,Male,Black,40 and over,49.9,no
+A00059,Female,Asian,40 and over,53.2,no
+A00060,Female,White,Under 40,65.9,yes
+A00061,Female,White,Under 40,66.5,yes
+A00062,Female,Black,40 and over,38.0,no
+A00063,Female,Asian,Under 40,42.7,no
+A00064,Female,White,Under 40,54.1,no
+A00065,Female,Hispanic,Under 40,36.0,no
+A00066,Male,White,Under 40,63.2,yes
+A00067,Male,Hispanic,Under 40,49.6,no
+A00068,Female,Hispanic,Under 40,51.6,no
+A00069,Male,Hispanic,40 and over,36.5,no
+A00070,Male,White,40 and over,59.8,no
+A00071,Female,Black,Under 40,67.4,yes
+A00072,Male,Asian,Under 40,53.3,no
+A00073,Male,Asian,40 and over,58.0,no
+A00074,Female,White,Under 40,61.6,no
+A00075,Female,Black,40 and over,49.5,no
+A00076,Male,Black,Under 40,48.8,no
+A00077,Male,Asian,Under 40,71.6,yes
+A00078,Male,,40 and over,50.4,no
+A00079,Female,White,Under 40,52.8,no
+A00080,Female,Hispanic,Under 40,61.7,no
+A00081,Male,White,Under 40,51.8,no
+A00082,Male,White,40 and over,68.6,yes
+A00083,Male,,Under 40,59.7,no
+A00084,Male,White,Under 40,63.4,yes
+A00085,Female,Asian,40 and over,50.6,no
+A00086,Male,Black,40 and over,53.8,no
+A00087,Female,White,40 and over,46.9,no
+A00088,Male,Black,40 and over,49.1,no
+A00089,Female,Hispanic,Under 40,63.6,yes
+A00090,Female,Black,40 and over,34.0,no
+A00091,Female,White,Under 40,57.4,no
+A00092,Female,White,Under 40,62.8,yes
+A00093,Female,White,40 and over,47.5,no
+A00094,Female,White,Under 40,70.7,yes
+A00095,Female,White,40 and over,43.6,no
+A00096,Female,Asian,Under 40,54.5,no
+A00097,Male,White,Under 40,66.1,yes
+A00098,Male,Hispanic,40 and over,41.7,no
+A00099,Female,Hispanic,40 and over,41.0,no
+A00100,Female,White,Under 40,47.8,no
+A00101,Female,Hispanic,Under 40,57.6,no
+A00102,Male,Asian,Under 40,64.3,yes
+A00103,Female,White,Under 40,50.2,no
+A00104,Female,White,40 and over,52.8,no
+A00105,Male,Black,Under 40,63.1,yes
+A00106,Female,White,Under 40,54.8,no
+A00107,Female,White,Under 40,55.8,no
+A00108,Female,White,Under 40,57.0,no
+A00109,Female,White,Under 40,58.7,no
+A00110,Male,Hispanic,Under 40,73.8,yes
+A00111,Male,Asian,Under 40,44.0,no
+A00112,Female,Hispanic,Under 40,85.8,yes
+A00113,Female,Hispanic,40 and over,35.4,no
+A00114,Male,White,Under 40,46.0,no
+A00115,Male,Hispanic,40 and over,59.3,no
+A00116,Male,Hispanic,40 and over,37.9,no
+A00117,Female,White,Under 40,53.4,no
+A00118,Male,Black,Under 40,57.3,no
+A00119,Male,Hispanic,Under 40,79.4,yes
+A00120,Male,White,Under 40,60.4,no
+A00121,Male,White,40 and over,53.9,no
+A00122,Female,Hispanic,Under 40,59.7,no
+A00123,Male,,Under 40,49.9,no
+A00124,Male,Hispanic,Under 40,67.2,yes
+A00125,Male,White,Under 40,59.5,no
+A00126,Female,Black,Under 40,69.8,yes
+A00127,Female,White,Under 40,50.6,no
+A00128,Female,White,Under 40,40.2,no
+A00129,Female,White,40 and over,61.4,no
+A00130,Male,White,Under 40,91.5,yes
+A00131,Male,Asian,Under 40,59.0,no
+A00132,Male,White,Under 40,68.2,yes
+A00133,Female,Black,40 and over,59.0,no
+A00134,Male,Asian,40 and over,70.5,yes
+A00135,Female,Asian,Under 40,58.0,no
+A00136,Male,White,Under 40,60.2,no
+A00137,Female,White,Under 40,57.4,no
+A00138,Male,Hispanic,Under 40,57.4,no
+A00139,Male,Hispanic,40 and over,49.1,no
+A00140,Female,,Under 40,68.2,yes
+A00141,Female,White,Under 40,62.3,yes
+A00142,Male,White,40 and over,55.7,no
+A00143,Female,White,Under 40,61.3,no
+A00144,Male,Asian,40 and over,64.8,yes
+A00145,Male,Asian,40 and over,35.8,no
+A00146,Female,Hispanic,Under 40,49.2,no
+A00147,Male,Black,Under 40,79.2,yes
+A00148,Female,White,Under 40,65.3,yes
+A00149,Female,Hispanic,40 and over,47.9,no
+A00150,Female,Black,Under 40,67.5,yes
+A00151,Female,White,Under 40,68.7,yes
+A00152,Female,Asian,40 and over,43.2,no
+A00153,Female,White,Under 40,66.2,yes
+A00154,Female,White,Under 40,62.9,yes
+A00155,Male,Asian,40 and over,43.4,no
+A00156,Male,White,Under 40,66.5,yes
+A00157,Female,White,40 and over,61.0,no
+A00158,Male,Asian,Under 40,70.1,yes
+A00159,Female,White,Under 40,28.9,no
+A00160,Male,Asian,Under 40,69.9,yes
+A00161,Female,Hispanic,40 and over,33.3,no
+A00162,Female,White,40 and over,53.7,no
+A00163,Male,Hispanic,40 and over,52.1,no
+A00164,Female,Black,40 and over,49.8,no
+A00165,Male,Hispanic,Under 40,59.2,no
+A00166,Male,White,40 and over,40.8,no
+A00167,Female,Asian,Under 40,54.9,no
+A00168,Female,Black,40 and over,49.9,no
+A00169,Female,White,Under 40,46.7,no
+A00170,Female,Black,Under 40,44.1,no
+A00171,Female,White,40 and over,35.7,no
+A00172,Female,White,Under 40,37.4,no
+A00173,Male,Hispanic,Under 40,72.0,yes
+A00174,Male,White,Under 40,61.9,yes
+A00175,Male,Asian,Under 40,70.7,yes
+A00176,Female,Hispanic,Under 40,57.3,no
+A00177,Male,Hispanic,Under 40,66.8,yes
+A00178,Female,Hispanic,Under 40,85.5,yes
+A00179,Female,Hispanic,Under 40,68.4,yes
+A00180,Female,White,Under 40,52.8,no
+A00181,Male,Asian,Under 40,53.5,no
+A00182,Male,White,Under 40,65.2,yes
+A00183,Female,White,40 and over,65.5,yes
+A00184,Non-binary,Asian,Under 40,47.0,no
+A00185,Female,Asian,40 and over,68.4,yes
+A00186,Female,White,Under 40,60.5,no
+A00187,Female,White,Under 40,39.2,no
+A00188,Female,Asian,Under 40,81.1,yes
+A00189,Female,Hispanic,40 and over,45.5,no
+A00190,Female,White,40 and over,52.6,no
+A00191,Female,White,40 and over,63.1,yes
+A00192,Male,Hispanic,Under 40,60.3,no
+A00193,Female,White,40 and over,50.1,no
+A00194,Male,White,Under 40,79.9,yes
+A00195,Male,Black,Under 40,50.8,no
+A00196,Female,White,40 and over,40.8,no
+A00197,Male,Black,40 and over,55.7,no
+A00198,Female,Asian,40 and over,52.3,no
+A00199,Female,White,Under 40,29.5,no
+A00200,Female,Hispanic,40 and over,50.1,no
+A00201,Male,Hispanic,Under 40,53.1,no
+A00202,Female,Hispanic,Under 40,64.3,yes
+A00203,Female,Hispanic,Under 40,57.9,no
+A00204,Male,White,40 and over,55.2,no
+A00205,Male,,Under 40,64.7,yes
+A00206,Male,Hispanic,Under 40,60.7,no
+A00207,Female,White,Under 40,47.9,no
+A00208,Male,Black,Under 40,35.3,no
+A00209,Male,White,Under 40,46.3,no
+A00210,Female,White,Under 40,71.1,yes
+A00211,Female,Asian,Under 40,51.4,no
+A00212,Non-binary,White,Under 40,70.7,yes
+A00213,Male,Black,40 and over,57.9,no
+A00214,Male,Hispanic,40 and over,60.2,no
+A00215,Female,White,Under 40,69.0,yes
+A00216,Male,Asian,Under 40,90.0,yes
+A00217,Male,White,Under 40,65.0,yes
+A00218,Female,Black,Under 40,21.5,no
+A00219,Female,White,Under 40,59.6,no
+A00220,Male,Black,Under 40,61.8,yes
+A00221,Female,White,Under 40,61.1,no
+A00222,Female,Hispanic,Under 40,64.5,yes
+A00223,Female,White,Under 40,40.7,no
+A00224,Female,White,40 and over,45.7,no
+A00225,Female,White,Under 40,66.9,yes
+A00226,Male,White,Under 40,57.0,no
+A00227,Male,,Under 40,66.3,yes
+A00228,Female,White,40 and over,69.3,yes
+A00229,Female,Hispanic,Under 40,64.9,yes
+A00230,Female,White,Under 40,48.0,no
+A00231,Male,Asian,Under 40,51.7,no
+A00232,Male,White,Under 40,52.0,no
+A00233,Male,Asian,Under 40,38.3,no
+A00234,Male,White,Under 40,61.3,no
+A00235,Male,,Under 40,85.9,yes
+A00236,Female,Asian,Under 40,66.0,yes
+A00237,Male,White,40 and over,56.1,no
+A00238,Male,Hispanic,Under 40,70.0,yes
+A00239,Female,White,Under 40,52.4,no
+A00240,Female,Hispanic,40 and over,53.1,no
+A00241,Female,Black,40 and over,66.2,yes
+A00242,Female,Black,Under 40,55.4,no
+A00243,Male,White,Under 40,49.0,no
+A00244,Male,White,Under 40,53.7,no
+A00245,Female,Black,Under 40,51.9,no
+A00246,Male,White,Under 40,80.3,yes
+A00247,Female,White,Under 40,52.2,no
+A00248,Female,White,Under 40,59.2,no
+A00249,Male,White,40 and over,56.5,no
+A00250,Female,White,Under 40,42.9,no
+A00251,Male,White,40 and over,73.5,yes
+A00252,Male,White,40 and over,53.5,no
+A00253,Male,Asian,40 and over,64.8,yes
+A00254,Male,White,Under 40,78.2,yes
+A00255,Male,White,40 and over,50.5,no
+A00256,Female,White,40 and over,72.8,yes
+A00257,Female,White,Under 40,55.6,no
+A00258,Female,White,40 and over,54.0,no
+A00259,Male,Asian,Under 40,61.3,no
+A00260,Male,Black,Under 40,47.2,no
+A00261,Male,Black,Under 40,57.2,no
+A00262,Non-binary,Black,Under 40,49.2,no
+A00263,Male,White,40 and over,44.0,no
+A00264,Male,White,Under 40,54.7,no
+A00265,Male,White,40 and over,53.6,no
+A00266,Male,Black,Under 40,70.1,yes
+A00267,Female,White,Under 40,66.8,yes
+A00268,Female,White,40 and over,64.4,yes
+A00269,Female,White,Under 40,57.9,no
+A00270,Female,White,Under 40,57.1,no
+A00271,Female,Black,Under 40,54.8,no
+A00272,Female,White,40 and over,67.1,yes
+A00273,Female,White,Under 40,41.3,no
+A00274,Male,White,Under 40,41.5,no
+A00275,Female,Black,Under 40,39.8,no
+A00276,Female,Asian,40 and over,65.0,yes
+A00277,Female,Asian,Under 40,45.0,no
+A00278,Female,White,40 and over,48.6,no
+A00279,Female,Black,40 and over,49.0,no
+A00280,Male,White,Under 40,66.2,yes
+A00281,Male,White,Under 40,58.8,no
+A00282,Male,Hispanic,40 and over,55.6,no
+A00283,Female,Hispanic,40 and over,29.7,no
+A00284,Female,White,Under 40,61.3,no
+A00285,Female,White,Under 40,57.0,no
+A00286,Male,Hispanic,Under 40,39.5,no
+A00287,Male,White,40 and over,44.7,no
+A00288,Male,Asian,Under 40,58.6,no
+A00289,Male,White,Under 40,61.7,no
+A00290,Male,Hispanic,Under 40,77.7,yes
+A00291,Male,White,Under 40,74.2,yes
+A00292,Male,Black,40 and over,37.7,no
+A00293,Female,Hispanic,40 and over,57.0,no
+A00294,Male,Black,Under 40,43.0,no
+A00295,Female,Black,Under 40,55.7,no
+A00296,Female,White,40 and over,47.4,no
+A00297,Female,White,Under 40,74.8,yes
+A00298,Male,Hispanic,40 and over,56.8,no
+A00299,Female,Black,Under 40,59.1,no
+A00300,Male,White,40 and over,33.8,no
+A00301,Male,Asian,Under 40,61.6,no
+A00302,Female,Hispanic,40 and over,54.6,no
+A00303,Male,Hispanic,Under 40,56.7,no
+A00304,Female,Hispanic,Under 40,60.4,no
+A00305,Female,White,Under 40,56.6,no
+A00306,Male,White,Under 40,69.8,yes
+A00307,Male,White,40 and over,51.8,no
+A00308,Female,White,40 and over,49.0,no
+A00309,Female,Hispanic,Under 40,60.0,no
+A00310,Female,Hispanic,Under 40,78.4,yes
+A00311,Female,White,40 and over,52.1,no
+A00312,Male,White,40 and over,53.8,no
+A00313,Female,White,Under 40,61.6,no
+A00314,Male,White,Under 40,51.9,no
+A00315,Male,White,Under 40,56.8,no
+A00316,Male,Hispanic,40 and over,48.3,no
+A00317,Male,White,Under 40,40.1,no
+A00318,Female,Asian,Under 40,72.5,yes
+A00319,Female,White,40 and over,39.3,no
+A00320,Male,White,Under 40,59.9,no
+A00321,Male,Hispanic,40 and over,45.3,no
+A00322,Female,White,40 and over,42.2,no
+A00323,Male,Hispanic,Under 40,38.8,no
+A00324,Male,White,Under 40,67.8,yes
+A00325,Male,White,Under 40,54.1,no
+A00326,Male,White,Under 40,77.7,yes
+A00327,Female,White,Under 40,62.7,yes
+A00328,Female,,40 and over,60.1,no
+A00329,Female,Asian,Under 40,31.3,no
+A00330,Male,Hispanic,Under 40,80.9,yes
+A00331,Female,Black,Under 40,53.2,no
+A00332,Female,White,40 and over,62.5,yes
+A00333,Male,White,Under 40,53.5,no
+A00334,Male,White,40 and over,55.5,no
+A00335,Male,White,Under 40,59.9,no
+A00336,Female,Hispanic,40 and over,36.5,no
+A00337,Male,Hispanic,40 and over,44.6,no
+A00338,Female,White,Under 40,41.5,no
+A00339,Female,White,40 and over,47.1,no
+A00340,Female,White,Under 40,40.5,no
+A00341,Male,White,Under 40,66.9,yes
+A00342,Male,Hispanic,Under 40,54.8,no
+A00343,Male,,Under 40,53.2,no
+A00344,Male,Asian,Under 40,58.1,no
+A00345,Female,Black,Under 40,47.1,no
+A00346,Male,Hispanic,Under 40,43.9,no
+A00347,Female,Asian,Under 40,52.2,no
+A00348,Male,White,40 and over,43.0,no
+A00349,Female,White,Under 40,55.4,no
+A00350,Female,White,40 and over,52.2,no
+A00351,Female,White,Under 40,55.5,no
+A00352,Male,White,40 and over,25.6,no
+A00353,Female,White,Under 40,60.6,no
+A00354,Male,White,Under 40,38.4,no
+A00355,Female,Asian,Under 40,42.7,no
+A00356,Male,White,Under 40,43.0,no
+A00357,Male,White,40 and over,39.7,no
+A00358,Female,White,Under 40,75.5,yes
+A00359,Female,White,Under 40,55.3,no
+A00360,Female,White,Under 40,47.4,no
+A00361,Female,Black,Under 40,32.1,no
+A00362,Male,White,40 and over,75.0,yes
+A00363,Male,Hispanic,Under 40,66.3,yes
+A00364,Female,White,40 and over,36.2,no
+A00365,Male,White,Under 40,65.5,yes
+A00366,Male,White,Under 40,66.8,yes
+A00367,Male,Hispanic,Under 40,70.7,yes
+A00368,Male,Black,40 and over,36.6,no
+A00369,Male,Hispanic,Under 40,52.8,no
+A00370,Male,White,40 and over,40.2,no
+A00371,Male,White,Under 40,69.0,yes
+A00372,Female,White,Under 40,67.7,yes
+A00373,Male,White,Under 40,60.9,no
+A00374,Male,White,Under 40,59.0,no
+A00375,Male,Hispanic,Under 40,31.4,no
+A00376,Female,Black,Under 40,64.9,yes
+A00377,Female,Black,40 and over,53.8,no
+A00378,Male,White,Under 40,55.5,no
+A00379,Male,White,40 and over,46.3,no
+A00380,Male,White,Under 40,52.3,no
+A00381,Male,Hispanic,Under 40,46.5,no
+A00382,Male,Hispanic,Under 40,63.0,yes
+A00383,Male,White,Under 40,58.1,no
+A00384,Male,Black,40 and over,61.1,no
+A00385,Female,White,Under 40,42.4,no
+A00386,Male,White,40 and over,45.2,no
+A00387,Male,Black,Under 40,52.6,no
+A00388,Female,Asian,Under 40,58.3,no
+A00389,Male,Hispanic,40 and over,39.3,no
+A00390,Male,Hispanic,Under 40,47.3,no
+A00391,Male,White,Under 40,40.4,no
+A00392,Female,White,Under 40,62.3,yes
+A00393,Male,Asian,Under 40,44.8,no
+A00394,Male,Black,Under 40,69.4,yes
+A00395,Female,White,Under 40,41.4,no
+A00396,Male,White,Under 40,67.3,yes
+A00397,Female,White,40 and over,27.1,no
+A00398,Female,White,Under 40,44.7,no
+A00399,Male,Asian,40 and over,41.8,no
+A00400,Female,Black,Under 40,51.9,no
+A00401,Female,White,Under 40,54.5,no
+A00402,Male,White,40 and over,48.4,no
+A00403,Female,White,40 and over,51.9,no
+A00404,Female,White,40 and over,70.5,yes
+A00405,Male,Hispanic,40 and over,66.6,yes
+A00406,Male,White,40 and over,62.5,yes
+A00407,Female,Asian,40 and over,53.1,no
+A00408,Male,Hispanic,Under 40,58.1,no
+A00409,Female,Hispanic,Under 40,63.9,yes
+A00410,Female,White,Under 40,46.4,no
+A00411,Female,Black,Under 40,53.3,no
+A00412,Male,Black,Under 40,42.1,no
+A00413,Female,Hispanic,40 and over,52.4,no
+A00414,Female,White,40 and over,35.8,no
+A00415,Male,Hispanic,Under 40,32.0,no
+A00416,Male,Black,Under 40,32.6,no
+A00417,Female,Asian,Under 40,50.5,no
+A00418,Male,Hispanic,Under 40,43.1,no
+A00419,Female,White,Under 40,38.1,no
+A00420,Male,White,40 and over,42.6,no
+A00421,Male,Asian,Under 40,56.5,no
+A00422,Male,Hispanic,40 and over,75.2,yes
+A00423,Female,White,Under 40,59.4,no
+A00424,Male,Asian,Under 40,52.3,no
+A00425,Male,Black,Under 40,55.5,no
+A00426,Male,Hispanic,Under 40,66.9,yes
+A00427,Female,Hispanic,40 and over,50.7,no
+A00428,Male,Asian,Under 40,75.7,yes
+A00429,Female,Black,Under 40,52.7,no
+A00430,Male,White,Under 40,67.1,yes
+A00431,Female,White,Under 40,96.5,yes
+A00432,Female,White,Under 40,68.4,yes
+A00433,Male,White,Under 40,51.8,no
+A00434,Female,White,40 and over,63.0,yes
+A00435,Male,White,Under 40,58.5,no
+A00436,Female,Asian,40 and over,71.8,yes
+A00437,Male,Asian,Under 40,67.8,yes
+A00438,Female,White,Under 40,58.9,no
+A00439,Male,Asian,Under 40,84.9,yes
+A00440,Female,Black,Under 40,41.4,no
+A00441,Female,Asian,Under 40,41.2,no
+A00442,Male,Black,Under 40,46.2,no
+A00443,Female,White,40 and over,59.5,no
+A00444,Female,White,Under 40,56.6,no
+A00445,Male,Asian,40 and over,74.2,yes
+A00446,Male,Black,40 and over,53.1,no
+A00447,Female,White,40 and over,67.7,yes
+A00448,Female,Black,40 and over,37.3,no
+A00449,Female,White,Under 40,66.8,yes
+A00450,Female,White,Under 40,66.7,yes
+A00451,Male,White,40 and over,55.1,no
+A00452,Male,White,40 and over,57.1,no
+A00453,Male,Asian,Under 40,54.9,no
+A00454,Male,Hispanic,Under 40,59.8,no
+A00455,Female,White,40 and over,34.3,no
+A00456,Female,White,Under 40,59.4,no
+A00457,Male,Black,Under 40,59.5,no
+A00458,Female,White,Under 40,50.1,no
+A00459,Male,White,Under 40,49.5,no
+A00460,Male,White,40 and over,54.6,no
+A00461,Female,Asian,Under 40,60.3,no
+A00462,Female,White,Under 40,70.3,yes
+A00463,Female,,40 and over,55.8,no
+A00464,Female,Asian,Under 40,54.5,no
+A00465,Male,White,40 and over,75.7,yes
+A00466,Female,White,Under 40,59.2,no
+A00467,Male,Black,Under 40,28.7,no
+A00468,Female,Black,Under 40,60.5,no
+A00469,Female,Hispanic,40 and over,50.6,no
+A00470,Female,Black,Under 40,54.6,no
+A00471,Female,White,Under 40,51.2,no
+A00472,Male,White,Under 40,38.8,no
+A00473,Male,White,40 and over,74.6,yes
+A00474,Female,Hispanic,40 and over,56.5,no
+A00475,Male,White,40 and over,29.9,no
+A00476,Female,White,40 and over,54.6,no
+A00477,Female,White,Under 40,56.0,no
+A00478,Male,White,Under 40,59.4,no
+A00479,Female,Hispanic,40 and over,56.0,no
+A00480,Male,White,40 and over,46.1,no
+A00481,Female,Asian,40 and over,36.6,no
+A00482,Male,Black,Under 40,53.5,no
+A00483,Male,White,Under 40,67.3,yes
+A00484,Male,White,Under 40,65.5,yes
+A00485,Male,White,Under 40,47.2,no
+A00486,Male,Hispanic,Under 40,48.8,no
+A00487,Male,Hispanic,Under 40,68.0,yes
+A00488,Male,White,Under 40,69.8,yes
+A00489,Female,White,Under 40,61.4,no
+A00490,Male,Hispanic,Under 40,52.8,no
+A00491,Male,Asian,Under 40,39.8,no
+A00492,Male,White,40 and over,65.0,yes
+A00493,Male,White,Under 40,53.5,no
+A00494,Male,Hispanic,40 and over,63.0,yes
+A00495,Male,Hispanic,Under 40,28.0,no
+A00496,Male,White,Under 40,56.7,no
+A00497,Male,White,Under 40,71.6,yes
+A00498,Male,White,Under 40,65.4,yes
+A00499,Male,Hispanic,40 and over,37.4,no
+A00500,Male,Asian,Under 40,43.8,no
+A00501,Male,White,Under 40,57.8,no
+A00502,Male,Black,Under 40,67.8,yes
+A00503,Male,White,40 and over,51.6,no
+A00504,Male,White,Under 40,70.0,yes
+A00505,Male,White,Under 40,45.5,no
+A00506,Female,White,Under 40,60.1,no
+A00507,Female,White,Under 40,57.2,no
+A00508,Male,Hispanic,Under 40,63.1,yes
+A00509,Male,Black,Under 40,49.7,no
+A00510,Male,Black,Under 40,40.1,no
+A00511,Female,White,Under 40,45.2,no
+A00512,Male,White,Under 40,59.1,no
+A00513,Male,White,Under 40,50.2,no
+A00514,Male,White,40 and over,54.5,no
+A00515,Female,White,40 and over,47.0,no
+A00516,Female,White,40 and over,52.6,no
+A00517,Female,White,40 and over,50.5,no
+A00518,Female,White,Under 40,50.1,no
+A00519,Male,Hispanic,40 and over,32.5,no
+A00520,Male,Hispanic,Under 40,55.8,no
+A00521,Male,Hispanic,40 and over,68.9,yes
+A00522,Female,Hispanic,Under 40,72.4,yes
+A00523,Male,Asian,Under 40,41.7,no
+A00524,Male,Black,Under 40,63.4,yes
+A00525,Female,White,40 and over,47.8,no
+A00526,Male,White,Under 40,71.5,yes
+A00527,Male,Hispanic,Under 40,50.8,no
+A00528,Female,White,Under 40,59.6,no
+A00529,Male,White,40 and over,43.7,no
+A00530,Male,Asian,Under 40,80.7,yes
+A00531,Female,Asian,Under 40,71.8,yes
+A00532,Male,Asian,40 and over,58.5,no
+A00533,Male,,Under 40,41.9,no
+A00534,Female,White,Under 40,55.0,no
+A00535,Female,Asian,Under 40,51.6,no
+A00536,Female,White,Under 40,56.1,no
+A00537,Male,Asian,40 and over,41.1,no
+A00538,Male,,Under 40,61.1,no
+A00539,Male,Hispanic,Under 40,44.2,no
+A00540,Male,White,Under 40,90.2,yes
+A00541,Male,Hispanic,40 and over,77.1,yes
+A00542,Female,White,Under 40,55.5,no
+A00543,Male,White,Under 40,67.0,yes
+A00544,Male,White,40 and over,69.4,yes
+A00545,Male,White,Under 40,62.4,yes
+A00546,Male,White,Under 40,50.0,no
+A00547,Male,Black,Under 40,57.6,no
+A00548,Male,White,Under 40,73.3,yes
+A00549,Male,,Under 40,54.8,no
+A00550,Female,Hispanic,Under 40,58.2,no
+A00551,Female,White,Under 40,64.3,yes
+A00552,Male,White,Under 40,45.2,no
+A00553,Male,White,40 and over,49.6,no
+A00554,Female,White,40 and over,56.8,no
+A00555,Male,White,Under 40,57.0,no
+A00556,Male,Black,40 and over,49.6,no
+A00557,Female,Black,Under 40,76.7,yes
+A00558,Male,White,40 and over,61.6,no
+A00559,Male,White,Under 40,73.6,yes
+A00560,Male,White,Under 40,56.5,no
+A00561,Male,White,Under 40,69.8,yes
+A00562,Male,White,Under 40,50.3,no
+A00563,Female,White,40 and over,47.1,no
+A00564,Female,Black,Under 40,64.9,yes
+A00565,Female,White,Under 40,62.1,yes
+A00566,Female,White,Under 40,47.1,no
+A00567,Female,White,Under 40,53.2,no
+A00568,Male,White,Under 40,65.9,yes
+A00569,Male,White,Under 40,71.2,yes
+A00570,Female,White,40 and over,32.4,no
+A00571,Female,Asian,Under 40,70.6,yes
+A00572,Female,White,Under 40,52.7,no
+A00573,Male,White,40 and over,44.2,no
+A00574,Female,Black,Under 40,44.0,no
+A00575,Male,White,Under 40,50.8,no
+A00576,Male,White,Under 40,57.5,no
+A00577,Male,White,Under 40,66.4,yes
+A00578,Male,White,Under 40,63.9,yes
+A00579,Female,Black,Under 40,39.9,no
+A00580,Female,White,Under 40,57.0,no
+A00581,Female,Hispanic,Under 40,33.4,no
+A00582,Male,Asian,40 and over,69.0,yes
+A00583,Female,White,Under 40,49.4,no
+A00584,Female,White,Under 40,41.0,no
+A00585,Male,White,40 and over,43.9,no
+A00586,Female,White,40 and over,64.5,yes
+A00587,Male,Hispanic,Under 40,64.9,yes
+A00588,Female,White,Under 40,58.8,no
+A00589,Female,White,Under 40,66.8,yes
+A00590,Male,Hispanic,Under 40,78.7,yes
+A00591,Female,Hispanic,Under 40,77.8,yes
+A00592,Male,White,Under 40,60.1,no
+A00593,Male,Black,Under 40,53.2,no
+A00594,Male,White,40 and over,59.8,no
+A00595,Male,White,40 and over,38.4,no
+A00596,Male,White,Under 40,72.3,yes
+A00597,Male,White,40 and over,47.0,no
+A00598,Male,Black,Under 40,34.7,no
+A00599,Female,Hispanic,Under 40,27.5,no
+A00600,Female,Hispanic,Under 40,52.9,no
+A00601,Male,Hispanic,Under 40,27.6,no
+A00602,Male,Black,Under 40,43.9,no
+A00603,Female,White,Under 40,60.1,no
+A00604,Female,Hispanic,Under 40,64.9,yes
+A00605,Female,White,Under 40,30.5,no
+A00606,Female,White,40 and over,60.5,no
+A00607,Female,Black,Under 40,56.0,no
+A00608,Male,White,Under 40,46.1,no
+A00609,Male,White,40 and over,56.9,no
+A00610,Female,White,Under 40,51.8,no
+A00611,Female,White,Under 40,53.1,no
+A00612,Female,White,Under 40,44.5,no
+A00613,Female,White,Under 40,94.3,yes
+A00614,Male,White,40 and over,56.5,no
+A00615,Male,Black,Under 40,40.2,no
+A00616,Female,Black,Under 40,50.9,no
+A00617,Male,Black,Under 40,69.0,yes
+A00618,Female,White,Under 40,50.1,no
+A00619,Female,Hispanic,40 and over,46.8,no
+A00620,Male,Hispanic,40 and over,59.4,no
+A00621,Female,Hispanic,40 and over,48.5,no
+A00622,Female,Hispanic,Under 40,44.3,no
+A00623,Female,Black,Under 40,54.3,no
+A00624,Female,Black,Under 40,42.3,no
+A00625,Male,Hispanic,40 and over,65.2,yes
+A00626,Male,White,Under 40,55.2,no
+A00627,Male,White,40 and over,60.7,no
+A00628,Male,White,Under 40,71.1,yes
+A00629,Female,White,40 and over,74.0,yes
+A00630,Male,Hispanic,Under 40,58.4,no
+A00631,Female,Black,Under 40,40.4,no
+A00632,Female,Black,40 and over,49.2,no
+A00633,Male,White,Under 40,45.5,no
+A00634,Female,White,Under 40,62.4,yes
+A00635,Female,White,40 and over,71.2,yes
+A00636,Male,Asian,Under 40,47.0,no
+A00637,Male,White,Under 40,52.2,no
+A00638,Male,Asian,Under 40,53.6,no
+A00639,Male,White,Under 40,62.1,yes
+A00640,Female,Black,Under 40,48.1,no
+A00641,Female,Black,Under 40,39.1,no
+A00642,Male,Black,Under 40,46.9,no
+A00643,Female,White,40 and over,45.4,no
+A00644,Male,White,Under 40,58.3,no
+A00645,Male,White,Under 40,51.9,no
+A00646,Male,White,Under 40,57.1,no
+A00647,Male,White,Under 40,71.6,yes
+A00648,Male,Black,40 and over,52.8,no
+A00649,Male,White,40 and over,53.0,no
+A00650,Male,White,Under 40,54.5,no
+A00651,Male,Black,40 and over,60.6,no
+A00652,Female,White,Under 40,72.7,yes
+A00653,Female,Black,Under 40,44.2,no
+A00654,Female,Asian,Under 40,74.9,yes
+A00655,Male,Black,40 and over,52.0,no
+A00656,Male,White,40 and over,48.7,no
+A00657,Male,Hispanic,Under 40,44.3,no
+A00658,Male,Hispanic,Under 40,72.0,yes
+A00659,Male,White,Under 40,61.9,yes
+A00660,Male,Black,Under 40,47.4,no
+A00661,Female,White,40 and over,45.9,no
+A00662,Female,White,40 and over,48.1,no
+A00663,Female,Black,Under 40,45.5,no
+A00664,Female,Asian,Under 40,46.2,no
+A00665,Male,Hispanic,40 and over,62.9,yes
+A00666,Female,White,40 and over,52.0,no
+A00667,Male,White,Under 40,67.5,yes
+A00668,Female,White,Under 40,40.5,no
+A00669,Male,White,40 and over,50.3,no
+A00670,Female,White,40 and over,47.9,no
+A00671,Male,White,Under 40,51.3,no
+A00672,Male,White,Under 40,70.3,yes
+A00673,Female,Black,Under 40,63.2,yes
+A00674,Male,White,Under 40,61.7,no
+A00675,Male,White,Under 40,50.6,no
+A00676,Male,Black,40 and over,47.0,no
+A00677,Non-binary,White,Under 40,63.2,yes
+A00678,Male,Black,Under 40,28.9,no
+A00679,Female,White,40 and over,70.8,yes
+A00680,Male,White,40 and over,33.7,no
+A00681,Male,White,Under 40,51.0,no
+A00682,Female,White,Under 40,69.3,yes
+A00683,Female,,Under 40,51.0,no
+A00684,Female,White,Under 40,63.6,yes
+A00685,Female,Asian,Under 40,42.3,no
+A00686,Female,White,Under 40,62.2,yes
+A00687,Female,White,40 and over,24.2,no
+A00688,Female,Asian,Under 40,48.1,no
+A00689,Female,White,Under 40,68.2,yes
+A00690,Male,White,40 and over,53.1,no
+A00691,Female,White,40 and over,49.5,no
+A00692,Female,White,Under 40,66.1,yes
+A00693,Male,White,Under 40,65.0,yes
+A00694,Male,Black,Under 40,68.5,yes
+A00695,Male,Asian,Under 40,79.2,yes
+A00696,Male,White,Under 40,70.4,yes
+A00697,Female,Black,40 and over,26.7,no
+A00698,Female,White,40 and over,30.1,no
+A00699,Male,White,Under 40,57.8,no
+A00700,Female,White,Under 40,60.5,no
+A00701,Female,White,Under 40,56.4,no
+A00702,Female,Asian,Under 40,70.4,yes
+A00703,Male,White,Under 40,58.3,no
+A00704,Female,White,Under 40,46.4,no
+A00705,Male,White,40 and over,40.8,no
+A00706,Male,Black,Under 40,59.9,no
+A00707,Male,White,40 and over,53.1,no
+A00708,Male,Hispanic,Under 40,76.9,yes
+A00709,Male,,Under 40,57.4,no
+A00710,Male,White,Under 40,74.4,yes
+A00711,Female,Black,40 and over,20.5,no
+A00712,Female,Hispanic,Under 40,82.6,yes
+A00713,Female,White,Under 40,41.7,no
+A00714,Female,Asian,Under 40,56.8,no
+A00715,Female,White,40 and over,57.3,no
+A00716,Female,Hispanic,Under 40,51.6,no
+A00717,Male,White,Under 40,48.0,no
+A00718,Female,White,40 and over,68.9,yes
+A00719,Female,Hispanic,Under 40,47.6,no
+A00720,Male,White,Under 40,50.4,no
+A00721,Female,Asian,40 and over,45.0,no
+A00722,Female,White,Under 40,50.9,no
+A00723,Female,White,40 and over,44.7,no
+A00724,Non-binary,White,Under 40,52.1,no
+A00725,Female,Asian,40 and over,48.8,no
+A00726,Male,White,Under 40,79.9,yes
+A00727,Male,Asian,Under 40,53.4,no
+A00728,Female,Black,40 and over,29.2,no
+A00729,Female,Asian,Under 40,61.5,no
+A00730,Female,Asian,40 and over,27.5,no
+A00731,Female,White,Under 40,58.6,no
+A00732,Male,White,40 and over,53.7,no
+A00733,Female,White,40 and over,60.2,no
+A00734,Male,Hispanic,40 and over,57.9,no
+A00735,Male,White,Under 40,64.8,yes
+A00736,Female,White,Under 40,39.3,no
+A00737,Female,White,Under 40,67.5,yes
+A00738,Male,White,Under 40,59.4,no
+A00739,Female,White,Under 40,54.3,no
+A00740,Male,White,Under 40,53.8,no
+A00741,Female,White,40 and over,46.1,no
+A00742,Male,Asian,40 and over,60.8,no
+A00743,Female,White,Under 40,60.2,no
+A00744,Male,White,Under 40,61.5,no
+A00745,Female,White,40 and over,42.4,no
+A00746,Male,Hispanic,40 and over,39.7,no
+A00747,Male,Hispanic,Under 40,52.8,no
+A00748,Male,White,Under 40,71.4,yes
+A00749,Female,White,40 and over,67.4,yes
+A00750,Male,White,Under 40,60.5,no
+A00751,Female,White,Under 40,74.2,yes
+A00752,Male,Asian,Under 40,75.4,yes
+A00753,Male,White,Under 40,50.0,no
+A00754,Male,White,40 and over,50.8,no
+A00755,Male,White,Under 40,68.8,yes
+A00756,Male,Hispanic,Under 40,57.7,no
+A00757,Male,White,Under 40,46.3,no
+A00758,Female,Black,Under 40,38.3,no
+A00759,Female,Black,Under 40,61.4,no
+A00760,Male,Black,Under 40,45.6,no
+A00761,Female,White,40 and over,36.6,no
+A00762,Male,Hispanic,Under 40,55.4,no
+A00763,Female,Hispanic,Under 40,40.7,no
+A00764,Male,Asian,Under 40,42.6,no
+A00765,Female,Hispanic,40 and over,54.0,no
+A00766,Female,White,Under 40,61.8,yes
+A00767,Male,Black,Under 40,63.2,yes
+A00768,Non-binary,Hispanic,Under 40,64.3,yes
+A00769,Female,Hispanic,40 and over,59.7,no
+A00770,Female,Black,Under 40,64.7,yes
+A00771,Female,White,Under 40,65.0,yes
+A00772,Male,White,Under 40,60.9,no
+A00773,Male,White,Under 40,61.2,no
+A00774,Female,Black,40 and over,66.7,yes
+A00775,Female,White,40 and over,42.5,no
+A00776,Female,White,Under 40,49.2,no
+A00777,Male,White,Under 40,46.9,no
+A00778,Female,White,Under 40,39.4,no
+A00779,Male,White,40 and over,51.3,no
+A00780,Male,White,Under 40,48.7,no
+A00781,Male,White,Under 40,34.2,no
+A00782,Male,White,Under 40,60.6,no
+A00783,Female,White,40 and over,39.3,no
+A00784,Male,White,Under 40,66.9,yes
+A00785,Male,Hispanic,Under 40,57.3,no
+A00786,Female,Black,Under 40,37.9,no
+A00787,Male,Hispanic,Under 40,58.9,no
+A00788,Male,White,Under 40,64.7,yes
+A00789,Male,Black,Under 40,45.1,no
+A00790,Female,White,40 and over,33.8,no
+A00791,Female,Black,40 and over,53.9,no
+A00792,Female,White,Under 40,34.8,no
+A00793,Female,,Under 40,56.2,no
+A00794,Female,Hispanic,Under 40,65.4,yes
+A00795,Male,White,Under 40,51.9,no
+A00796,Male,Hispanic,Under 40,80.7,yes
+A00797,Female,White,Under 40,47.6,no
+A00798,Male,Black,Under 40,62.6,yes
+A00799,Male,White,40 and over,50.4,no
+A00800,Female,Black,Under 40,48.7,no
+A00801,Male,White,Under 40,62.8,yes
+A00802,Male,Hispanic,Under 40,48.5,no
+A00803,Female,Asian,Under 40,60.0,no
+A00804,Female,Black,Under 40,47.1,no
+A00805,Male,White,Under 40,71.5,yes
+A00806,Male,Hispanic,Under 40,82.6,yes
+A00807,Male,Black,Under 40,58.6,no
+A00808,Female,Asian,Under 40,79.2,yes
+A00809,Female,White,40 and over,62.8,yes
+A00810,Male,White,40 and over,50.2,no
+A00811,Male,White,Under 40,58.8,no
+A00812,Male,White,Under 40,56.7,no
+A00813,Male,White,Under 40,75.0,yes
+A00814,Female,Hispanic,Under 40,76.8,yes
+A00815,Male,,Under 40,71.5,yes
+A00816,Male,White,Under 40,62.4,yes
+A00817,Female,White,40 and over,34.6,no
+A00818,Female,Hispanic,Under 40,62.7,yes
+A00819,Male,,40 and over,44.2,no
+A00820,Female,Hispanic,Under 40,53.4,no
+A00821,Male,White,Under 40,70.6,yes
+A00822,Male,White,Under 40,47.8,no
+A00823,Female,Asian,40 and over,54.9,no
+A00824,Female,Black,40 and over,71.0,yes
+A00825,Female,Asian,Under 40,67.3,yes
+A00826,Female,White,40 and over,54.3,no
+A00827,Female,Hispanic,Under 40,68.9,yes
+A00828,Female,Black,40 and over,50.5,no
+A00829,Male,White,Under 40,54.6,no
+A00830,Male,White,Under 40,59.5,no
+A00831,Female,White,Under 40,60.8,no
+A00832,Male,White,40 and over,60.3,no
+A00833,Male,White,Under 40,80.5,yes
+A00834,Female,White,Under 40,70.7,yes
+A00835,Female,White,Under 40,43.1,no
+A00836,Female,White,Under 40,53.8,no
+A00837,Female,White,Under 40,66.8,yes
+A00838,Male,White,40 and over,43.8,no
+A00839,Male,Hispanic,Under 40,54.8,no
+A00840,Male,White,Under 40,52.0,no
+A00841,Female,White,Under 40,50.4,no
+A00842,Female,Black,Under 40,74.4,yes
+A00843,Male,Hispanic,40 and over,60.3,no
+A00844,Male,,Under 40,63.4,yes
+A00845,Male,Hispanic,40 and over,40.0,no
+A00846,Female,Asian,Under 40,75.3,yes
+A00847,Male,White,Under 40,67.7,yes
+A00848,Male,Black,Under 40,57.7,no
+A00849,Female,White,Under 40,59.0,no
+A00850,Male,,40 and over,64.6,yes
+A00851,Female,White,40 and over,67.8,yes
+A00852,Male,White,Under 40,49.1,no
+A00853,Male,Hispanic,Under 40,55.7,no
+A00854,Female,Asian,Under 40,46.1,no
+A00855,Male,White,40 and over,78.0,yes
+A00856,Male,Hispanic,40 and over,42.0,no
+A00857,Male,White,40 and over,59.2,no
+A00858,Female,Asian,Under 40,33.3,no
+A00859,Male,White,40 and over,56.1,no
+A00860,Male,White,Under 40,51.1,no
+A00861,Female,White,Under 40,72.3,yes
+A00862,Male,White,40 and over,44.0,no
+A00863,Male,Hispanic,40 and over,57.6,no
+A00864,Female,Black,40 and over,33.1,no
+A00865,Female,Black,40 and over,44.3,no
+A00866,Male,White,Under 40,58.9,no
+A00867,Male,White,Under 40,49.5,no
+A00868,Female,White,40 and over,53.9,no
+A00869,Male,White,Under 40,57.5,no
+A00870,Female,Black,40 and over,62.5,yes
+A00871,Female,Hispanic,Under 40,58.4,no
+A00872,Female,Asian,Under 40,50.1,no
+A00873,Female,Asian,Under 40,66.4,yes
+A00874,Male,Asian,Under 40,52.6,no
+A00875,Non-binary,White,40 and over,61.7,no
+A00876,Female,White,40 and over,63.5,yes
+A00877,Female,Hispanic,Under 40,51.7,no
+A00878,Male,Asian,Under 40,64.4,yes
+A00879,Female,Asian,40 and over,48.6,no
+A00880,Male,White,40 and over,49.9,no
+A00881,Female,Black,Under 40,39.6,no
+A00882,Male,Asian,Under 40,70.3,yes
+A00883,Female,,Under 40,66.2,yes
+A00884,Male,White,40 and over,38.3,no
+A00885,Male,Hispanic,40 and over,62.4,yes
+A00886,Female,Asian,40 and over,53.3,no
+A00887,Female,Black,Under 40,61.5,no
+A00888,Male,Black,Under 40,56.5,no
+A00889,Male,White,Under 40,30.9,no
+A00890,Male,Hispanic,Under 40,73.9,yes
+A00891,Female,Asian,40 and over,47.5,no
+A00892,Female,Black,40 and over,35.0,no
+A00893,Male,White,Under 40,35.5,no
+A00894,Female,Hispanic,Under 40,52.5,no
+A00895,Female,White,Under 40,33.8,no
+A00896,Male,White,Under 40,81.0,yes
+A00897,Male,White,Under 40,54.7,no
+A00898,Female,White,Under 40,59.2,no
+A00899,Male,White,Under 40,71.0,yes
+A00900,Male,Black,40 and over,39.9,no
+A00901,Female,White,40 and over,35.9,no
+A00902,Male,Hispanic,Under 40,60.9,no
+A00903,Female,Asian,Under 40,53.0,no
+A00904,Female,Hispanic,Under 40,71.4,yes
+A00905,Male,Black,Under 40,61.8,yes
+A00906,Female,White,Under 40,53.5,no
+A00907,Male,Black,Under 40,55.1,no
+A00908,Female,Black,40 and over,38.6,no
+A00909,Male,Hispanic,40 and over,29.5,no
+A00910,Male,White,Under 40,77.5,yes
+A00911,Male,White,Under 40,70.2,yes
+A00912,Male,Black,40 and over,36.3,no
+A00913,Female,White,Under 40,44.9,no
+A00914,Male,Black,Under 40,60.4,no
+A00915,Female,Black,Under 40,61.9,yes
+A00916,Male,White,Under 40,42.5,no
+A00917,Male,White,40 and over,69.9,yes
+A00918,Male,Black,40 and over,35.3,no
+A00919,Female,Hispanic,40 and over,41.7,no
+A00920,Female,Black,40 and over,37.8,no
+A00921,Female,White,Under 40,72.0,yes
+A00922,Male,Hispanic,Under 40,68.0,yes
+A00923,Male,White,40 and over,53.5,no
+A00924,Male,White,Under 40,60.9,no
+A00925,Female,White,Under 40,58.2,no
+A00926,Male,White,Under 40,56.8,no
+A00927,Male,White,Under 40,52.4,no
+A00928,Male,White,40 and over,50.5,no
+A00929,Male,Black,Under 40,53.5,no
+A00930,Male,White,Under 40,57.2,no
+A00931,Male,Hispanic,Under 40,46.4,no
+A00932,Male,White,40 and over,62.4,yes
+A00933,Non-binary,Hispanic,40 and over,35.2,no
+A00934,Female,White,Under 40,87.9,yes
+A00935,Female,Hispanic,40 and over,38.5,no
+A00936,Female,White,Under 40,60.1,no
+A00937,Female,Hispanic,Under 40,47.6,no
+A00938,Male,White,Under 40,63.0,yes
+A00939,Male,Hispanic,40 and over,51.6,no
+A00940,Male,Hispanic,40 and over,22.8,no
+A00941,Female,White,Under 40,69.6,yes
+A00942,Male,White,Under 40,45.5,no
+A00943,Female,Black,40 and over,42.8,no
+A00944,Female,White,40 and over,54.4,no
+A00945,Male,White,Under 40,65.4,yes
+A00946,Male,White,40 and over,58.3,no
+A00947,Male,Hispanic,Under 40,60.7,no
+A00948,Female,Black,Under 40,44.3,no
+A00949,Female,White,Under 40,72.9,yes
+A00950,Male,,Under 40,49.8,no
+A00951,Male,White,40 and over,57.5,no
+A00952,Female,White,Under 40,51.6,no
+A00953,Female,White,40 and over,54.0,no
+A00954,Female,Asian,Under 40,43.9,no
+A00955,Female,White,Under 40,67.4,yes
+A00956,Male,White,Under 40,50.9,no
+A00957,Male,White,Under 40,54.8,no
+A00958,Female,White,Under 40,53.6,no
+A00959,Male,Hispanic,Under 40,75.6,yes
+A00960,Female,White,Under 40,64.9,yes
+A00961,Male,Hispanic,Under 40,47.1,no
+A00962,Female,White,40 and over,36.1,no
+A00963,Male,White,Under 40,68.6,yes
+A00964,Female,Hispanic,40 and over,48.3,no
+A00965,Male,Hispanic,Under 40,85.3,yes
+A00966,Male,White,Under 40,78.2,yes
+A00967,Female,Asian,Under 40,43.9,no
+A00968,Male,Asian,Under 40,35.6,no
+A00969,Female,White,40 and over,76.7,yes
+A00970,Male,White,40 and over,73.6,yes
+A00971,Female,White,Under 40,62.8,yes
+A00972,Male,White,40 and over,29.5,no
+A00973,Male,Hispanic,Under 40,46.2,no
+A00974,Male,White,Under 40,49.0,no
+A00975,Male,White,Under 40,79.8,yes
+A00976,Female,Hispanic,40 and over,50.0,no
+A00977,Female,White,Under 40,60.4,no
+A00978,Female,,Under 40,69.2,yes
+A00979,Female,White,40 and over,64.7,yes
+A00980,Female,White,Under 40,38.1,no
+A00981,Male,White,Under 40,80.4,yes
+A00982,Female,White,Under 40,54.2,no
+A00983,Male,Black,Under 40,41.2,no
+A00984,Male,Black,40 and over,50.4,no
+A00985,Male,Hispanic,40 and over,61.9,yes
+A00986,Female,Hispanic,40 and over,32.7,no
+A00987,Female,Asian,Under 40,69.1,yes
+A00988,Male,White,Under 40,55.4,no
+A00989,Female,White,Under 40,25.4,no
+A00990,Male,Asian,40 and over,65.9,yes
+A00991,Male,,40 and over,52.6,no
+A00992,Female,White,Under 40,66.0,yes
+A00993,Male,Asian,Under 40,62.7,yes
+A00994,Male,Hispanic,Under 40,37.4,no
+A00995,Female,Hispanic,Under 40,47.0,no
+A00996,Male,Asian,Under 40,51.8,no
+A00997,Male,Black,Under 40,64.4,yes
+A00998,Male,Hispanic,40 and over,47.3,no
+A00999,Female,White,Under 40,58.7,no
+A01000,Female,Hispanic,40 and over,47.9,no
+A01001,Female,White,40 and over,43.8,no
+A01002,Male,White,Under 40,41.5,no
+A01003,Female,Hispanic,Under 40,53.1,no
+A01004,Male,Black,Under 40,83.9,yes
+A01005,Male,Hispanic,Under 40,62.1,yes
+A01006,Female,White,Under 40,58.7,no
+A01007,Female,White,40 and over,47.3,no
+A01008,Male,White,Under 40,51.1,no
+A01009,Female,White,40 and over,32.8,no
+A01010,Female,Asian,Under 40,63.6,yes
+A01011,Male,White,40 and over,57.5,no
+A01012,Male,Black,Under 40,76.3,yes
+A01013,Female,White,40 and over,60.6,no
+A01014,Male,Black,Under 40,67.7,yes
+A01015,Female,White,40 and over,38.1,no
+A01016,Male,White,Under 40,71.7,yes
+A01017,Female,Hispanic,Under 40,66.1,yes
+A01018,Male,White,40 and over,51.4,no
+A01019,Female,White,Under 40,63.9,yes
+A01020,Male,White,Under 40,65.8,yes
+A01021,Male,White,Under 40,62.3,yes
+A01022,Female,Black,Under 40,61.6,no
+A01023,Male,White,Under 40,64.5,yes
+A01024,Female,White,Under 40,49.5,no
+A01025,Female,Hispanic,Under 40,65.1,yes
+A01026,Female,White,Under 40,66.2,yes
+A01027,Female,White,Under 40,29.3,no
+A01028,Male,White,Under 40,65.4,yes
+A01029,Male,Black,40 and over,70.1,yes
+A01030,Female,Asian,Under 40,51.5,no
+A01031,Female,White,40 and over,52.2,no
+A01032,Female,Asian,Under 40,61.9,yes
+A01033,Male,White,Under 40,56.6,no
+A01034,Male,White,Under 40,67.4,yes
+A01035,Male,White,Under 40,77.4,yes
+A01036,Male,White,Under 40,61.2,no
+A01037,Male,Black,Under 40,36.6,no
+A01038,Male,White,40 and over,54.1,no
+A01039,Male,Hispanic,40 and over,34.5,no
+A01040,Female,White,Under 40,76.1,yes
+A01041,Male,White,Under 40,72.6,yes
+A01042,Female,White,40 and over,53.9,no
+A01043,Male,Asian,Under 40,59.2,no
+A01044,Male,White,Under 40,58.3,no
+A01045,Male,Asian,Under 40,76.7,yes
+A01046,Female,Hispanic,Under 40,54.1,no
+A01047,Non-binary,White,Under 40,70.3,yes
+A01048,Female,White,Under 40,54.4,no
+A01049,Female,White,Under 40,57.1,no
+A01050,Male,White,Under 40,59.8,no
+A01051,Male,Hispanic,Under 40,58.4,no
+A01052,Male,White,Under 40,66.1,yes
+A01053,Male,Black,40 and over,55.2,no
+A01054,Female,Black,Under 40,53.1,no
+A01055,Female,Asian,Under 40,76.2,yes
+A01056,Female,Asian,Under 40,33.8,no
+A01057,Female,Asian,Under 40,66.9,yes
+A01058,Female,Asian,40 and over,52.1,no
+A01059,Female,Black,40 and over,50.1,no
+A01060,Male,White,Under 40,43.6,no
+A01061,Male,Black,40 and over,71.7,yes
+A01062,Female,White,40 and over,32.7,no
+A01063,Male,White,40 and over,53.7,no
+A01064,Female,Black,Under 40,58.8,no
+A01065,Female,Hispanic,Under 40,37.4,no
+A01066,Male,White,Under 40,63.2,yes
+A01067,Male,Hispanic,Under 40,70.8,yes
+A01068,Male,White,Under 40,87.4,yes
+A01069,Male,White,Under 40,85.0,yes
+A01070,Female,Hispanic,Under 40,48.8,no
+A01071,Male,Hispanic,Under 40,59.4,no
+A01072,Female,White,Under 40,65.2,yes
+A01073,Female,White,Under 40,32.1,no
+A01074,Male,White,40 and over,39.8,no
+A01075,Female,White,Under 40,74.9,yes
+A01076,Female,White,40 and over,53.0,no
+A01077,Male,Hispanic,Under 40,45.6,no
+A01078,Male,White,40 and over,40.0,no
+A01079,Female,White,40 and over,32.2,no
+A01080,Male,Black,Under 40,39.1,no
+A01081,Female,Black,40 and over,43.4,no
+A01082,Female,White,40 and over,55.5,no
+A01083,Female,White,Under 40,48.4,no
+A01084,Female,White,40 and over,16.6,no
+A01085,Male,White,Under 40,49.6,no
+A01086,Female,White,Under 40,55.5,no
+A01087,Female,White,Under 40,71.1,yes
+A01088,Male,White,40 and over,63.1,yes
+A01089,Male,White,Under 40,70.4,yes
+A01090,Male,White,Under 40,85.6,yes
+A01091,Male,White,40 and over,56.8,no
+A01092,Male,White,Under 40,81.3,yes
+A01093,Female,Hispanic,40 and over,51.2,no
+A01094,Female,Black,Under 40,41.6,no
+A01095,Female,White,Under 40,70.3,yes
+A01096,Female,White,Under 40,67.7,yes
+A01097,Male,Hispanic,Under 40,56.6,no
+A01098,Female,Black,40 and over,35.6,no
+A01099,Male,Asian,Under 40,53.4,no
+A01100,Female,White,Under 40,73.4,yes
+A01101,Male,Hispanic,40 and over,72.6,yes
+A01102,Female,White,40 and over,45.5,no
+A01103,Female,Black,Under 40,63.7,yes
+A01104,Female,Asian,40 and over,55.4,no
+A01105,Female,White,Under 40,42.4,no
+A01106,Female,Hispanic,Under 40,54.4,no
+A01107,Male,White,Under 40,49.5,no
+A01108,Female,Black,Under 40,59.0,no
+A01109,Female,White,40 and over,52.5,no
+A01110,Female,Asian,40 and over,39.5,no
+A01111,Male,White,Under 40,53.7,no
+A01112,Female,,40 and over,43.7,no
+A01113,Female,White,Under 40,55.6,no
+A01114,Male,Hispanic,Under 40,62.3,yes
+A01115,Female,White,Under 40,60.8,no
+A01116,Female,Hispanic,Under 40,54.1,no
+A01117,Female,White,Under 40,34.7,no
+A01118,Female,White,40 and over,46.5,no
+A01119,Female,White,Under 40,58.4,no
+A01120,Female,White,40 and over,83.0,yes
+A01121,Male,Asian,Under 40,75.7,yes
+A01122,Female,White,40 and over,46.6,no
+A01123,Male,White,Under 40,65.5,yes
+A01124,Male,White,Under 40,58.5,no
+A01125,Female,White,40 and over,65.0,yes
+A01126,Female,White,40 and over,69.9,yes
+A01127,Female,White,Under 40,67.4,yes
+A01128,Male,White,40 and over,32.5,no
+A01129,Male,Asian,40 and over,43.1,no
+A01130,Male,White,Under 40,80.6,yes
+A01131,Female,White,Under 40,63.6,yes
+A01132,Male,White,Under 40,65.5,yes
+A01133,Male,Hispanic,Under 40,77.0,yes
+A01134,Non-binary,Hispanic,40 and over,41.5,no
+A01135,Male,White,Under 40,43.2,no
+A01136,Female,Black,Under 40,65.6,yes
+A01137,Male,White,40 and over,68.2,yes
+A01138,Female,Asian,40 and over,30.9,no
+A01139,Male,Black,Under 40,63.4,yes
+A01140,Female,White,40 and over,40.0,no
+A01141,Male,Asian,Under 40,55.1,no
+A01142,Female,White,Under 40,64.7,yes
+A01143,Male,White,Under 40,78.0,yes
+A01144,Female,White,Under 40,65.1,yes
+A01145,Male,Asian,Under 40,42.8,no
+A01146,Female,Asian,40 and over,32.2,no
+A01147,Female,Asian,Under 40,69.6,yes
+A01148,Male,White,Under 40,69.9,yes
+A01149,Female,Asian,Under 40,60.0,no
+A01150,Female,Asian,40 and over,62.0,yes
+A01151,Female,Asian,Under 40,46.3,no
+A01152,Male,White,Under 40,53.1,no
+A01153,Male,Hispanic,40 and over,46.7,no
+A01154,Male,Hispanic,Under 40,64.7,yes
+A01155,Male,,Under 40,46.2,no
+A01156,Male,White,Under 40,72.9,yes
+A01157,Female,Hispanic,Under 40,41.5,no
+A01158,Male,White,40 and over,49.9,no
+A01159,Non-binary,Black,40 and over,57.7,no
+A01160,Male,Hispanic,40 and over,76.1,yes
+A01161,Female,Asian,Under 40,71.0,yes
+A01162,Male,Asian,40 and over,56.1,no
+A01163,Male,Asian,Under 40,70.5,yes
+A01164,Male,White,Under 40,73.3,yes
+A01165,Female,White,Under 40,43.6,no
+A01166,Female,White,Under 40,55.9,no
+A01167,Male,Hispanic,Under 40,57.5,no
+A01168,Female,Black,40 and over,58.5,no
+A01169,Female,Black,40 and over,43.9,no
+A01170,Male,White,40 and over,35.1,no
+A01171,Male,White,40 and over,49.2,no
+A01172,Female,Hispanic,Under 40,56.8,no
+A01173,Female,White,Under 40,67.9,yes
+A01174,Male,White,Under 40,59.8,no
+A01175,Female,White,Under 40,54.7,no
+A01176,Female,White,Under 40,63.7,yes
+A01177,Female,White,Under 40,44.2,no
+A01178,Male,White,40 and over,55.6,no
+A01179,Female,White,Under 40,61.5,no
+A01180,Female,Hispanic,40 and over,54.8,no
+A01181,Female,White,Under 40,46.0,no
+A01182,Female,White,40 and over,65.7,yes
+A01183,Male,White,40 and over,52.5,no
+A01184,Male,Asian,Under 40,48.9,no
+A01185,Female,White,Under 40,46.8,no
+A01186,Male,White,Under 40,43.3,no
+A01187,Male,Hispanic,Under 40,53.2,no
+A01188,Male,Black,Under 40,43.2,no
+A01189,Female,White,40 and over,51.9,no
+A01190,Female,White,Under 40,54.3,no
+A01191,Female,Asian,Under 40,29.9,no
+A01192,Male,White,Under 40,54.5,no
+A01193,Female,Black,40 and over,43.2,no
+A01194,Female,White,40 and over,62.5,yes
+A01195,Male,White,Under 40,63.1,yes
+A01196,Male,White,Under 40,53.6,no
+A01197,Female,Hispanic,Under 40,55.6,no
+A01198,Female,Hispanic,40 and over,53.1,no
+A01199,Male,Asian,Under 40,64.6,yes
+A01200,Male,White,Under 40,57.6,no
+A01201,Male,Hispanic,Under 40,78.3,yes
+A01202,Male,Black,40 and over,60.5,no
+A01203,Female,White,Under 40,75.7,yes
+A01204,Male,White,Under 40,62.6,yes
+A01205,Female,Black,Under 40,61.1,no
+A01206,Male,White,Under 40,57.8,no
+A01207,Female,White,40 and over,69.8,yes
+A01208,Female,White,Under 40,56.4,no
+A01209,Female,Hispanic,Under 40,37.2,no
+A01210,Female,White,40 and over,47.6,no
+A01211,Male,White,40 and over,45.2,no
+A01212,Female,Asian,40 and over,44.5,no
+A01213,Male,Black,Under 40,58.4,no
+A01214,Male,White,40 and over,64.5,yes
+A01215,Male,White,Under 40,63.7,yes
+A01216,Male,Black,40 and over,35.2,no
+A01217,Female,Asian,40 and over,66.0,yes
+A01218,Female,White,Under 40,49.8,no
+A01219,Male,Hispanic,40 and over,67.9,yes
+A01220,Male,White,40 and over,20.9,no
+A01221,Female,Black,Under 40,58.7,no
+A01222,Female,Asian,Under 40,46.2,no
+A01223,Male,Hispanic,Under 40,59.1,no
+A01224,Male,Black,Under 40,37.4,no
+A01225,Male,White,40 and over,61.7,no
+A01226,Female,Asian,Under 40,62.8,yes
+A01227,Male,White,40 and over,50.8,no
+A01228,Male,Hispanic,Under 40,53.6,no
+A01229,Male,White,Under 40,85.2,yes
+A01230,Non-binary,White,Under 40,46.2,no
+A01231,Male,Hispanic,Under 40,66.0,yes
+A01232,Male,White,Under 40,50.8,no
+A01233,Male,White,Under 40,93.8,yes
+A01234,Male,Hispanic,Under 40,69.8,yes
+A01235,Male,White,Under 40,61.2,no
+A01236,Female,White,40 and over,48.1,no
+A01237,Male,White,Under 40,41.2,no
+A01238,Male,White,40 and over,57.7,no
+A01239,Female,White,40 and over,56.6,no
+A01240,Male,White,Under 40,65.3,yes
+A01241,Male,White,40 and over,54.0,no
+A01242,Female,Asian,Under 40,83.5,yes
+A01243,Male,Hispanic,Under 40,34.9,no
+A01244,Female,White,40 and over,46.2,no
+A01245,Male,Hispanic,40 and over,53.5,no
+A01246,Male,Asian,40 and over,67.3,yes
+A01247,Female,Hispanic,Under 40,49.0,no
+A01248,Female,White,Under 40,61.1,no
+A01249,Female,White,Under 40,58.2,no
+A01250,Female,Asian,Under 40,41.0,no
+A01251,Male,,Under 40,32.8,no
+A01252,Female,Black,Under 40,34.5,no
+A01253,Female,White,Under 40,53.4,no
+A01254,Male,Asian,40 and over,70.5,yes
+A01255,Female,Asian,Under 40,34.0,no
+A01256,Male,White,Under 40,53.6,no
+A01257,Female,Asian,Under 40,61.3,no
+A01258,Female,Black,Under 40,49.3,no
+A01259,Male,White,40 and over,45.1,no
+A01260,Male,,Under 40,44.1,no
+A01261,Male,White,Under 40,31.7,no
+A01262,Female,Black,Under 40,64.1,yes
+A01263,Female,Asian,Under 40,57.9,no
+A01264,Female,White,40 and over,49.3,no
+A01265,Female,Asian,Under 40,67.6,yes
+A01266,Female,Asian,Under 40,47.1,no
+A01267,Male,White,40 and over,59.8,no
+A01268,Male,White,Under 40,59.3,no
+A01269,Female,Black,40 and over,82.1,yes
+A01270,Male,Black,Under 40,51.5,no
+A01271,Male,Black,Under 40,60.5,no
+A01272,Female,White,Under 40,51.6,no
+A01273,Male,Hispanic,Under 40,42.3,no
+A01274,Male,White,Under 40,59.7,no
+A01275,Female,White,Under 40,58.7,no
+A01276,Female,Hispanic,Under 40,75.1,yes
+A01277,Female,White,Under 40,46.5,no
+A01278,Female,Black,40 and over,61.5,no
+A01279,Female,White,40 and over,45.0,no
+A01280,Female,White,Under 40,52.4,no
+A01281,Female,Black,Under 40,44.8,no
+A01282,Male,White,Under 40,73.4,yes
+A01283,Female,White,40 and over,47.5,no
+A01284,Female,White,Under 40,44.8,no
+A01285,Male,Black,Under 40,50.1,no
+A01286,Male,White,Under 40,57.1,no
+A01287,Male,Hispanic,Under 40,66.8,yes
+A01288,Female,Black,Under 40,65.5,yes
+A01289,Male,White,Under 40,53.6,no
+A01290,Female,Hispanic,40 and over,53.8,no
+A01291,Female,White,Under 40,59.1,no
+A01292,Male,White,Under 40,72.0,yes
+A01293,Female,Black,40 and over,48.8,no
+A01294,Male,White,Under 40,57.3,no
+A01295,Male,White,40 and over,46.7,no
+A01296,Male,White,Under 40,87.0,yes
+A01297,Female,White,40 and over,45.9,no
+A01298,Male,White,40 and over,39.1,no
+A01299,Male,White,Under 40,75.0,yes
+A01300,Male,White,40 and over,59.3,no
+A01301,Female,Hispanic,Under 40,67.8,yes
+A01302,Female,White,40 and over,49.2,no
+A01303,Male,Black,Under 40,66.2,yes
+A01304,Female,White,Under 40,43.3,no
+A01305,Female,White,Under 40,85.4,yes
+A01306,Female,Asian,40 and over,22.5,no
+A01307,Male,Black,40 and over,29.0,no
+A01308,Male,White,Under 40,37.1,no
+A01309,Female,White,Under 40,41.1,no
+A01310,Female,White,Under 40,55.9,no
+A01311,Male,White,Under 40,65.8,yes
+A01312,Female,Hispanic,40 and over,62.6,yes
+A01313,Male,White,Under 40,72.8,yes
+A01314,Female,White,Under 40,50.5,no
+A01315,Male,Hispanic,Under 40,57.0,no
+A01316,Female,White,Under 40,48.8,no
+A01317,Female,Hispanic,40 and over,51.3,no
+A01318,Male,Black,Under 40,61.4,no
+A01319,Male,Hispanic,Under 40,68.5,yes
+A01320,Female,Asian,Under 40,61.2,no
+A01321,Male,Asian,40 and over,55.4,no
+A01322,Female,Hispanic,40 and over,59.8,no
+A01323,Male,White,Under 40,41.1,no
+A01324,Male,Hispanic,40 and over,53.5,no
+A01325,Female,White,Under 40,64.5,yes
+A01326,Female,White,40 and over,49.8,no
+A01327,Male,White,40 and over,63.8,yes
+A01328,Female,Hispanic,Under 40,47.0,no
+A01329,Female,Asian,Under 40,44.1,no
+A01330,Female,White,Under 40,66.7,yes
+A01331,Female,White,Under 40,57.8,no
+A01332,Male,Black,Under 40,42.2,no
+A01333,Female,Black,Under 40,47.8,no
+A01334,Male,Asian,Under 40,67.7,yes
+A01335,Male,Black,Under 40,63.4,yes
+A01336,Male,Black,Under 40,55.4,no
+A01337,Female,White,Under 40,47.1,no
+A01338,Male,White,40 and over,59.7,no
+A01339,Female,Hispanic,Under 40,45.0,no
+A01340,Female,Hispanic,40 and over,42.9,no
+A01341,Female,Hispanic,Under 40,59.0,no
+A01342,Female,White,Under 40,56.7,no
+A01343,Male,Hispanic,Under 40,41.7,no
+A01344,Female,White,40 and over,65.0,yes
+A01345,Female,,Under 40,48.9,no
+A01346,Female,White,Under 40,59.0,no
+A01347,Female,White,Under 40,52.4,no
+A01348,Male,,Under 40,78.1,yes
+A01349,Male,White,Under 40,65.3,yes
+A01350,Male,White,Under 40,53.7,no
+A01351,Male,Black,Under 40,78.8,yes
+A01352,Female,White,Under 40,72.1,yes
+A01353,Male,White,Under 40,66.1,yes
+A01354,Female,Asian,Under 40,48.0,no
+A01355,Female,White,Under 40,50.3,no
+A01356,Female,White,40 and over,39.8,no
+A01357,Female,Hispanic,Under 40,54.7,no
+A01358,Female,Asian,40 and over,48.1,no
+A01359,Male,White,Under 40,62.4,yes
+A01360,Male,Hispanic,Under 40,65.0,yes
+A01361,Male,White,Under 40,66.8,yes
+A01362,Female,Black,Under 40,62.6,yes
+A01363,Female,Black,Under 40,43.5,no
+A01364,Male,Black,40 and over,63.9,yes
+A01365,Male,White,Under 40,67.5,yes
+A01366,Male,White,Under 40,46.4,no
+A01367,Male,Hispanic,Under 40,70.9,yes
+A01368,Female,Asian,40 and over,61.2,no
+A01369,Male,White,40 and over,63.9,yes
+A01370,Male,White,40 and over,74.2,yes
+A01371,Female,Hispanic,40 and over,25.6,no
+A01372,Female,Asian,Under 40,52.1,no
+A01373,Female,White,Under 40,72.1,yes
+A01374,Female,White,Under 40,64.4,yes
+A01375,Female,Asian,40 and over,75.9,yes
+A01376,Female,Hispanic,Under 40,28.5,no
+A01377,Male,Hispanic,40 and over,52.7,no
+A01378,Male,Black,Under 40,58.2,no
+A01379,Male,White,40 and over,33.5,no
+A01380,Female,White,40 and over,55.7,no
+A01381,Female,Hispanic,40 and over,49.3,no
+A01382,Female,White,Under 40,75.5,yes
+A01383,Male,White,Under 40,57.2,no
+A01384,Male,Hispanic,40 and over,52.0,no
+A01385,Female,White,Under 40,55.0,no
+A01386,Female,Black,Under 40,32.5,no
+A01387,Male,White,Under 40,61.8,yes
+A01388,Male,White,40 and over,46.2,no
+A01389,Female,White,Under 40,45.4,no
+A01390,Male,White,Under 40,61.3,no
+A01391,Female,Hispanic,Under 40,62.4,yes
+A01392,Male,Black,Under 40,39.7,no
+A01393,Male,White,40 and over,58.1,no
+A01394,Male,White,Under 40,42.4,no
+A01395,Male,White,Under 40,47.8,no
+A01396,Female,White,40 and over,58.5,no
+A01397,Female,White,Under 40,50.1,no
+A01398,Female,Black,Under 40,46.4,no
+A01399,Male,Hispanic,Under 40,65.2,yes
+A01400,Female,Hispanic,Under 40,51.6,no
+A01401,Male,White,40 and over,47.3,no
+A01402,Female,Black,Under 40,68.1,yes
+A01403,Female,White,Under 40,45.6,no
+A01404,Female,Black,40 and over,29.6,no
+A01405,Female,Hispanic,40 and over,57.6,no
+A01406,Female,White,Under 40,59.8,no
+A01407,Male,White,Under 40,48.8,no
+A01408,Male,Hispanic,Under 40,60.8,no
+A01409,Female,White,Under 40,71.4,yes
+A01410,Male,,Under 40,71.7,yes
+A01411,Female,Hispanic,Under 40,65.9,yes
+A01412,Female,White,40 and over,46.0,no
+A01413,Male,White,Under 40,62.6,yes
+A01414,Female,White,Under 40,34.5,no
+A01415,Male,White,Under 40,47.6,no
+A01416,Male,White,Under 40,55.1,no
+A01417,Male,White,Under 40,84.3,yes
+A01418,Female,Black,Under 40,27.4,no
+A01419,Male,White,Under 40,54.1,no
+A01420,Male,White,Under 40,78.0,yes
+A01421,Male,Black,Under 40,43.1,no
+A01422,Male,White,Under 40,63.8,yes
+A01423,Male,White,40 and over,48.8,no
+A01424,Male,White,40 and over,68.2,yes
+A01425,Female,Asian,Under 40,55.1,no
+A01426,Female,White,Under 40,45.6,no
+A01427,Female,White,Under 40,47.3,no
+A01428,Female,White,Under 40,86.8,yes
+A01429,Male,White,Under 40,65.9,yes
+A01430,Male,White,Under 40,49.6,no
+A01431,Female,White,40 and over,54.8,no
+A01432,Male,White,Under 40,72.4,yes
+A01433,Male,White,40 and over,61.1,no
+A01434,Male,White,Under 40,54.7,no
+A01435,Female,Asian,Under 40,40.8,no
+A01436,Female,Asian,Under 40,47.3,no
+A01437,Female,Hispanic,Under 40,50.6,no
+A01438,Female,White,Under 40,61.4,no
+A01439,Female,White,Under 40,62.0,yes
+A01440,Female,Hispanic,Under 40,68.6,yes
+A01441,Female,White,40 and over,69.9,yes
+A01442,Female,Asian,Under 40,62.7,yes
+A01443,Male,Asian,Under 40,77.0,yes
+A01444,Male,Hispanic,Under 40,65.2,yes
+A01445,Male,White,Under 40,56.9,no
+A01446,Female,White,Under 40,72.6,yes
+A01447,Female,Hispanic,Under 40,55.8,no
+A01448,Male,White,40 and over,59.9,no
+A01449,Female,White,40 and over,46.0,no
+A01450,Male,,40 and over,87.4,yes
+A01451,Female,Hispanic,Under 40,66.8,yes
+A01452,Male,Hispanic,Under 40,97.8,yes
+A01453,Female,Asian,Under 40,56.0,no
+A01454,Female,White,40 and over,67.6,yes
+A01455,Female,Black,Under 40,32.8,no
+A01456,Male,White,Under 40,62.6,yes
+A01457,Male,White,Under 40,46.9,no
+A01458,Male,Black,Under 40,66.1,yes
+A01459,Male,White,Under 40,89.5,yes
+A01460,Male,,Under 40,50.3,no
+A01461,Male,White,40 and over,47.8,no
+A01462,Male,Asian,Under 40,32.3,no
+A01463,Male,White,Under 40,45.4,no
+A01464,Male,Hispanic,Under 40,73.8,yes
+A01465,Female,White,Under 40,59.6,no
+A01466,Female,White,40 and over,61.6,no
+A01467,Female,Hispanic,Under 40,60.9,no
+A01468,Female,White,Under 40,48.7,no
+A01469,Female,White,Under 40,64.5,yes
+A01470,Female,Asian,Under 40,48.1,no
+A01471,Female,White,Under 40,53.0,no
+A01472,Male,White,Under 40,44.7,no
+A01473,Male,White,40 and over,58.7,no
+A01474,Male,White,40 and over,50.0,no
+A01475,Male,Hispanic,Under 40,60.7,no
+A01476,Male,White,Under 40,53.6,no
+A01477,Female,Hispanic,Under 40,58.1,no
+A01478,Male,Asian,40 and over,37.4,no
+A01479,Male,White,40 and over,50.2,no
+A01480,Female,Hispanic,40 and over,53.0,no
+A01481,Male,Black,40 and over,49.3,no
+A01482,Female,Hispanic,Under 40,42.2,no
+A01483,Female,Black,40 and over,44.2,no
+A01484,Male,White,Under 40,78.2,yes
+A01485,Male,White,40 and over,67.0,yes
+A01486,Male,Black,Under 40,52.7,no
+A01487,Male,White,Under 40,57.8,no
+A01488,Female,White,40 and over,51.7,no
+A01489,Female,Hispanic,40 and over,41.4,no
+A01490,Female,White,Under 40,52.4,no
+A01491,Male,White,Under 40,28.4,no
+A01492,Female,White,Under 40,31.9,no
+A01493,Female,White,Under 40,66.6,yes
+A01494,Male,Hispanic,Under 40,42.1,no
+A01495,Male,White,Under 40,58.8,no
+A01496,Female,Black,Under 40,66.7,yes
+A01497,Male,White,Under 40,57.5,no
+A01498,Male,White,Under 40,38.6,no
+A01499,Male,,40 and over,77.6,yes
+A01500,Male,White,40 and over,61.0,no
+A01501,Male,Asian,Under 40,49.6,no
+A01502,Female,Hispanic,Under 40,49.6,no
+A01503,Female,Black,40 and over,19.7,no
+A01504,Male,,Under 40,49.2,no
+A01505,Female,Black,40 and over,60.4,no
+A01506,Female,Black,Under 40,46.7,no
+A01507,Male,Asian,Under 40,49.5,no
+A01508,Female,Hispanic,Under 40,77.2,yes
+A01509,Male,Hispanic,Under 40,51.7,no
+A01510,Male,Black,Under 40,58.8,no
+A01511,Female,Black,40 and over,49.4,no
+A01512,Female,White,Under 40,27.9,no
+A01513,Female,Hispanic,Under 40,35.7,no
+A01514,Male,White,Under 40,52.6,no
+A01515,Male,Asian,Under 40,66.5,yes
+A01516,Male,Asian,Under 40,49.8,no
+A01517,Female,White,Under 40,50.8,no
+A01518,Male,White,40 and over,71.6,yes
+A01519,Male,White,40 and over,57.6,no
+A01520,Male,Hispanic,Under 40,50.4,no
+A01521,Female,Asian,40 and over,67.7,yes
+A01522,Male,Black,40 and over,58.8,no
+A01523,Male,White,40 and over,63.2,yes
+A01524,Male,Hispanic,40 and over,47.0,no
+A01525,Male,White,Under 40,53.8,no
+A01526,Male,Asian,Under 40,58.3,no
+A01527,Male,Black,Under 40,56.6,no
+A01528,Female,White,Under 40,36.9,no
+A01529,Male,White,40 and over,57.1,no
+A01530,Female,Asian,Under 40,61.8,yes
+A01531,Female,Hispanic,Under 40,52.5,no
+A01532,Female,Black,40 and over,39.6,no
+A01533,Female,White,Under 40,52.2,no
+A01534,Male,Hispanic,40 and over,59.5,no
+A01535,Male,Hispanic,Under 40,50.5,no
+A01536,Female,Hispanic,Under 40,61.6,no
+A01537,Female,White,40 and over,42.1,no
+A01538,Female,Asian,40 and over,40.5,no
+A01539,Female,Black,40 and over,43.6,no
+A01540,Female,White,40 and over,60.3,no
+A01541,Female,White,40 and over,39.3,no
+A01542,Male,Asian,Under 40,61.4,no
+A01543,Female,Black,40 and over,59.6,no
+A01544,Female,White,Under 40,48.8,no
+A01545,Female,White,40 and over,73.8,yes
+A01546,Female,Asian,Under 40,41.7,no
+A01547,Male,Black,40 and over,15.5,no
+A01548,Female,Hispanic,40 and over,68.1,yes
+A01549,Female,Hispanic,Under 40,55.2,no
+A01550,Female,White,40 and over,37.5,no
+A01551,Male,White,40 and over,56.1,no
+A01552,Female,Black,40 and over,55.5,no
+A01553,Male,Black,Under 40,56.5,no
+A01554,Male,Black,Under 40,55.8,no
+A01555,Male,White,Under 40,53.6,no
+A01556,Male,Black,Under 40,56.6,no
+A01557,Female,White,Under 40,44.0,no
+A01558,Male,Black,Under 40,53.5,no
+A01559,Female,White,Under 40,62.1,yes
+A01560,Female,Hispanic,Under 40,30.3,no
+A01561,Male,Black,Under 40,69.3,yes
+A01562,Male,White,40 and over,61.2,no
+A01563,Male,White,Under 40,43.5,no
+A01564,Female,White,Under 40,51.2,no
+A01565,Female,Hispanic,Under 40,52.6,no
+A01566,Female,White,Under 40,69.8,yes
+A01567,Male,White,40 and over,41.5,no
+A01568,Male,Black,Under 40,70.8,yes
+A01569,Male,White,40 and over,47.0,no
+A01570,Male,White,Under 40,46.9,no
+A01571,Female,Hispanic,Under 40,32.3,no
+A01572,Male,Hispanic,Under 40,66.2,yes
+A01573,Female,Hispanic,Under 40,53.1,no
+A01574,Male,Black,40 and over,36.0,no
+A01575,Male,White,40 and over,78.5,yes
+A01576,Female,Black,Under 40,51.5,no
+A01577,Male,White,Under 40,63.2,yes
+A01578,Male,White,Under 40,45.2,no
+A01579,Male,White,Under 40,69.3,yes
+A01580,Male,Hispanic,Under 40,58.0,no
+A01581,Female,Hispanic,Under 40,59.1,no
+A01582,Male,Hispanic,Under 40,72.3,yes
+A01583,Female,White,Under 40,45.7,no
+A01584,Male,White,40 and over,69.8,yes
+A01585,Female,Hispanic,Under 40,62.5,yes
+A01586,Male,White,40 and over,59.2,no
+A01587,Male,White,40 and over,48.8,no
+A01588,Female,Asian,40 and over,36.5,no
+A01589,Female,White,Under 40,61.1,no
+A01590,Male,White,40 and over,66.1,yes
+A01591,Female,White,40 and over,49.8,no
+A01592,Female,White,Under 40,65.2,yes
+A01593,Female,White,Under 40,47.3,no
+A01594,Male,Hispanic,40 and over,55.4,no
+A01595,Female,Asian,40 and over,38.4,no
+A01596,Female,White,40 and over,45.8,no
+A01597,Male,White,40 and over,56.4,no
+A01598,Male,White,Under 40,58.0,no
+A01599,Male,White,Under 40,56.0,no
+A01600,Male,White,40 and over,47.2,no
+A01601,Female,Hispanic,Under 40,54.1,no
+A01602,Female,Black,Under 40,55.9,no
+A01603,Male,White,Under 40,64.0,yes
+A01604,Female,Hispanic,Under 40,50.2,no
+A01605,Male,White,Under 40,70.6,yes
+A01606,Male,Asian,Under 40,57.1,no
+A01607,Male,Asian,Under 40,72.0,yes
+A01608,Male,Black,Under 40,36.2,no
+A01609,Male,White,40 and over,52.2,no
+A01610,Male,White,40 and over,43.7,no
+A01611,Female,Asian,Under 40,61.4,no
+A01612,Male,White,Under 40,47.2,no
+A01613,Female,White,Under 40,68.4,yes
+A01614,Female,,40 and over,37.0,no
+A01615,Male,White,40 and over,51.7,no
+A01616,Female,Asian,Under 40,40.8,no
+A01617,Male,Hispanic,Under 40,84.7,yes
+A01618,Female,White,Under 40,62.0,yes
+A01619,Non-binary,Hispanic,Under 40,73.5,yes
+A01620,Male,Black,Under 40,73.4,yes
+A01621,Female,Asian,Under 40,53.4,no
+A01622,Non-binary,White,40 and over,56.0,no
+A01623,Male,Hispanic,Under 40,53.3,no
+A01624,Male,White,Under 40,46.8,no
+A01625,Male,White,40 and over,45.7,no
+A01626,Female,White,Under 40,61.6,no
+A01627,Male,Asian,Under 40,24.1,no
+A01628,Female,White,Under 40,54.1,no
+A01629,Female,White,Under 40,83.4,yes
+A01630,Male,Asian,40 and over,59.8,no
+A01631,Male,Hispanic,Under 40,56.9,no
+A01632,Male,Black,40 and over,38.9,no
+A01633,Female,White,40 and over,62.1,yes
+A01634,Female,White,Under 40,25.8,no
+A01635,Male,Hispanic,Under 40,60.7,no
+A01636,Male,Asian,Under 40,45.8,no
+A01637,Male,Black,Under 40,53.7,no
+A01638,Female,White,Under 40,41.4,no
+A01639,Female,Black,Under 40,40.2,no
+A01640,Female,,Under 40,65.0,yes
+A01641,Female,Hispanic,Under 40,39.8,no
+A01642,Female,White,Under 40,62.1,yes
+A01643,Male,Asian,Under 40,49.6,no
+A01644,Female,Asian,40 and over,53.3,no
+A01645,Female,White,40 and over,54.9,no
+A01646,Female,White,40 and over,38.1,no
+A01647,Male,Hispanic,Under 40,29.0,no
+A01648,Male,White,Under 40,40.6,no
+A01649,Female,Hispanic,Under 40,61.4,no
+A01650,Female,Asian,40 and over,34.4,no
+A01651,Male,White,Under 40,52.0,no
+A01652,Male,Hispanic,Under 40,62.3,yes
+A01653,Female,White,Under 40,51.2,no
+A01654,Male,White,40 and over,65.5,yes
+A01655,Female,Asian,40 and over,43.3,no
+A01656,Female,White,Under 40,71.5,yes
+A01657,Male,White,Under 40,70.9,yes
+A01658,Female,White,Under 40,67.8,yes
+A01659,Male,White,Under 40,51.7,no
+A01660,Male,White,Under 40,55.0,no
+A01661,Female,Asian,Under 40,59.3,no
+A01662,Female,White,Under 40,63.0,yes
+A01663,Male,White,Under 40,43.5,no
+A01664,Male,White,40 and over,66.5,yes
+A01665,Female,,Under 40,52.1,no
+A01666,Female,White,40 and over,40.3,no
+A01667,Female,Hispanic,Under 40,46.9,no
+A01668,Female,White,40 and over,49.6,no
+A01669,Male,White,40 and over,49.9,no
+A01670,Female,White,40 and over,52.9,no
+A01671,Male,White,Under 40,57.5,no
+A01672,Female,Hispanic,40 and over,58.4,no
+A01673,Male,Asian,Under 40,62.7,yes
+A01674,Female,White,Under 40,59.4,no
+A01675,Male,Black,Under 40,54.7,no
+A01676,Male,White,Under 40,93.9,yes
+A01677,Male,White,40 and over,66.9,yes
+A01678,Female,Asian,Under 40,68.7,yes
+A01679,Female,White,40 and over,68.1,yes
+A01680,Male,White,Under 40,57.7,no
+A01681,Female,,Under 40,48.5,no
+A01682,Female,White,40 and over,43.8,no
+A01683,Female,White,Under 40,49.1,no
+A01684,Female,Asian,Under 40,45.0,no
+A01685,Female,White,Under 40,41.9,no
+A01686,Male,Asian,Under 40,62.3,yes
+A01687,Female,Hispanic,Under 40,52.2,no
+A01688,Male,Hispanic,Under 40,64.1,yes
+A01689,Female,Hispanic,40 and over,63.2,yes
+A01690,Male,White,Under 40,71.5,yes
+A01691,Male,White,Under 40,66.2,yes
+A01692,Female,White,Under 40,67.5,yes
+A01693,Male,White,40 and over,63.1,yes
+A01694,Male,Asian,40 and over,59.6,no
+A01695,Male,Black,40 and over,41.6,no
+A01696,Female,White,40 and over,48.4,no
+A01697,Female,White,Under 40,72.1,yes
+A01698,Male,Hispanic,40 and over,63.1,yes
+A01699,Female,White,40 and over,47.0,no
+A01700,Female,White,40 and over,40.2,no
+A01701,Female,Hispanic,Under 40,48.8,no
+A01702,Male,Asian,Under 40,73.0,yes
+A01703,Male,White,40 and over,55.0,no
+A01704,Female,White,40 and over,35.8,no
+A01705,Male,White,Under 40,70.5,yes
+A01706,Female,Hispanic,Under 40,84.1,yes
+A01707,Male,Black,Under 40,48.1,no
+A01708,Male,White,Under 40,58.2,no
+A01709,Male,Black,40 and over,37.2,no
+A01710,Female,White,Under 40,31.1,no
+A01711,Male,White,Under 40,60.9,no
+A01712,Male,Asian,40 and over,47.1,no
+A01713,Female,White,Under 40,77.3,yes
+A01714,Male,White,40 and over,48.9,no
+A01715,Male,Hispanic,Under 40,71.4,yes
+A01716,Female,Black,40 and over,31.7,no
+A01717,Male,Asian,Under 40,75.2,yes
+A01718,Male,Hispanic,Under 40,46.6,no
+A01719,Female,Hispanic,40 and over,22.2,no
+A01720,Male,White,Under 40,87.6,yes
+A01721,Female,Black,Under 40,49.1,no
+A01722,Female,Asian,40 and over,64.0,yes
+A01723,Male,White,Under 40,51.2,no
+A01724,Male,Asian,40 and over,47.3,no
+A01725,Male,White,Under 40,56.5,no
+A01726,Female,,40 and over,56.1,no
+A01727,Male,White,Under 40,69.5,yes
+A01728,Female,Black,Under 40,51.4,no
+A01729,Male,Black,Under 40,47.0,no
+A01730,Male,Hispanic,Under 40,76.6,yes
+A01731,Female,White,Under 40,40.8,no
+A01732,Female,Asian,40 and over,54.5,no
+A01733,Male,Hispanic,Under 40,62.3,yes
+A01734,Male,,Under 40,68.5,yes
+A01735,Female,White,Under 40,52.2,no
+A01736,Male,White,40 and over,50.6,no
+A01737,Female,White,Under 40,72.6,yes
+A01738,Male,White,Under 40,56.6,no
+A01739,Male,,40 and over,63.2,yes
+A01740,Non-binary,Black,40 and over,54.0,no
+A01741,Female,White,40 and over,49.7,no
+A01742,Female,Black,40 and over,59.3,no
+A01743,Male,Asian,Under 40,61.0,no
+A01744,Female,Asian,Under 40,54.9,no
+A01745,Female,Black,Under 40,45.5,no
+A01746,Female,Asian,Under 40,40.1,no
+A01747,Male,White,Under 40,97.0,yes
+A01748,Male,White,40 and over,73.7,yes
+A01749,Male,Asian,Under 40,57.7,no
+A01750,Male,Hispanic,Under 40,72.3,yes
+A01751,Male,White,Under 40,64.6,yes
+A01752,Male,White,Under 40,53.5,no
+A01753,Male,White,40 and over,46.9,no
+A01754,Female,Black,Under 40,52.9,no
+A01755,Female,White,40 and over,57.2,no
+A01756,Male,Asian,40 and over,60.8,no
+A01757,Female,White,40 and over,41.7,no
+A01758,Female,White,Under 40,50.3,no
+A01759,Male,,Under 40,76.5,yes
+A01760,Female,White,Under 40,65.4,yes
+A01761,Male,White,Under 40,52.9,no
+A01762,Female,Hispanic,Under 40,56.1,no
+A01763,Male,White,Under 40,50.8,no
+A01764,Male,White,40 and over,44.6,no
+A01765,Male,White,Under 40,44.6,no
+A01766,Female,White,40 and over,37.9,no
+A01767,Male,White,Under 40,45.2,no
+A01768,Male,,Under 40,63.4,yes
+A01769,Female,White,Under 40,56.3,no
+A01770,Male,,Under 40,51.0,no
+A01771,Male,White,Under 40,65.4,yes
+A01772,Female,,Under 40,51.0,no
+A01773,Female,White,40 and over,32.1,no
+A01774,Male,White,Under 40,39.8,no
+A01775,Female,White,Under 40,40.2,no
+A01776,Female,Hispanic,Under 40,52.2,no
+A01777,Male,White,Under 40,50.9,no
+A01778,Male,White,Under 40,57.6,no
+A01779,Female,Asian,Under 40,66.9,yes
+A01780,Male,Hispanic,Under 40,60.3,no
+A01781,Male,White,Under 40,48.7,no
+A01782,Non-binary,Asian,40 and over,60.1,no
+A01783,Male,Hispanic,Under 40,80.1,yes
+A01784,Male,Black,Under 40,58.0,no
+A01785,Female,Asian,Under 40,67.9,yes
+A01786,Female,White,40 and over,52.4,no
+A01787,Male,Hispanic,Under 40,52.9,no
+A01788,Male,Hispanic,40 and over,54.9,no
+A01789,Male,White,Under 40,79.3,yes
+A01790,Male,White,Under 40,72.7,yes
+A01791,Male,White,Under 40,94.2,yes
+A01792,Female,Hispanic,40 and over,49.4,no
+A01793,Male,,40 and over,81.7,yes
+A01794,Female,Hispanic,Under 40,41.4,no
+A01795,Female,White,40 and over,62.9,yes
+A01796,Female,,Under 40,61.7,no
+A01797,Male,Black,40 and over,40.6,no
+A01798,Male,Hispanic,40 and over,62.6,yes
+A01799,Female,Hispanic,40 and over,38.0,no
+A01800,Male,White,Under 40,54.5,no
+A01801,Female,White,Under 40,53.0,no
+A01802,Male,White,40 and over,35.0,no
+A01803,Male,Black,Under 40,42.0,no
+A01804,Female,White,40 and over,46.3,no
+A01805,Male,Asian,Under 40,58.7,no
+A01806,Female,White,Under 40,71.3,yes
+A01807,Female,Asian,Under 40,46.7,no
+A01808,Male,White,Under 40,47.9,no
+A01809,Male,Hispanic,Under 40,64.5,yes
+A01810,Male,White,Under 40,65.5,yes
+A01811,Male,White,Under 40,54.0,no
+A01812,Female,White,Under 40,62.5,yes
+A01813,Female,White,Under 40,55.9,no
+A01814,Male,Hispanic,Under 40,60.1,no
+A01815,Female,White,40 and over,43.2,no
+A01816,Male,Asian,Under 40,62.2,yes
+A01817,Male,Black,Under 40,46.0,no
+A01818,Male,Black,Under 40,68.1,yes
+A01819,Female,White,Under 40,69.6,yes
+A01820,Male,White,40 and over,33.5,no
+A01821,Female,White,Under 40,71.1,yes
+A01822,Male,White,40 and over,36.9,no
+A01823,Female,Black,Under 40,51.2,no
+A01824,Female,Hispanic,Under 40,66.7,yes
+A01825,Female,White,Under 40,47.5,no
+A01826,Male,Hispanic,Under 40,46.9,no
+A01827,Male,White,Under 40,62.9,yes
+A01828,Female,Asian,Under 40,60.8,no
+A01829,Female,White,Under 40,54.3,no
+A01830,Female,Black,Under 40,49.5,no
+A01831,Female,Hispanic,Under 40,42.5,no
+A01832,Female,Asian,Under 40,49.2,no
+A01833,Female,Black,40 and over,64.5,yes
+A01834,Male,Hispanic,Under 40,56.4,no
+A01835,Male,,40 and over,57.3,no
+A01836,Female,White,40 and over,66.2,yes
+A01837,Female,Hispanic,Under 40,38.2,no
+A01838,Male,,40 and over,62.3,yes
+A01839,Male,White,Under 40,31.5,no
+A01840,Female,White,Under 40,57.8,no
+A01841,Female,Black,Under 40,60.9,no
+A01842,Female,White,Under 40,65.5,yes
+A01843,Female,White,Under 40,52.1,no
+A01844,Female,Black,40 and over,48.1,no
+A01845,Female,White,Under 40,56.3,no
+A01846,Male,White,Under 40,46.0,no
+A01847,Female,White,Under 40,33.6,no
+A01848,Female,Black,40 and over,64.6,yes
+A01849,Male,Black,40 and over,45.4,no
+A01850,Male,Black,Under 40,55.8,no
+A01851,Female,Hispanic,Under 40,48.9,no
+A01852,Male,White,Under 40,52.3,no
+A01853,Male,White,Under 40,26.4,no
+A01854,Female,White,40 and over,53.8,no
+A01855,Female,White,40 and over,46.1,no
+A01856,Female,Asian,Under 40,36.3,no
+A01857,Male,White,40 and over,44.8,no
+A01858,Female,White,Under 40,58.3,no
+A01859,Female,Asian,Under 40,61.5,no
+A01860,Female,White,Under 40,51.8,no
+A01861,Female,Asian,40 and over,34.6,no
+A01862,Male,Asian,Under 40,59.1,no
+A01863,Female,Asian,Under 40,57.4,no
+A01864,Male,Black,Under 40,59.5,no
+A01865,Female,White,40 and over,41.0,no
+A01866,Male,Asian,40 and over,51.6,no
+A01867,Male,White,Under 40,51.2,no
+A01868,Male,Asian,Under 40,62.9,yes
+A01869,Male,Asian,40 and over,48.6,no
+A01870,Female,White,40 and over,52.7,no
+A01871,Female,White,40 and over,67.4,yes
+A01872,Female,Hispanic,Under 40,56.2,no
+A01873,Male,White,40 and over,54.5,no
+A01874,Female,White,Under 40,60.7,no
+A01875,Male,White,40 and over,68.1,yes
+A01876,Male,White,Under 40,63.1,yes
+A01877,Female,White,40 and over,48.8,no
+A01878,Female,White,Under 40,51.3,no
+A01879,Male,Asian,40 and over,58.1,no
+A01880,Male,Hispanic,Under 40,53.3,no
+A01881,Non-binary,Black,Under 40,54.3,no
+A01882,Male,Black,40 and over,53.2,no
+A01883,Female,White,40 and over,50.3,no
+A01884,Male,White,40 and over,63.4,yes
+A01885,Male,Black,Under 40,69.4,yes
+A01886,Male,Hispanic,Under 40,58.6,no
+A01887,Female,White,Under 40,62.0,yes
+A01888,Female,Hispanic,Under 40,57.7,no
+A01889,Female,Asian,Under 40,58.1,no
+A01890,Male,White,Under 40,75.5,yes
+A01891,Male,,Under 40,66.6,yes
+A01892,Female,White,40 and over,65.4,yes
+A01893,Female,White,Under 40,38.9,no
+A01894,Female,Black,Under 40,37.0,no
+A01895,Female,White,Under 40,60.4,no
+A01896,Male,White,Under 40,80.1,yes
+A01897,Male,Asian,40 and over,54.1,no
+A01898,Male,White,40 and over,58.6,no
+A01899,Male,White,Under 40,57.1,no
+A01900,Female,Hispanic,40 and over,42.5,no
+A01901,Male,White,Under 40,59.9,no
+A01902,Male,Black,40 and over,50.0,no
+A01903,Male,Asian,Under 40,50.3,no
+A01904,Female,Asian,Under 40,55.9,no
+A01905,Female,White,Under 40,46.8,no
+A01906,Female,Asian,40 and over,41.0,no
+A01907,Female,White,40 and over,36.7,no
+A01908,Male,White,Under 40,50.0,no
+A01909,Male,Black,Under 40,71.5,yes
+A01910,Male,White,40 and over,72.3,yes
+A01911,Male,Asian,Under 40,61.8,yes
+A01912,Female,Hispanic,Under 40,50.2,no
+A01913,Female,Asian,40 and over,55.3,no
+A01914,Male,Asian,Under 40,60.2,no
+A01915,Male,White,Under 40,64.5,yes
+A01916,Female,White,Under 40,66.8,yes
+A01917,Male,Black,40 and over,47.5,no
+A01918,Male,Black,40 and over,42.3,no
+A01919,Male,White,40 and over,70.0,yes
+A01920,Male,Asian,Under 40,90.6,yes
+A01921,Female,Black,40 and over,34.7,no
+A01922,Female,Hispanic,Under 40,57.4,no
+A01923,Female,White,Under 40,65.7,yes
+A01924,Male,White,40 and over,57.9,no
+A01925,Female,White,Under 40,71.2,yes
+A01926,Female,Hispanic,Under 40,39.8,no
+A01927,Female,Black,Under 40,57.6,no
+A01928,Female,White,40 and over,67.9,yes
+A01929,Male,White,40 and over,42.2,no
+A01930,Male,White,Under 40,60.6,no
+A01931,Female,,40 and over,47.0,no
+A01932,Male,White,40 and over,48.2,no
+A01933,Male,Black,40 and over,44.5,no
+A01934,Male,Hispanic,40 and over,74.6,yes
+A01935,Female,White,Under 40,78.7,yes
+A01936,Male,White,Under 40,71.4,yes
+A01937,Male,White,Under 40,54.2,no
+A01938,Male,White,Under 40,46.3,no
+A01939,Male,White,40 and over,80.0,yes
+A01940,Female,White,Under 40,38.6,no
+A01941,Female,White,Under 40,76.6,yes
+A01942,Female,White,40 and over,45.6,no
+A01943,Female,Hispanic,40 and over,75.8,yes
+A01944,Male,White,Under 40,72.4,yes
+A01945,Male,Black,40 and over,55.4,no
+A01946,Female,Hispanic,Under 40,48.5,no
+A01947,Male,White,Under 40,69.2,yes
+A01948,Female,,Under 40,50.2,no
+A01949,Male,White,Under 40,59.5,no
+A01950,Male,Asian,40 and over,47.0,no
+A01951,Male,Asian,40 and over,32.6,no
+A01952,Male,Black,Under 40,46.4,no
+A01953,Female,White,Under 40,70.2,yes
+A01954,Female,,Under 40,40.8,no
+A01955,Female,White,Under 40,67.8,yes
+A01956,Female,Hispanic,Under 40,51.5,no
+A01957,Male,White,Under 40,69.3,yes
+A01958,Male,White,Under 40,57.4,no
+A01959,Female,White,40 and over,47.2,no
+A01960,Male,White,40 and over,55.7,no
+A01961,Female,Black,Under 40,49.2,no
+A01962,Male,White,Under 40,72.5,yes
+A01963,Female,Black,Under 40,57.5,no
+A01964,Female,Black,Under 40,47.7,no
+A01965,Male,White,Under 40,41.9,no
+A01966,Female,White,Under 40,77.7,yes
+A01967,Male,White,Under 40,44.0,no
+A01968,Female,White,Under 40,66.9,yes
+A01969,Male,Black,Under 40,58.0,no
+A01970,Female,White,Under 40,60.0,no
+A01971,Male,White,40 and over,54.9,no
+A01972,Female,White,40 and over,60.0,no
+A01973,Male,White,40 and over,48.3,no
+A01974,Male,Black,Under 40,41.7,no
+A01975,Female,White,40 and over,39.0,no
+A01976,Female,Hispanic,40 and over,61.2,no
+A01977,Female,White,Under 40,56.9,no
+A01978,Female,Hispanic,Under 40,63.2,yes
+A01979,Male,Asian,40 and over,75.5,yes
+A01980,Female,White,40 and over,43.2,no
+A01981,Male,Black,Under 40,41.4,no
+A01982,Female,Black,Under 40,54.9,no
+A01983,Female,Asian,Under 40,64.1,yes
+A01984,Male,White,40 and over,47.0,no
+A01985,Female,Black,Under 40,47.8,no
+A01986,Male,Black,40 and over,51.4,no
+A01987,Female,White,Under 40,59.8,no
+A01988,Male,White,Under 40,51.7,no
+A01989,Male,White,Under 40,31.9,no
+A01990,Female,Black,Under 40,54.8,no
+A01991,Male,White,40 and over,44.3,no
+A01992,Female,White,40 and over,45.7,no
+A01993,Male,White,Under 40,52.4,no
+A01994,Female,Hispanic,Under 40,52.4,no
+A01995,Male,White,Under 40,69.0,yes
+A01996,Male,,Under 40,75.0,yes
+A01997,Male,White,40 and over,30.4,no
+A01998,Female,Hispanic,Under 40,56.7,no
+A01999,Female,White,Under 40,49.6,no
+A02000,Male,White,40 and over,49.9,no
+A02001,Male,Hispanic,40 and over,46.9,no
+A02002,Female,Asian,40 and over,68.5,yes
+A02003,Male,Black,Under 40,79.5,yes
+A02004,Male,White,40 and over,36.7,no
+A02005,Male,Hispanic,40 and over,40.5,no
+A02006,Male,Black,Under 40,56.4,no
+A02007,Male,White,Under 40,54.7,no
+A02008,Male,White,40 and over,55.2,no
+A02009,Female,White,40 and over,45.6,no
+A02010,Male,Black,40 and over,35.9,no
+A02011,Male,Black,Under 40,37.4,no
+A02012,Female,Hispanic,40 and over,58.7,no
+A02013,Male,Black,Under 40,57.3,no
+A02014,Male,Asian,40 and over,57.0,no
+A02015,Female,Hispanic,40 and over,25.5,no
+A02016,Female,White,Under 40,60.0,no
+A02017,Male,White,Under 40,68.0,yes
+A02018,Female,White,Under 40,48.1,no
+A02019,Male,White,Under 40,58.1,no
+A02020,Male,White,Under 40,60.1,no
+A02021,Male,White,Under 40,61.9,yes
+A02022,Male,White,Under 40,66.6,yes
+A02023,Female,White,Under 40,48.0,no
+A02024,Female,White,Under 40,81.4,yes
+A02025,Female,White,Under 40,69.8,yes
+A02026,Female,Hispanic,Under 40,63.0,yes
+A02027,Male,Black,Under 40,60.4,no
+A02028,Male,White,Under 40,77.2,yes
+A02029,Female,White,40 and over,32.6,no
+A02030,Male,White,Under 40,52.7,no
+A02031,Female,White,Under 40,53.4,no
+A02032,Male,White,Under 40,53.7,no
+A02033,Male,,Under 40,63.2,yes
+A02034,Male,White,Under 40,59.0,no
+A02035,Male,White,40 and over,60.2,no
+A02036,Female,White,Under 40,57.3,no
+A02037,Female,Hispanic,Under 40,77.6,yes
+A02038,Female,Asian,40 and over,46.0,no
+A02039,Male,Black,Under 40,49.4,no
+A02040,Female,Black,Under 40,57.6,no
+A02041,Male,Black,40 and over,66.8,yes
+A02042,Male,Black,Under 40,65.1,yes
+A02043,Male,White,40 and over,48.3,no
+A02044,Female,Hispanic,Under 40,51.7,no
+A02045,Male,Black,40 and over,40.5,no
+A02046,Female,Hispanic,Under 40,67.0,yes
+A02047,Male,White,Under 40,59.5,no
+A02048,Female,Asian,Under 40,65.1,yes
+A02049,Male,Hispanic,Under 40,56.5,no
+A02050,Male,Black,Under 40,52.5,no
+A02051,Male,White,Under 40,53.6,no
+A02052,Male,White,40 and over,79.5,yes
+A02053,Male,White,40 and over,69.8,yes
+A02054,Female,Hispanic,Under 40,35.9,no
+A02055,Male,Hispanic,Under 40,75.7,yes
+A02056,Non-binary,Asian,Under 40,47.5,no
+A02057,Male,Black,Under 40,38.7,no
+A02058,Female,White,40 and over,51.1,no
+A02059,Male,Hispanic,40 and over,36.4,no
+A02060,Male,White,Under 40,59.0,no
+A02061,Male,White,Under 40,68.1,yes
+A02062,Male,White,40 and over,58.3,no
+A02063,Male,Asian,Under 40,70.5,yes
+A02064,Female,Asian,Under 40,52.2,no
+A02065,Male,White,Under 40,59.5,no
+A02066,Male,White,40 and over,59.6,no
+A02067,Male,White,40 and over,47.9,no
+A02068,Female,Hispanic,40 and over,62.4,yes
+A02069,Male,Hispanic,Under 40,65.4,yes
+A02070,Male,Black,Under 40,60.7,no
+A02071,Female,White,Under 40,69.6,yes
+A02072,Female,Asian,Under 40,60.6,no
+A02073,Male,Hispanic,Under 40,22.0,no
+A02074,Male,White,40 and over,44.3,no
+A02075,Female,Asian,Under 40,47.8,no
+A02076,Male,Asian,40 and over,58.9,no
+A02077,Female,,40 and over,27.7,no
+A02078,Female,Black,40 and over,43.1,no
+A02079,Male,Black,Under 40,43.6,no
+A02080,Male,White,Under 40,61.3,no
+A02081,Male,Black,40 and over,45.1,no
+A02082,Female,White,40 and over,60.4,no
+A02083,Male,White,Under 40,79.8,yes
+A02084,Male,,Under 40,46.4,no
+A02085,Female,White,Under 40,66.1,yes
+A02086,Female,Hispanic,Under 40,55.9,no
+A02087,Female,White,Under 40,61.0,no
+A02088,Male,Asian,Under 40,63.9,yes
+A02089,Male,Hispanic,Under 40,51.2,no
+A02090,Female,White,40 and over,72.1,yes
+A02091,Female,Asian,40 and over,56.1,no
+A02092,Male,White,Under 40,61.6,no
+A02093,Male,White,Under 40,65.8,yes
+A02094,Male,Hispanic,Under 40,81.6,yes
+A02095,Female,Asian,40 and over,35.0,no
+A02096,Male,Hispanic,Under 40,56.5,no
+A02097,Female,White,Under 40,71.5,yes
+A02098,Male,Hispanic,Under 40,58.5,no
+A02099,Male,Black,Under 40,39.1,no
+A02100,Male,Asian,Under 40,63.6,yes
+A02101,Male,Hispanic,Under 40,57.4,no
+A02102,Female,White,Under 40,67.4,yes
+A02103,Non-binary,Hispanic,Under 40,49.6,no
+A02104,Female,Black,40 and over,18.1,no
+A02105,Female,Asian,40 and over,48.1,no
+A02106,Male,White,Under 40,66.1,yes
+A02107,Female,Hispanic,40 and over,66.7,yes
+A02108,Female,White,Under 40,46.8,no
+A02109,Female,White,Under 40,50.7,no
+A02110,Male,White,Under 40,61.0,no
+A02111,Male,White,Under 40,70.6,yes
+A02112,Male,White,Under 40,42.9,no
+A02113,Male,White,40 and over,45.4,no
+A02114,Female,White,Under 40,44.6,no
+A02115,Male,White,Under 40,88.2,yes
+A02116,Male,Hispanic,40 and over,67.0,yes
+A02117,Female,White,Under 40,52.3,no
+A02118,Female,White,40 and over,49.4,no
+A02119,Male,White,40 and over,57.6,no
+A02120,Female,Hispanic,Under 40,60.6,no
+A02121,Male,Black,40 and over,45.2,no
+A02122,Female,Hispanic,Under 40,58.0,no
+A02123,Male,White,Under 40,65.6,yes
+A02124,Male,White,40 and over,76.7,yes
+A02125,Female,White,Under 40,58.8,no
+A02126,Male,White,Under 40,41.0,no
+A02127,Male,Hispanic,Under 40,71.5,yes
+A02128,Female,White,Under 40,35.2,no
+A02129,Male,Black,Under 40,54.6,no
+A02130,Female,Black,Under 40,36.2,no
+A02131,Female,White,Under 40,49.5,no
+A02132,Male,White,40 and over,72.4,yes
+A02133,Female,White,40 and over,53.3,no
+A02134,Female,Asian,Under 40,45.3,no
+A02135,Male,White,Under 40,49.0,no
+A02136,Male,Black,40 and over,41.8,no
+A02137,Male,Hispanic,Under 40,73.8,yes
+A02138,Male,White,Under 40,59.6,no
+A02139,Male,Hispanic,Under 40,57.6,no
+A02140,Male,Black,40 and over,60.9,no
+A02141,Female,Hispanic,Under 40,44.5,no
+A02142,Female,White,Under 40,46.5,no
+A02143,Male,White,Under 40,61.7,no
+A02144,Male,Asian,Under 40,54.3,no
+A02145,Female,White,Under 40,40.6,no
+A02146,Male,Black,40 and over,56.2,no
+A02147,Female,Black,Under 40,47.8,no
+A02148,Female,Hispanic,Under 40,56.3,no
+A02149,Female,Black,Under 40,55.7,no
+A02150,Male,White,Under 40,61.1,no
+A02151,Female,White,40 and over,58.2,no
+A02152,Female,Black,40 and over,46.2,no
+A02153,Male,White,Under 40,39.3,no
+A02154,Male,Black,Under 40,78.7,yes
+A02155,Female,Black,Under 40,45.2,no
+A02156,Female,,Under 40,55.0,no
+A02157,Male,Hispanic,40 and over,51.0,no
+A02158,Male,White,Under 40,48.3,no
+A02159,Female,White,Under 40,45.2,no
+A02160,Female,Asian,Under 40,72.7,yes
+A02161,Male,Asian,Under 40,75.4,yes
+A02162,Female,Hispanic,Under 40,30.9,no
+A02163,Male,Black,40 and over,50.0,no
+A02164,Male,Black,40 and over,51.0,no
+A02165,Female,Black,40 and over,43.6,no
+A02166,Male,Black,Under 40,75.2,yes
+A02167,Female,White,Under 40,65.7,yes
+A02168,Female,Asian,Under 40,61.4,no
+A02169,Male,Black,40 and over,62.1,yes
+A02170,Female,White,Under 40,45.6,no
+A02171,Female,Hispanic,Under 40,47.9,no
+A02172,Female,Black,40 and over,35.7,no
+A02173,Non-binary,White,40 and over,68.1,yes
+A02174,Male,White,40 and over,50.0,no
+A02175,Male,Hispanic,40 and over,38.8,no
+A02176,Male,White,Under 40,47.0,no
+A02177,Female,White,40 and over,46.3,no
+A02178,Female,White,Under 40,61.4,no
+A02179,Female,White,Under 40,58.8,no
+A02180,Male,Black,Under 40,52.1,no
+A02181,Female,White,Under 40,46.3,no
+A02182,Non-binary,White,40 and over,52.4,no
+A02183,Male,Hispanic,Under 40,34.9,no
+A02184,Female,White,Under 40,57.1,no
+A02185,Male,White,40 and over,65.1,yes
+A02186,Male,White,40 and over,48.8,no
+A02187,Male,White,40 and over,61.6,no
+A02188,Female,,Under 40,59.1,no
+A02189,Female,Hispanic,Under 40,57.1,no
+A02190,Female,White,40 and over,50.0,no
+A02191,Female,Black,40 and over,65.4,yes
+A02192,Female,White,Under 40,53.5,no
+A02193,Female,White,40 and over,45.3,no
+A02194,Female,White,40 and over,48.1,no
+A02195,Male,White,40 and over,62.1,yes
+A02196,Female,White,Under 40,55.9,no
+A02197,Male,White,40 and over,43.7,no
+A02198,Male,Asian,Under 40,58.1,no
+A02199,Male,White,40 and over,33.2,no
+A02200,Male,Asian,Under 40,69.6,yes
+A02201,Male,,40 and over,51.1,no
+A02202,Male,White,40 and over,58.8,no
+A02203,Male,Black,40 and over,31.5,no
+A02204,Male,White,Under 40,47.6,no
+A02205,Male,White,Under 40,51.2,no
+A02206,Female,Asian,Under 40,53.6,no
+A02207,Male,Hispanic,Under 40,45.8,no
+A02208,Female,Hispanic,40 and over,52.8,no
+A02209,Female,Hispanic,Under 40,73.2,yes
+A02210,Male,White,40 and over,54.9,no
+A02211,Male,White,40 and over,57.7,no
+A02212,Male,White,Under 40,54.5,no
+A02213,Female,Black,Under 40,48.8,no
+A02214,Male,Hispanic,40 and over,56.1,no
+A02215,Female,Hispanic,Under 40,56.6,no
+A02216,Male,Black,Under 40,54.7,no
+A02217,Male,White,Under 40,84.3,yes
+A02218,Female,Black,Under 40,44.2,no
+A02219,Male,Hispanic,Under 40,74.9,yes
+A02220,Male,White,40 and over,47.4,no
+A02221,Female,Asian,40 and over,70.7,yes
+A02222,Female,Black,40 and over,39.8,no
+A02223,Female,Black,Under 40,47.8,no
+A02224,Male,Hispanic,Under 40,47.2,no
+A02225,Male,Asian,Under 40,46.4,no
+A02226,Male,White,Under 40,57.7,no
+A02227,Female,Black,Under 40,64.1,yes
+A02228,Male,White,Under 40,58.1,no
+A02229,Female,Black,Under 40,65.8,yes
+A02230,Female,White,Under 40,55.0,no
+A02231,Female,Black,Under 40,40.5,no
+A02232,Male,Hispanic,Under 40,58.9,no
+A02233,Male,Black,Under 40,45.4,no
+A02234,Male,Asian,Under 40,48.5,no
+A02235,Male,White,Under 40,82.4,yes
+A02236,Female,White,Under 40,57.8,no
+A02237,Female,White,40 and over,48.2,no
+A02238,Female,Asian,Under 40,54.1,no
+A02239,Female,Black,Under 40,82.3,yes
+A02240,Female,White,Under 40,46.0,no
+A02241,Female,White,Under 40,60.5,no
+A02242,Female,White,Under 40,54.0,no
+A02243,Female,White,Under 40,52.6,no
+A02244,Male,White,Under 40,29.0,no
+A02245,Female,Black,40 and over,48.9,no
+A02246,Female,Asian,40 and over,46.6,no
+A02247,Male,White,Under 40,79.4,yes
+A02248,Male,White,Under 40,62.8,yes
+A02249,Male,,Under 40,52.9,no
+A02250,Male,Asian,Under 40,68.0,yes
+A02251,Female,,Under 40,47.3,no
+A02252,Male,,Under 40,63.7,yes
+A02253,Male,White,Under 40,70.3,yes
+A02254,Male,Hispanic,40 and over,21.8,no
+A02255,Male,Asian,Under 40,58.9,no
+A02256,Male,White,Under 40,60.9,no
+A02257,Non-binary,White,40 and over,65.3,yes
+A02258,Male,Black,Under 40,54.1,no
+A02259,Male,White,40 and over,55.0,no
+A02260,Male,Hispanic,Under 40,44.4,no
+A02261,Female,White,40 and over,50.0,no
+A02262,Male,White,Under 40,49.2,no
+A02263,Female,Asian,40 and over,53.0,no
+A02264,Female,White,Under 40,45.4,no
+A02265,Female,Black,40 and over,67.3,yes
+A02266,Male,,40 and over,63.9,yes
+A02267,Male,Hispanic,Under 40,75.4,yes
+A02268,Male,Hispanic,Under 40,73.9,yes
+A02269,Male,White,Under 40,46.8,no
+A02270,Male,Black,40 and over,47.9,no
+A02271,Male,White,40 and over,42.1,no
+A02272,Male,Hispanic,Under 40,69.0,yes
+A02273,Male,White,40 and over,36.8,no
+A02274,Non-binary,White,Under 40,60.7,no
+A02275,Male,Black,Under 40,65.2,yes
+A02276,Female,,Under 40,34.9,no
+A02277,Male,Hispanic,Under 40,48.0,no
+A02278,Female,White,40 and over,56.5,no
+A02279,Female,,40 and over,35.0,no
+A02280,Female,Hispanic,40 and over,42.7,no
+A02281,Female,White,Under 40,56.9,no
+A02282,Male,White,Under 40,83.5,yes
+A02283,Female,White,Under 40,50.2,no
+A02284,Male,White,Under 40,56.5,no
+A02285,Male,White,40 and over,54.0,no
+A02286,Female,Hispanic,Under 40,43.4,no
+A02287,Male,Hispanic,Under 40,59.3,no
+A02288,Male,Black,Under 40,52.1,no
+A02289,Male,Asian,Under 40,76.7,yes
+A02290,Female,Black,40 and over,45.0,no
+A02291,Female,Hispanic,Under 40,55.0,no
+A02292,Female,White,Under 40,60.3,no
+A02293,Male,White,Under 40,48.0,no
+A02294,Female,Black,Under 40,62.3,yes
+A02295,Female,Black,40 and over,46.5,no
+A02296,Male,White,40 and over,56.8,no
+A02297,Male,White,Under 40,64.8,yes
+A02298,Female,Asian,40 and over,52.8,no
+A02299,Male,Black,Under 40,35.5,no
+A02300,Male,White,40 and over,52.8,no
+A02301,Female,White,Under 40,67.7,yes
+A02302,Female,White,Under 40,54.5,no
+A02303,Female,Hispanic,Under 40,45.3,no
+A02304,Male,Hispanic,Under 40,59.4,no
+A02305,Male,White,Under 40,56.3,no
+A02306,Female,White,Under 40,49.4,no
+A02307,Male,Asian,40 and over,43.6,no
+A02308,Female,White,40 and over,59.2,no
+A02309,Female,White,Under 40,62.7,yes
+A02310,Male,White,40 and over,45.6,no
+A02311,Male,Hispanic,40 and over,51.7,no
+A02312,Female,Black,Under 40,40.6,no
+A02313,Male,Hispanic,Under 40,54.9,no
+A02314,Male,Hispanic,Under 40,61.7,no
+A02315,Female,Hispanic,Under 40,58.2,no
+A02316,Male,Asian,Under 40,48.1,no
+A02317,Male,Black,Under 40,60.8,no
+A02318,Male,White,Under 40,42.9,no
+A02319,Male,Black,Under 40,58.0,no
+A02320,Female,Hispanic,Under 40,42.9,no
+A02321,Male,Hispanic,Under 40,61.5,no
+A02322,Female,White,Under 40,54.9,no
+A02323,Female,White,Under 40,63.8,yes
+A02324,Female,White,Under 40,70.3,yes
+A02325,Male,White,Under 40,66.4,yes
+A02326,Female,White,Under 40,59.4,no
+A02327,Female,Hispanic,40 and over,46.9,no
+A02328,Male,White,Under 40,64.1,yes
+A02329,Male,White,40 and over,65.5,yes
+A02330,Male,Asian,40 and over,69.3,yes
+A02331,Female,White,40 and over,44.3,no
+A02332,Female,White,Under 40,63.3,yes
+A02333,Male,White,Under 40,78.2,yes
+A02334,Female,White,Under 40,54.1,no
+A02335,Female,Asian,Under 40,66.4,yes
+A02336,Female,Asian,Under 40,55.4,no
+A02337,Male,Black,Under 40,59.4,no
+A02338,Male,Black,40 and over,36.0,no
+A02339,Male,White,40 and over,51.6,no
+A02340,Female,Hispanic,40 and over,31.7,no
+A02341,Female,White,Under 40,51.5,no
+A02342,Male,White,40 and over,52.4,no
+A02343,Male,White,Under 40,45.3,no
+A02344,Male,Asian,Under 40,67.3,yes
+A02345,Female,Black,40 and over,31.0,no
+A02346,Male,Black,40 and over,29.7,no
+A02347,Female,Asian,Under 40,63.0,yes
+A02348,Male,White,40 and over,58.1,no
+A02349,Female,White,Under 40,66.5,yes
+A02350,Male,Hispanic,Under 40,54.2,no
+A02351,Male,Asian,40 and over,50.6,no
+A02352,Female,Black,Under 40,49.0,no
+A02353,Male,White,Under 40,70.2,yes
+A02354,Male,White,Under 40,39.4,no
+A02355,Male,Asian,Under 40,82.7,yes
+A02356,Female,White,Under 40,69.3,yes
+A02357,Female,Hispanic,40 and over,62.3,yes
+A02358,Non-binary,Black,40 and over,69.6,yes
+A02359,Male,White,40 and over,71.1,yes
+A02360,Female,White,40 and over,44.0,no
+A02361,Female,White,Under 40,65.6,yes
+A02362,Female,Hispanic,Under 40,65.5,yes
+A02363,Male,White,Under 40,55.0,no
+A02364,Male,Black,Under 40,46.7,no
+A02365,Female,White,40 and over,44.4,no
+A02366,Female,Asian,Under 40,50.9,no
+A02367,Female,White,Under 40,62.7,yes
+A02368,Male,White,Under 40,60.1,no
+A02369,Female,White,Under 40,66.6,yes
+A02370,Female,White,Under 40,39.2,no
+A02371,Female,Black,40 and over,20.7,no
+A02372,Non-binary,Black,Under 40,52.1,no
+A02373,Female,Black,Under 40,53.2,no
+A02374,Female,,Under 40,54.6,no
+A02375,Male,Black,Under 40,47.1,no
+A02376,Male,Hispanic,40 and over,61.9,yes
+A02377,Female,White,40 and over,56.1,no
+A02378,Male,,Under 40,69.9,yes
+A02379,Male,White,Under 40,62.9,yes
+A02380,Male,White,40 and over,49.5,no
+A02381,Male,White,Under 40,61.7,no
+A02382,Male,Hispanic,40 and over,33.4,no
+A02383,Female,Hispanic,40 and over,46.4,no
+A02384,Female,Asian,Under 40,82.8,yes
+A02385,Male,Asian,40 and over,44.9,no
+A02386,Male,Hispanic,Under 40,67.7,yes
+A02387,Male,White,Under 40,64.5,yes
+A02388,Female,White,Under 40,62.8,yes
+A02389,Male,White,40 and over,36.6,no
+A02390,Female,White,Under 40,51.8,no
+A02391,Female,Hispanic,Under 40,45.4,no
+A02392,Male,Asian,40 and over,47.4,no
+A02393,Male,Asian,Under 40,80.3,yes
+A02394,Female,White,Under 40,55.5,no
+A02395,Male,White,40 and over,46.3,no
+A02396,Female,White,Under 40,42.9,no
+A02397,Male,White,40 and over,57.6,no
+A02398,Female,Asian,Under 40,53.4,no
+A02399,Male,White,Under 40,72.7,yes
+A02400,Male,White,Under 40,61.0,no
