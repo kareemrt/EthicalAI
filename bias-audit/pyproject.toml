@@ -1,0 +1,17 @@
+[project]
+name = "fairaudit"
+version = "0.1.0"
+description = "Zero-dependency bias audit for automated hiring, lending, and screening tools."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+fairaudit = "fairaudit.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["fairaudit"]
