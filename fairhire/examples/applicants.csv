@@ -1,0 +1,2401 @@
+applicant_id,sex,race,score,selected
+A00001,Male,White,67.3,0
+A00002,Female,White,60.2,0
+A00003,Male,Hispanic or Latino,82.4,1
+A00004,Male,White,73.0,0
+A00005,Male,Asian,76.1,1
+A00006,Female,Native Hawaiian or Pacific Islander,70.0,0
+A00007,Female,White,67.7,0
+A00008,Female,White,63.4,0
+A00009,Male,White,62.1,0
+A00010,Male,Hispanic or Latino,90.6,1
+A00011,Female,White,59.9,0
+A00012,Male,White,68.7,0
+A00013,Female,White,57.8,0
+A00014,Male,White,84.7,1
+A00015,Female,Black or African American,56.6,0
+A00016,Female,Asian,79.7,1
+A00017,Female,White,70.0,0
+A00018,Male,Black or African American,61.3,0
+A00019,Male,Hispanic or Latino,87.3,1
+A00020,Female,Hispanic or Latino,68.3,0
+A00021,Female,White,58.6,0
+A00022,Female,Hispanic or Latino,48.8,0
+A00023,Female,Native Hawaiian or Pacific Islander,46.5,0
+A00024,Male,Black or African American,64.9,0
+A00025,Female,Declined,68.3,0
+A00026,Male,Black or African American,53.2,0
+A00027,Male,Hispanic or Latino,72.9,0
+A00028,Male,Black or African American,67.2,0
+A00029,Male,White,51.2,0
+A00030,Male,Hispanic or Latino,85.4,1
+A00031,Female,Asian,74.1,0
+A00032,Male,White,48.3,0
+A00033,Male,Asian,76.6,1
+A00034,Male,White,68.2,0
+A00035,Male,Hispanic or Latino,62.1,0
+A00036,Male,White,65.0,0
+A00037,Male,Hispanic or Latino,87.6,1
+A00038,Female,Hispanic or Latino,58.7,0
+A00039,Female,White,80.9,1
+A00040,Female,Asian,51.7,0
+A00041,Male,White,83.5,1
+A00042,Male,White,80.3,1
+A00043,Male,White,67.9,0
+A00044,Male,White,73.3,0
+A00045,Male,White,94.1,1
+A00046,Female,White,67.9,0
+A00047,Male,White,66.0,0
+A00048,Female,Declined,68.6,0
+A00049,Male,Hispanic or Latino,74.8,0
+A00050,Male,White,72.9,0
+A00051,Female,White,93.2,1
+A00052,Female,White,68.3,0
+A00053,Female,White,31.3,0
+A00054,Female,Black or African American,50.2,0
+A00055,Male,White,80.3,1
+A00056,Female,Asian,81.9,1
+A00057,Male,White,83.1,1
+A00058,Female,Asian,31.8,0
+A00059,Female,Black or African American,58.1,0
+A00060,Male,White,84.3,1
+A00061,Male,White,68.9,0
+A00062,Female,Hispanic or Latino,82.4,1
+A00063,Female,Declined,75.0,0
+A00064,Male,White,66.8,0
+A00065,Male,White,51.7,0
+A00066,Female,Hispanic or Latino,45.9,0
+A00067,Female,Asian,79.2,1
+A00068,Female,Asian,73.0,0
+A00069,Female,Hispanic or Latino,73.2,0
+A00070,Male,Asian,89.1,1
+A00071,Unknown,White,46.3,0
+A00072,Female,White,80.9,1
+A00073,Male,White,88.0,1
+A00074,Male,Asian,57.8,0
+A00075,Unknown,Black or African American,53.1,0
+A00076,Male,White,82.2,1
+A00077,Unknown,Black or African American,34.4,0
+A00078,Male,Asian,65.4,0
+A00079,Female,White,63.9,0
+A00080,Male,Hispanic or Latino,80.0,1
+A00081,Male,White,87.9,1
+A00082,Male,Hispanic or Latino,89.3,1
+A00083,Female,Two or More Races,40.4,0
+A00084,Female,Hispanic or Latino,76.8,1
+A00085,Female,White,56.9,0
+A00086,Male,Asian,72.8,0
+A00087,Male,Hispanic or Latino,67.6,0
+A00088,Male,Hispanic or Latino,54.9,0
+A00089,Female,Asian,76.1,1
+A00090,Male,White,79.5,1
+A00091,Female,Hispanic or Latino,45.2,0
+A00092,Female,Hispanic or Latino,56.3,0
+A00093,Female,Hispanic or Latino,45.6,0
+A00094,Male,Hispanic or Latino,68.6,0
+A00095,Male,Native Hawaiian or Pacific Islander,62.3,0
+A00096,Female,White,40.7,0
+A00097,Female,Native Hawaiian or Pacific Islander,67.5,0
+A00098,Male,Hispanic or Latino,64.5,0
+A00099,Male,White,86.0,1
+A00100,Female,Asian,71.9,0
+A00101,Male,Black or African American,58.4,0
+A00102,Female,Declined,58.4,0
+A00103,Male,American Indian or Alaska Native,58.9,0
+A00104,Unknown,Asian,78.3,1
+A00105,Male,White,59.1,0
+A00106,Male,White,68.9,0
+A00107,Female,White,51.8,0
+A00108,Male,White,65.7,0
+A00109,Female,Hispanic or Latino,96.0,1
+A00110,Female,Declined,77.7,1
+A00111,Male,White,90.2,1
+A00112,Male,White,75.1,0
+A00113,Male,Two or More Races,73.9,0
+A00114,Male,Two or More Races,61.6,0
+A00115,Female,Black or African American,59.5,0
+A00116,Female,White,66.2,0
+A00117,Male,Two or More Races,55.7,0
+A00118,Male,Asian,53.9,0
+A00119,Male,Asian,59.5,0
+A00120,Female,Two or More Races,67.1,0
+A00121,Male,White,61.3,0
+A00122,Male,White,68.5,0
+A00123,Male,White,66.1,0
+A00124,Female,White,73.5,0
+A00125,Female,White,62.7,0
+A00126,Male,White,71.9,0
+A00127,Female,Hispanic or Latino,69.1,0
+A00128,Female,White,76.6,1
+A00129,Female,White,41.2,0
+A00130,Male,Hispanic or Latino,70.7,0
+A00131,Female,Declined,51.5,0
+A00132,Female,Black or African American,74.9,0
+A00133,Male,White,76.0,0
+A00134,Male,Black or African American,64.1,0
+A00135,Male,White,89.9,1
+A00136,Female,Black or African American,67.7,0
+A00137,Male,White,66.4,0
+A00138,Male,Hispanic or Latino,82.8,1
+A00139,Male,Declined,84.9,1
+A00140,Male,Declined,67.4,0
+A00141,Male,White,81.8,1
+A00142,Male,Hispanic or Latino,70.1,0
+A00143,Male,Hispanic or Latino,79.4,1
+A00144,Male,White,70.3,0
+A00145,Male,White,67.1,0
+A00146,Female,Hispanic or Latino,72.2,0
+A00147,Female,Black or African American,50.8,0
+A00148,Male,White,45.9,0
+A00149,Unknown,White,67.2,0
+A00150,Male,Asian,53.0,0
+A00151,Female,Hispanic or Latino,61.8,0
+A00152,Male,Hispanic or Latino,48.2,0
+A00153,Female,Asian,71.6,0
+A00154,Female,Asian,42.9,0
+A00155,Female,Black or African American,56.4,0
+A00156,Male,White,73.0,0
+A00157,Male,Asian,54.3,0
+A00158,Female,Black or African American,49.9,0
+A00159,Male,White,75.9,0
+A00160,Female,Hispanic or Latino,45.0,0
+A00161,Female,White,63.2,0
+A00162,Male,White,60.9,0
+A00163,Female,White,61.9,0
+A00164,Male,White,37.3,0
+A00165,Male,Black or African American,63.8,0
+A00166,Female,White,47.5,0
+A00167,Male,White,69.6,0
+A00168,Female,White,53.8,0
+A00169,Male,White,61.3,0
+A00170,Female,White,47.7,0
+A00171,Female,Hispanic or Latino,58.1,0
+A00172,Female,White,65.3,0
+A00173,Unknown,Two or More Races,83.2,1
+A00174,Female,Declined,65.5,0
+A00175,Male,White,77.2,1
+A00176,Male,Hispanic or Latino,98.0,1
+A00177,Male,Hispanic or Latino,76.1,1
+A00178,Female,Hispanic or Latino,62.1,0
+A00179,Female,Black or African American,59.0,0
+A00180,Male,White,95.4,1
+A00181,Male,Hispanic or Latino,60.3,0
+A00182,Male,White,73.1,0
+A00183,Male,Asian,90.0,1
+A00184,Female,White,64.2,0
+A00185,Female,Black or African American,64.1,0
+A00186,Male,White,64.2,0
+A00187,Unknown,Hispanic or Latino,61.9,0
+A00188,Male,White,79.7,1
+A00189,Male,Asian,63.8,0
+A00190,Male,White,97.4,1
+A00191,Female,White,43.0,0
+A00192,Female,Asian,85.4,1
+A00193,Female,Two or More Races,78.1,1
+A00194,Female,White,58.5,0
+A00195,Female,Hispanic or Latino,64.3,0
+A00196,Male,White,52.7,0
+A00197,Female,White,53.2,0
+A00198,Male,Black or African American,63.9,0
+A00199,Unknown,White,64.3,0
+A00200,Female,White,55.6,0
+A00201,Male,White,76.8,1
+A00202,Male,White,95.2,1
+A00203,Female,Declined,57.7,0
+A00204,Male,White,72.0,0
+A00205,Male,White,70.6,0
+A00206,Female,Asian,73.3,0
+A00207,Female,White,51.5,0
+A00208,Male,White,77.5,1
+A00209,Male,White,76.1,1
+A00210,Female,Hispanic or Latino,62.7,0
+A00211,Female,White,62.8,0
+A00212,Male,Hispanic or Latino,79.0,1
+A00213,Female,Asian,65.8,0
+A00214,Male,Black or African American,60.2,0
+A00215,Female,Hispanic or Latino,63.8,0
+A00216,Male,Two or More Races,69.9,0
+A00217,Female,Asian,72.9,0
+A00218,Male,White,68.4,0
+A00219,Female,Black or African American,73.9,0
+A00220,Female,Black or African American,49.1,0
+A00221,Male,Hispanic or Latino,90.3,1
+A00222,Male,Two or More Races,75.2,0
+A00223,Female,White,70.3,0
+A00224,Female,Black or African American,62.6,0
+A00225,Male,White,54.3,0
+A00226,Male,White,67.6,0
+A00227,Female,White,59.8,0
+A00228,Female,Black or African American,68.6,0
+A00229,Female,Hispanic or Latino,64.9,0
+A00230,Unknown,Black or African American,71.0,0
+A00231,Male,White,52.0,0
+A00232,Male,White,70.2,0
+A00233,Female,Two or More Races,64.5,0
+A00234,Male,White,73.1,0
+A00235,Female,White,69.7,0
+A00236,Female,White,45.2,0
+A00237,Unknown,White,73.7,0
+A00238,Male,Black or African American,54.1,0
+A00239,Male,American Indian or Alaska Native,62.3,0
+A00240,Male,White,70.2,0
+A00241,Female,Native Hawaiian or Pacific Islander,71.3,0
+A00242,Male,Declined,79.5,1
+A00243,Male,White,81.2,1
+A00244,Female,Asian,68.4,0
+A00245,Female,Declined,73.7,0
+A00246,Male,Two or More Races,65.5,0
+A00247,Female,White,58.0,0
+A00248,Male,White,59.9,0
+A00249,Male,White,67.9,0
+A00250,Female,White,75.0,0
+A00251,Unknown,White,56.2,0
+A00252,Female,White,81.5,1
+A00253,Male,Hispanic or Latino,51.2,0
+A00254,Male,White,89.3,1
+A00255,Female,White,45.4,0
+A00256,Female,White,75.7,0
+A00257,Male,White,78.1,1
+A00258,Female,Asian,59.5,0
+A00259,Male,White,86.0,1
+A00260,Male,Black or African American,57.6,0
+A00261,Male,White,90.1,1
+A00262,Female,Black or African American,56.5,0
+A00263,Female,White,65.4,0
+A00264,Female,American Indian or Alaska Native,77.6,1
+A00265,Male,White,57.3,0
+A00266,Female,White,70.0,0
+A00267,Female,Black or African American,65.1,0
+A00268,Female,White,45.5,0
+A00269,Male,White,71.0,0
+A00270,Male,Black or African American,57.2,0
+A00271,Male,White,84.9,1
+A00272,Male,Declined,73.2,0
+A00273,Female,Declined,63.5,0
+A00274,Male,Hispanic or Latino,75.0,0
+A00275,Female,Hispanic or Latino,65.2,0
+A00276,Female,Black or African American,68.4,0
+A00277,Female,Asian,60.9,0
+A00278,Female,White,58.8,0
+A00279,Female,White,63.4,0
+A00280,Male,White,62.0,0
+A00281,Male,Asian,60.6,0
+A00282,Male,Declined,65.0,0
+A00283,Female,White,70.3,0
+A00284,Unknown,White,53.7,0
+A00285,Male,Asian,84.3,1
+A00286,Male,White,47.6,0
+A00287,Male,White,85.6,1
+A00288,Female,White,61.3,0
+A00289,Female,Hispanic or Latino,62.7,0
+A00290,Female,White,84.8,1
+A00291,Female,Hispanic or Latino,66.3,0
+A00292,Male,White,81.3,1
+A00293,Male,Hispanic or Latino,65.3,0
+A00294,Male,White,63.4,0
+A00295,Female,White,60.9,0
+A00296,Female,Hispanic or Latino,71.5,0
+A00297,Male,White,58.0,0
+A00298,Female,White,73.3,0
+A00299,Male,Black or African American,53.7,0
+A00300,Male,American Indian or Alaska Native,75.3,0
+A00301,Male,Hispanic or Latino,62.2,0
+A00302,Female,Declined,73.7,0
+A00303,Male,White,68.9,0
+A00304,Male,Two or More Races,62.0,0
+A00305,Male,Asian,49.3,0
+A00306,Male,White,83.8,1
+A00307,Male,Hispanic or Latino,53.3,0
+A00308,Male,Hispanic or Latino,49.6,0
+A00309,Male,Hispanic or Latino,76.0,0
+A00310,Female,Two or More Races,71.8,0
+A00311,Male,Hispanic or Latino,80.6,1
+A00312,Male,White,40.5,0
+A00313,Female,Declined,60.0,0
+A00314,Female,White,64.4,0
+A00315,Female,Hispanic or Latino,67.2,0
+A00316,Female,White,57.7,0
+A00317,Male,Asian,73.6,0
+A00318,Male,White,63.3,0
+A00319,Female,White,70.5,0
+A00320,Female,Asian,70.3,0
+A00321,Male,Hispanic or Latino,70.2,0
+A00322,Female,White,60.7,0
+A00323,Female,Hispanic or Latino,56.8,0
+A00324,Male,Hispanic or Latino,62.7,0
+A00325,Male,Black or African American,49.8,0
+A00326,Male,Hispanic or Latino,74.2,0
+A00327,Male,White,71.8,0
+A00328,Male,White,49.2,0
+A00329,Male,White,78.8,1
+A00330,Male,Hispanic or Latino,79.2,1
+A00331,Female,White,60.7,0
+A00332,Female,Asian,60.2,0
+A00333,Female,White,52.3,0
+A00334,Female,White,63.7,0
+A00335,Female,Declined,61.5,0
+A00336,Male,Declined,48.1,0
+A00337,Male,American Indian or Alaska Native,76.2,1
+A00338,Female,Two or More Races,60.4,0
+A00339,Male,White,70.3,0
+A00340,Female,White,56.9,0
+A00341,Female,White,37.0,0
+A00342,Male,White,69.6,0
+A00343,Female,White,71.4,0
+A00344,Male,Two or More Races,71.7,0
+A00345,Female,Asian,74.3,0
+A00346,Male,Hispanic or Latino,88.4,1
+A00347,Female,White,74.7,0
+A00348,Female,Asian,53.1,0
+A00349,Male,Declined,61.8,0
+A00350,Female,White,55.3,0
+A00351,Unknown,Hispanic or Latino,57.0,0
+A00352,Male,White,85.7,1
+A00353,Female,White,67.9,0
+A00354,Female,Declined,55.7,0
+A00355,Female,Black or African American,55.7,0
+A00356,Male,White,70.7,0
+A00357,Female,White,38.6,0
+A00358,Male,White,68.0,0
+A00359,Female,White,75.2,0
+A00360,Male,White,70.2,0
+A00361,Male,Hispanic or Latino,63.1,0
+A00362,Female,Hispanic or Latino,59.7,0
+A00363,Male,Two or More Races,70.3,0
+A00364,Male,Black or African American,68.8,0
+A00365,Female,Asian,56.3,0
+A00366,Male,Black or African American,67.4,0
+A00367,Female,White,56.1,0
+A00368,Female,Black or African American,45.7,0
+A00369,Male,Two or More Races,84.2,1
+A00370,Male,White,74.0,0
+A00371,Male,Asian,85.1,1
+A00372,Female,White,65.2,0
+A00373,Male,Hispanic or Latino,52.8,0
+A00374,Female,White,63.2,0
+A00375,Male,White,94.0,1
+A00376,Female,Black or African American,63.6,0
+A00377,Male,Asian,69.6,0
+A00378,Female,Hispanic or Latino,50.6,0
+A00379,Male,White,70.4,0
+A00380,Male,Black or African American,65.4,0
+A00381,Female,Asian,61.7,0
+A00382,Female,White,54.8,0
+A00383,Female,Hispanic or Latino,62.3,0
+A00384,Unknown,White,87.1,1
+A00385,Female,White,63.4,0
+A00386,Female,Native Hawaiian or Pacific Islander,72.8,0
+A00387,Female,White,71.8,0
+A00388,Male,Two or More Races,62.7,0
+A00389,Female,Black or African American,39.1,0
+A00390,Male,Asian,41.3,0
+A00391,Female,Asian,46.2,0
+A00392,Female,White,71.4,0
+A00393,Male,Hispanic or Latino,93.3,1
+A00394,Male,White,82.4,1
+A00395,Male,Two or More Races,66.3,0
+A00396,Male,White,75.5,0
+A00397,Female,Black or African American,49.6,0
+A00398,Male,Hispanic or Latino,51.5,0
+A00399,Male,Asian,80.7,1
+A00400,Male,Asian,47.1,0
+A00401,Female,Native Hawaiian or Pacific Islander,70.4,0
+A00402,Male,White,75.1,0
+A00403,Female,Asian,49.1,0
+A00404,Female,White,47.3,0
+A00405,Male,White,70.4,0
+A00406,Male,White,61.9,0
+A00407,Male,White,66.1,0
+A00408,Male,White,88.6,1
+A00409,Unknown,Hispanic or Latino,79.9,1
+A00410,Male,White,56.6,0
+A00411,Male,Asian,59.3,0
+A00412,Female,White,79.4,1
+A00413,Female,White,67.1,0
+A00414,Male,White,63.4,0
+A00415,Female,Declined,77.9,1
+A00416,Male,Asian,70.4,0
+A00417,Male,Hispanic or Latino,57.0,0
+A00418,Male,Native Hawaiian or Pacific Islander,88.6,1
+A00419,Male,White,65.6,0
+A00420,Male,Black or African American,48.6,0
+A00421,Male,Asian,63.1,0
+A00422,Female,White,44.1,0
+A00423,Male,White,73.9,0
+A00424,Female,White,60.8,0
+A00425,Male,White,81.5,1
+A00426,Male,Asian,61.8,0
+A00427,Male,Hispanic or Latino,50.3,0
+A00428,Female,Black or African American,52.0,0
+A00429,Male,White,82.9,1
+A00430,Female,Black or African American,75.1,0
+A00431,Male,White,72.3,0
+A00432,Male,Hispanic or Latino,54.4,0
+A00433,Female,White,67.6,0
+A00434,Female,Asian,73.5,0
+A00435,Male,White,70.2,0
+A00436,Female,White,74.7,0
+A00437,Male,White,89.1,1
+A00438,Male,Declined,67.0,0
+A00439,Male,White,91.2,1
+A00440,Female,White,61.8,0
+A00441,Male,Black or African American,68.4,0
+A00442,Male,White,75.1,0
+A00443,Male,Asian,65.1,0
+A00444,Female,Hispanic or Latino,50.7,0
+A00445,Male,Hispanic or Latino,53.7,0
+A00446,Female,White,75.1,0
+A00447,Female,Black or African American,48.4,0
+A00448,Female,Asian,68.1,0
+A00449,Female,Black or African American,66.9,0
+A00450,Female,Hispanic or Latino,49.5,0
+A00451,Male,Hispanic or Latino,80.2,1
+A00452,Female,Black or African American,63.2,0
+A00453,Female,White,52.3,0
+A00454,Female,White,70.1,0
+A00455,Female,Two or More Races,71.1,0
+A00456,Female,White,80.0,1
+A00457,Male,Declined,84.6,1
+A00458,Male,Asian,73.6,0
+A00459,Female,Hispanic or Latino,76.6,1
+A00460,Female,Black or African American,65.3,0
+A00461,Female,Black or African American,62.9,0
+A00462,Male,Native Hawaiian or Pacific Islander,57.2,0
+A00463,Male,Black or African American,46.1,0
+A00464,Male,Declined,82.7,1
+A00465,Male,White,68.2,0
+A00466,Male,White,82.0,1
+A00467,Male,Black or African American,56.4,0
+A00468,Male,Black or African American,69.5,0
+A00469,Female,Hispanic or Latino,68.2,0
+A00470,Male,White,91.2,1
+A00471,Male,Asian,76.2,1
+A00472,Male,Hispanic or Latino,54.2,0
+A00473,Male,Declined,59.7,0
+A00474,Female,Asian,77.7,1
+A00475,Male,White,64.1,0
+A00476,Female,White,62.1,0
+A00477,Female,White,57.5,0
+A00478,Male,White,76.4,1
+A00479,Male,Black or African American,60.2,0
+A00480,Male,Hispanic or Latino,78.8,1
+A00481,Male,Black or African American,55.9,0
+A00482,Female,Asian,54.4,0
+A00483,Male,Asian,87.4,1
+A00484,Male,Asian,58.3,0
+A00485,Female,White,93.5,1
+A00486,Female,White,66.1,0
+A00487,Male,White,72.1,0
+A00488,Male,White,90.7,1
+A00489,Female,Asian,76.5,1
+A00490,Female,Asian,86.0,1
+A00491,Female,Asian,69.4,0
+A00492,Male,Black or African American,39.7,0
+A00493,Female,Black or African American,33.0,0
+A00494,Female,White,73.3,0
+A00495,Male,White,65.8,0
+A00496,Male,White,70.2,0
+A00497,Male,Hispanic or Latino,46.8,0
+A00498,Male,Asian,64.1,0
+A00499,Male,Hispanic or Latino,58.3,0
+A00500,Male,White,50.2,0
+A00501,Unknown,White,58.9,0
+A00502,Male,Hispanic or Latino,57.1,0
+A00503,Female,Two or More Races,47.6,0
+A00504,Female,Hispanic or Latino,93.7,1
+A00505,Female,White,60.7,0
+A00506,Male,Asian,53.5,0
+A00507,Male,Hispanic or Latino,49.7,0
+A00508,Male,White,66.7,0
+A00509,Male,Hispanic or Latino,74.6,0
+A00510,Female,White,55.1,0
+A00511,Female,White,31.4,0
+A00512,Female,Asian,62.7,0
+A00513,Male,White,65.1,0
+A00514,Female,Asian,79.2,1
+A00515,Male,Black or African American,73.3,0
+A00516,Male,White,60.1,0
+A00517,Male,White,84.5,1
+A00518,Female,Asian,56.2,0
+A00519,Female,Hispanic or Latino,51.5,0
+A00520,Female,Hispanic or Latino,52.7,0
+A00521,Female,White,57.4,0
+A00522,Female,White,52.5,0
+A00523,Male,White,74.1,0
+A00524,Female,White,37.7,0
+A00525,Female,Asian,55.4,0
+A00526,Male,White,66.5,0
+A00527,Male,White,52.4,0
+A00528,Male,Hispanic or Latino,48.3,0
+A00529,Male,White,75.8,0
+A00530,Female,Hispanic or Latino,49.4,0
+A00531,Male,White,46.3,0
+A00532,Unknown,Hispanic or Latino,54.6,0
+A00533,Male,White,64.9,0
+A00534,Male,White,63.5,0
+A00535,Male,Black or African American,84.6,1
+A00536,Male,Asian,91.6,1
+A00537,Male,White,68.3,0
+A00538,Female,White,55.2,0
+A00539,Male,Asian,64.6,0
+A00540,Female,White,41.0,0
+A00541,Female,Black or African American,29.0,0
+A00542,Male,Declined,76.8,1
+A00543,Female,White,81.3,1
+A00544,Female,White,65.6,0
+A00545,Male,Black or African American,74.0,0
+A00546,Male,White,90.6,1
+A00547,Male,Hispanic or Latino,53.3,0
+A00548,Male,Asian,76.8,1
+A00549,Male,Black or African American,53.4,0
+A00550,Male,Asian,60.9,0
+A00551,Female,Asian,54.9,0
+A00552,Male,Declined,65.9,0
+A00553,Female,Asian,55.9,0
+A00554,Unknown,Asian,84.2,1
+A00555,Female,White,41.4,0
+A00556,Male,Black or African American,72.9,0
+A00557,Female,Asian,67.5,0
+A00558,Male,White,60.8,0
+A00559,Male,Hispanic or Latino,80.1,1
+A00560,Male,Asian,47.0,0
+A00561,Female,Asian,55.4,0
+A00562,Female,Asian,59.8,0
+A00563,Female,Two or More Races,61.1,0
+A00564,Female,Asian,68.2,0
+A00565,Male,Black or African American,70.0,0
+A00566,Female,Black or African American,52.4,0
+A00567,Male,White,69.4,0
+A00568,Female,Hispanic or Latino,84.0,1
+A00569,Male,Asian,71.2,0
+A00570,Female,Asian,55.3,0
+A00571,Female,Hispanic or Latino,48.2,0
+A00572,Male,White,72.3,0
+A00573,Male,Black or African American,51.9,0
+A00574,Male,Hispanic or Latino,81.7,1
+A00575,Male,White,81.6,1
+A00576,Male,Black or African American,61.8,0
+A00577,Female,White,55.0,0
+A00578,Female,White,57.7,0
+A00579,Male,Declined,79.2,1
+A00580,Female,White,53.7,0
+A00581,Female,White,83.3,1
+A00582,Female,Declined,57.2,0
+A00583,Male,White,72.3,0
+A00584,Male,White,77.2,1
+A00585,Female,Asian,35.9,0
+A00586,Female,White,71.5,0
+A00587,Female,White,86.1,1
+A00588,Male,Hispanic or Latino,90.8,1
+A00589,Female,American Indian or Alaska Native,58.2,0
+A00590,Male,White,59.5,0
+A00591,Unknown,Declined,70.6,0
+A00592,Male,White,73.3,0
+A00593,Female,Two or More Races,65.9,0
+A00594,Female,Black or African American,52.8,0
+A00595,Female,Declined,70.3,0
+A00596,Female,Two or More Races,66.3,0
+A00597,Female,White,47.0,0
+A00598,Male,White,59.0,0
+A00599,Male,White,62.8,0
+A00600,Male,White,70.9,0
+A00601,Female,White,62.4,0
+A00602,Male,Two or More Races,62.3,0
+A00603,Male,Two or More Races,86.8,1
+A00604,Male,Hispanic or Latino,51.3,0
+A00605,Male,Two or More Races,79.2,1
+A00606,Male,White,55.9,0
+A00607,Female,Hispanic or Latino,59.4,0
+A00608,Male,White,65.2,0
+A00609,Female,Hispanic or Latino,78.9,1
+A00610,Male,White,89.2,1
+A00611,Male,White,75.8,0
+A00612,Male,Hispanic or Latino,60.8,0
+A00613,Male,Two or More Races,95.1,1
+A00614,Male,Asian,91.9,1
+A00615,Female,White,54.2,0
+A00616,Male,White,71.4,0
+A00617,Male,Declined,97.3,1
+A00618,Male,White,69.7,0
+A00619,Female,White,62.5,0
+A00620,Unknown,White,60.1,0
+A00621,Female,White,64.5,0
+A00622,Female,Hispanic or Latino,64.6,0
+A00623,Male,White,77.2,1
+A00624,Female,White,59.6,0
+A00625,Male,Asian,68.1,0
+A00626,Male,White,62.3,0
+A00627,Female,Hispanic or Latino,62.8,0
+A00628,Female,Black or African American,64.1,0
+A00629,Female,Hispanic or Latino,65.3,0
+A00630,Female,White,68.2,0
+A00631,Female,White,68.0,0
+A00632,Female,Asian,53.9,0
+A00633,Male,White,81.5,1
+A00634,Female,White,56.7,0
+A00635,Male,Asian,65.2,0
+A00636,Male,Hispanic or Latino,75.3,0
+A00637,Male,Hispanic or Latino,56.4,0
+A00638,Male,Black or African American,66.8,0
+A00639,Female,Asian,55.8,0
+A00640,Male,Black or African American,79.1,1
+A00641,Male,Asian,83.4,1
+A00642,Female,Hispanic or Latino,60.0,0
+A00643,Female,White,72.4,0
+A00644,Male,White,68.3,0
+A00645,Male,Asian,75.3,0
+A00646,Female,White,65.0,0
+A00647,Male,Hispanic or Latino,57.1,0
+A00648,Female,White,57.3,0
+A00649,Female,Black or African American,61.9,0
+A00650,Male,Hispanic or Latino,71.7,0
+A00651,Male,White,64.6,0
+A00652,Female,Asian,67.6,0
+A00653,Male,Hispanic or Latino,69.8,0
+A00654,Female,Two or More Races,56.8,0
+A00655,Male,White,77.8,1
+A00656,Male,Native Hawaiian or Pacific Islander,57.6,0
+A00657,Female,White,64.7,0
+A00658,Male,Declined,80.8,1
+A00659,Female,Two or More Races,73.3,0
+A00660,Male,Hispanic or Latino,48.6,0
+A00661,Female,Two or More Races,64.1,0
+A00662,Female,White,76.6,1
+A00663,Female,White,51.0,0
+A00664,Male,White,75.8,0
+A00665,Unknown,Asian,85.7,1
+A00666,Female,Asian,57.4,0
+A00667,Female,White,58.1,0
+A00668,Female,White,56.7,0
+A00669,Female,Two or More Races,57.4,0
+A00670,Female,White,57.7,0
+A00671,Female,White,58.1,0
+A00672,Male,Hispanic or Latino,86.3,1
+A00673,Female,Hispanic or Latino,62.4,0
+A00674,Female,White,77.4,1
+A00675,Male,White,66.7,0
+A00676,Male,White,81.8,1
+A00677,Male,Hispanic or Latino,78.8,1
+A00678,Female,Black or African American,42.1,0
+A00679,Male,Black or African American,47.3,0
+A00680,Female,Hispanic or Latino,67.7,0
+A00681,Male,White,72.6,0
+A00682,Male,Hispanic or Latino,84.2,1
+A00683,Male,White,75.7,0
+A00684,Female,Hispanic or Latino,57.2,0
+A00685,Male,Declined,64.2,0
+A00686,Male,White,89.8,1
+A00687,Female,White,75.0,0
+A00688,Male,Black or African American,66.5,0
+A00689,Male,White,89.0,1
+A00690,Male,White,65.0,0
+A00691,Male,Black or African American,44.6,0
+A00692,Female,Hispanic or Latino,48.4,0
+A00693,Female,Black or African American,56.8,0
+A00694,Female,Black or African American,42.4,0
+A00695,Female,White,64.8,0
+A00696,Female,Hispanic or Latino,63.2,0
+A00697,Male,Declined,58.8,0
+A00698,Female,Asian,58.5,0
+A00699,Female,White,51.3,0
+A00700,Female,White,67.9,0
+A00701,Male,Hispanic or Latino,62.1,0
+A00702,Female,Asian,71.0,0
+A00703,Male,Hispanic or Latino,74.1,0
+A00704,Male,Hispanic or Latino,79.4,1
+A00705,Female,White,73.3,0
+A00706,Female,Asian,58.9,0
+A00707,Female,White,40.4,0
+A00708,Male,White,81.8,1
+A00709,Female,Hispanic or Latino,82.1,1
+A00710,Female,Declined,54.1,0
+A00711,Female,Hispanic or Latino,59.3,0
+A00712,Male,Hispanic or Latino,59.1,0
+A00713,Male,Native Hawaiian or Pacific Islander,63.5,0
+A00714,Male,White,56.9,0
+A00715,Male,Hispanic or Latino,47.9,0
+A00716,Unknown,Hispanic or Latino,58.9,0
+A00717,Male,Hispanic or Latino,81.0,1
+A00718,Female,Asian,63.7,0
+A00719,Male,White,92.2,1
+A00720,Female,White,61.0,0
+A00721,Female,Black or African American,71.7,0
+A00722,Female,White,31.0,0
+A00723,Male,White,55.8,0
+A00724,Male,White,69.0,0
+A00725,Female,Hispanic or Latino,40.9,0
+A00726,Female,White,94.5,1
+A00727,Male,Asian,63.6,0
+A00728,Male,White,87.2,1
+A00729,Female,Hispanic or Latino,60.1,0
+A00730,Male,Hispanic or Latino,63.1,0
+A00731,Male,Black or African American,21.8,0
+A00732,Female,White,55.9,0
+A00733,Male,White,70.3,0
+A00734,Male,White,64.3,0
+A00735,Female,Asian,47.5,0
+A00736,Male,White,55.8,0
+A00737,Female,White,61.6,0
+A00738,Male,White,59.0,0
+A00739,Male,Two or More Races,60.3,0
+A00740,Male,White,64.5,0
+A00741,Male,Asian,43.6,0
+A00742,Male,Hispanic or Latino,54.9,0
+A00743,Male,White,91.4,1
+A00744,Male,Asian,60.1,0
+A00745,Female,White,39.7,0
+A00746,Male,Native Hawaiian or Pacific Islander,51.7,0
+A00747,Male,White,68.3,0
+A00748,Male,Asian,61.7,0
+A00749,Male,Asian,70.3,0
+A00750,Male,White,77.4,1
+A00751,Unknown,White,64.5,0
+A00752,Female,White,61.8,0
+A00753,Male,White,86.0,1
+A00754,Male,White,85.7,1
+A00755,Male,White,70.3,0
+A00756,Female,White,67.2,0
+A00757,Male,Black or African American,69.9,0
+A00758,Female,White,69.2,0
+A00759,Male,Asian,72.4,0
+A00760,Male,Black or African American,55.3,0
+A00761,Male,American Indian or Alaska Native,77.7,1
+A00762,Female,White,92.4,1
+A00763,Male,White,67.5,0
+A00764,Female,Hispanic or Latino,55.0,0
+A00765,Male,White,63.5,0
+A00766,Female,White,58.8,0
+A00767,Female,Hispanic or Latino,61.4,0
+A00768,Male,Black or African American,82.5,1
+A00769,Female,White,60.1,0
+A00770,Male,Asian,73.2,0
+A00771,Male,Black or African American,73.9,0
+A00772,Male,Hispanic or Latino,79.8,1
+A00773,Male,White,66.8,0
+A00774,Male,Black or African American,70.0,0
+A00775,Male,White,87.4,1
+A00776,Female,Asian,52.8,0
+A00777,Male,White,87.8,1
+A00778,Female,White,67.3,0
+A00779,Male,Black or African American,59.2,0
+A00780,Female,White,55.4,0
+A00781,Female,White,83.9,1
+A00782,Female,Black or African American,73.6,0
+A00783,Male,White,74.2,0
+A00784,Male,White,76.8,1
+A00785,Male,White,65.1,0
+A00786,Female,Hispanic or Latino,58.2,0
+A00787,Female,White,47.3,0
+A00788,Male,White,77.2,1
+A00789,Female,Asian,63.2,0
+A00790,Female,Hispanic or Latino,67.5,0
+A00791,Male,White,86.3,1
+A00792,Male,Two or More Races,83.7,1
+A00793,Female,White,59.9,0
+A00794,Female,Asian,52.7,0
+A00795,Male,White,81.9,1
+A00796,Female,Black or African American,51.8,0
+A00797,Female,Asian,54.9,0
+A00798,Male,Black or African American,52.5,0
+A00799,Male,Hispanic or Latino,75.6,0
+A00800,Female,White,61.3,0
+A00801,Female,Asian,62.9,0
+A00802,Unknown,Black or African American,77.1,1
+A00803,Female,White,74.5,0
+A00804,Male,White,74.1,0
+A00805,Male,White,65.2,0
+A00806,Male,White,52.8,0
+A00807,Female,Hispanic or Latino,74.3,0
+A00808,Male,Asian,65.6,0
+A00809,Male,Hispanic or Latino,58.9,0
+A00810,Female,Black or African American,75.1,0
+A00811,Male,Black or African American,51.1,0
+A00812,Female,Asian,56.2,0
+A00813,Male,White,64.8,0
+A00814,Male,White,76.3,1
+A00815,Male,Black or African American,56.4,0
+A00816,Male,Hispanic or Latino,71.9,0
+A00817,Male,White,71.6,0
+A00818,Unknown,Black or African American,62.8,0
+A00819,Male,Black or African American,77.3,1
+A00820,Male,Hispanic or Latino,68.1,0
+A00821,Male,White,68.5,0
+A00822,Female,Black or African American,55.6,0
+A00823,Female,Two or More Races,58.8,0
+A00824,Male,White,62.5,0
+A00825,Male,Asian,75.4,0
+A00826,Male,Black or African American,53.5,0
+A00827,Female,Two or More Races,74.3,0
+A00828,Female,Black or African American,74.3,0
+A00829,Male,White,74.8,0
+A00830,Male,Hispanic or Latino,60.6,0
+A00831,Male,Asian,70.2,0
+A00832,Female,Hispanic or Latino,67.5,0
+A00833,Female,Black or African American,79.9,1
+A00834,Male,Hispanic or Latino,53.8,0
+A00835,Male,White,65.7,0
+A00836,Female,White,61.6,0
+A00837,Male,Declined,72.9,0
+A00838,Male,White,71.8,0
+A00839,Female,White,76.7,1
+A00840,Female,White,44.1,0
+A00841,Male,Black or African American,49.5,0
+A00842,Male,White,68.8,0
+A00843,Female,Asian,69.9,0
+A00844,Male,Hispanic or Latino,65.9,0
+A00845,Female,White,65.7,0
+A00846,Male,Hispanic or Latino,74.8,0
+A00847,Unknown,Two or More Races,91.5,1
+A00848,Unknown,Hispanic or Latino,45.7,0
+A00849,Female,White,56.7,0
+A00850,Male,Hispanic or Latino,55.3,0
+A00851,Female,Hispanic or Latino,57.9,0
+A00852,Male,Asian,61.9,0
+A00853,Male,White,64.3,0
+A00854,Male,Black or African American,50.2,0
+A00855,Male,Hispanic or Latino,57.2,0
+A00856,Female,White,71.4,0
+A00857,Male,White,81.7,1
+A00858,Male,Asian,60.4,0
+A00859,Male,White,61.0,0
+A00860,Male,Hispanic or Latino,68.2,0
+A00861,Male,Hispanic or Latino,80.9,1
+A00862,Female,White,73.4,0
+A00863,Male,White,47.8,0
+A00864,Female,Black or African American,64.9,0
+A00865,Female,White,83.2,1
+A00866,Male,Asian,68.9,0
+A00867,Male,White,85.0,1
+A00868,Female,White,60.2,0
+A00869,Female,White,65.0,0
+A00870,Male,Hispanic or Latino,81.5,1
+A00871,Male,White,66.7,0
+A00872,Female,Hispanic or Latino,51.8,0
+A00873,Female,Hispanic or Latino,85.1,1
+A00874,Male,Black or African American,50.0,0
+A00875,Male,Black or African American,52.5,0
+A00876,Male,White,49.7,0
+A00877,Female,Native Hawaiian or Pacific Islander,63.4,0
+A00878,Female,White,60.5,0
+A00879,Female,Asian,84.7,1
+A00880,Female,White,81.8,1
+A00881,Male,Hispanic or Latino,78.3,1
+A00882,Male,White,56.5,0
+A00883,Male,Asian,76.0,1
+A00884,Male,Black or African American,76.0,1
+A00885,Male,White,80.6,1
+A00886,Female,Asian,53.5,0
+A00887,Female,White,60.2,0
+A00888,Female,Asian,69.7,0
+A00889,Female,White,73.1,0
+A00890,Female,White,84.2,1
+A00891,Male,White,76.8,1
+A00892,Female,Hispanic or Latino,54.1,0
+A00893,Male,White,75.3,0
+A00894,Female,White,88.9,1
+A00895,Male,White,54.6,0
+A00896,Male,White,73.2,0
+A00897,Male,Hispanic or Latino,68.8,0
+A00898,Male,Declined,72.1,0
+A00899,Male,White,65.4,0
+A00900,Male,Hispanic or Latino,61.6,0
+A00901,Male,Hispanic or Latino,40.4,0
+A00902,Unknown,White,64.7,0
+A00903,Female,Asian,78.4,1
+A00904,Female,Black or African American,41.1,0
+A00905,Male,White,76.8,1
+A00906,Female,Black or African American,32.6,0
+A00907,Male,Black or African American,61.1,0
+A00908,Female,White,49.7,0
+A00909,Female,White,74.1,0
+A00910,Male,Declined,74.0,0
+A00911,Male,White,70.4,0
+A00912,Male,White,78.8,1
+A00913,Male,Asian,57.5,0
+A00914,Female,White,67.8,0
+A00915,Male,White,66.7,0
+A00916,Female,Hispanic or Latino,73.8,0
+A00917,Female,White,78.0,1
+A00918,Male,White,62.5,0
+A00919,Female,Declined,51.1,0
+A00920,Male,Asian,86.2,1
+A00921,Male,Hispanic or Latino,77.8,1
+A00922,Male,White,64.3,0
+A00923,Male,White,67.6,0
+A00924,Male,White,61.9,0
+A00925,Female,Asian,59.3,0
+A00926,Female,Declined,57.6,0
+A00927,Female,White,72.9,0
+A00928,Male,White,47.2,0
+A00929,Male,Hispanic or Latino,82.2,1
+A00930,Female,White,51.9,0
+A00931,Male,Black or African American,54.7,0
+A00932,Female,White,54.2,0
+A00933,Male,White,86.2,1
+A00934,Male,Hispanic or Latino,74.7,0
+A00935,Female,White,62.1,0
+A00936,Female,Hispanic or Latino,64.5,0
+A00937,Unknown,White,55.5,0
+A00938,Male,White,57.4,0
+A00939,Male,White,70.6,0
+A00940,Female,White,58.8,0
+A00941,Female,Hispanic or Latino,47.5,0
+A00942,Female,White,58.1,0
+A00943,Female,White,59.1,0
+A00944,Female,White,44.2,0
+A00945,Female,Declined,54.7,0
+A00946,Female,Native Hawaiian or Pacific Islander,66.8,0
+A00947,Male,White,52.7,0
+A00948,Female,White,66.7,0
+A00949,Unknown,White,70.2,0
+A00950,Male,White,64.8,0
+A00951,Male,Hispanic or Latino,62.9,0
+A00952,Female,White,61.4,0
+A00953,Male,White,67.9,0
+A00954,Male,White,43.0,0
+A00955,Female,White,78.0,1
+A00956,Female,White,62.4,0
+A00957,Female,Hispanic or Latino,52.4,0
+A00958,Male,Black or African American,85.2,1
+A00959,Male,Black or African American,42.4,0
+A00960,Male,Hispanic or Latino,83.9,1
+A00961,Male,Two or More Races,85.9,1
+A00962,Male,White,64.3,0
+A00963,Male,White,70.9,0
+A00964,Female,Black or African American,64.0,0
+A00965,Male,Declined,73.2,0
+A00966,Male,Asian,85.2,1
+A00967,Female,White,64.2,0
+A00968,Male,White,47.7,0
+A00969,Male,Asian,79.6,1
+A00970,Female,Hispanic or Latino,79.5,1
+A00971,Female,Asian,70.2,0
+A00972,Male,Asian,94.1,1
+A00973,Female,White,89.6,1
+A00974,Male,White,40.6,0
+A00975,Male,Declined,96.4,1
+A00976,Male,Black or African American,63.6,0
+A00977,Male,White,67.9,0
+A00978,Male,Two or More Races,65.2,0
+A00979,Female,Asian,67.1,0
+A00980,Male,Asian,69.6,0
+A00981,Female,White,55.3,0
+A00982,Male,White,69.7,0
+A00983,Male,Declined,60.0,0
+A00984,Male,Hispanic or Latino,92.5,1
+A00985,Male,White,77.9,1
+A00986,Male,Black or African American,78.5,1
+A00987,Female,White,55.5,0
+A00988,Female,White,75.2,0
+A00989,Male,Declined,84.4,1
+A00990,Male,White,57.0,0
+A00991,Male,White,83.8,1
+A00992,Male,Hispanic or Latino,73.8,0
+A00993,Male,White,63.4,0
+A00994,Female,Hispanic or Latino,47.8,0
+A00995,Female,Declined,77.4,1
+A00996,Male,White,56.4,0
+A00997,Male,Declined,61.0,0
+A00998,Male,White,77.7,1
+A00999,Unknown,White,48.6,0
+A01000,Male,Hispanic or Latino,52.8,0
+A01001,Male,White,71.9,0
+A01002,Female,Asian,69.7,0
+A01003,Female,White,60.3,0
+A01004,Female,Hispanic or Latino,54.0,0
+A01005,Male,Declined,89.9,1
+A01006,Female,Hispanic or Latino,64.1,0
+A01007,Female,Declined,65.7,0
+A01008,Female,White,80.8,1
+A01009,Female,White,47.7,0
+A01010,Female,White,61.3,0
+A01011,Female,Hispanic or Latino,66.8,0
+A01012,Male,Two or More Races,86.3,1
+A01013,Male,Black or African American,48.5,0
+A01014,Male,White,68.1,0
+A01015,Female,Hispanic or Latino,49.5,0
+A01016,Female,White,61.8,0
+A01017,Male,Asian,53.4,0
+A01018,Female,Asian,68.2,0
+A01019,Female,White,47.4,0
+A01020,Female,White,79.4,1
+A01021,Male,White,79.0,1
+A01022,Female,Hispanic or Latino,70.8,0
+A01023,Male,White,37.6,0
+A01024,Female,Hispanic or Latino,88.9,1
+A01025,Male,Asian,70.4,0
+A01026,Female,White,57.2,0
+A01027,Female,White,56.5,0
+A01028,Male,White,77.9,1
+A01029,Male,Hispanic or Latino,77.0,1
+A01030,Female,White,66.7,0
+A01031,Male,White,72.6,0
+A01032,Female,Asian,59.5,0
+A01033,Male,White,74.4,0
+A01034,Male,White,53.9,0
+A01035,Male,White,67.7,0
+A01036,Male,Black or African American,52.2,0
+A01037,Female,White,52.1,0
+A01038,Female,White,74.4,0
+A01039,Unknown,Black or African American,49.7,0
+A01040,Male,White,82.8,1
+A01041,Female,White,50.1,0
+A01042,Female,Black or African American,53.7,0
+A01043,Male,Hispanic or Latino,57.0,0
+A01044,Female,White,67.1,0
+A01045,Male,Asian,57.0,0
+A01046,Female,Asian,69.1,0
+A01047,Female,Black or African American,53.2,0
+A01048,Female,Hispanic or Latino,66.0,0
+A01049,Female,Black or African American,62.2,0
+A01050,Male,Asian,75.7,0
+A01051,Male,White,70.3,0
+A01052,Male,Black or African American,46.5,0
+A01053,Female,Hispanic or Latino,81.3,1
+A01054,Male,Hispanic or Latino,76.2,1
+A01055,Unknown,Asian,74.7,0
+A01056,Male,Hispanic or Latino,65.2,0
+A01057,Male,Declined,68.6,0
+A01058,Male,White,79.2,1
+A01059,Female,Hispanic or Latino,51.5,0
+A01060,Male,White,69.1,0
+A01061,Female,Asian,69.7,0
+A01062,Male,White,62.7,0
+A01063,Female,White,50.4,0
+A01064,Female,White,67.1,0
+A01065,Female,White,77.4,1
+A01066,Male,White,62.6,0
+A01067,Female,White,54.3,0
+A01068,Male,Asian,65.8,0
+A01069,Male,Black or African American,67.2,0
+A01070,Male,Two or More Races,54.8,0
+A01071,Male,Asian,82.0,1
+A01072,Female,White,68.5,0
+A01073,Female,White,57.8,0
+A01074,Female,Hispanic or Latino,59.7,0
+A01075,Female,Hispanic or Latino,55.7,0
+A01076,Male,White,54.0,0
+A01077,Female,White,71.1,0
+A01078,Male,White,66.0,0
+A01079,Female,American Indian or Alaska Native,48.9,0
+A01080,Male,Two or More Races,79.0,1
+A01081,Female,White,81.3,1
+A01082,Male,Asian,76.5,1
+A01083,Male,White,60.9,0
+A01084,Female,White,58.8,0
+A01085,Female,White,67.7,0
+A01086,Female,Declined,58.2,0
+A01087,Male,White,57.5,0
+A01088,Male,Hispanic or Latino,81.8,1
+A01089,Male,Hispanic or Latino,68.3,0
+A01090,Female,White,51.4,0
+A01091,Female,White,99.4,1
+A01092,Female,Hispanic or Latino,45.5,0
+A01093,Male,White,70.0,0
+A01094,Female,White,49.9,0
+A01095,Male,Asian,57.8,0
+A01096,Male,White,61.4,0
+A01097,Male,Asian,74.9,0
+A01098,Female,White,56.9,0
+A01099,Female,Declined,47.9,0
+A01100,Female,White,87.9,1
+A01101,Male,Hispanic or Latino,70.3,0
+A01102,Male,Asian,89.8,1
+A01103,Male,White,65.0,0
+A01104,Female,Asian,62.0,0
+A01105,Female,Hispanic or Latino,78.1,1
+A01106,Male,Black or African American,65.0,0
+A01107,Male,Hispanic or Latino,63.0,0
+A01108,Female,White,73.3,0
+A01109,Male,Native Hawaiian or Pacific Islander,58.7,0
+A01110,Female,Hispanic or Latino,84.1,1
+A01111,Male,White,74.3,0
+A01112,Male,Hispanic or Latino,65.9,0
+A01113,Male,Hispanic or Latino,77.6,1
+A01114,Female,White,76.7,1
+A01115,Male,White,71.8,0
+A01116,Male,Asian,76.0,0
+A01117,Female,Asian,92.6,1
+A01118,Male,Asian,72.7,0
+A01119,Female,Black or African American,58.6,0
+A01120,Male,White,89.8,1
+A01121,Male,White,60.1,0
+A01122,Female,White,62.9,0
+A01123,Female,White,46.6,0
+A01124,Female,White,52.2,0
+A01125,Male,Hispanic or Latino,73.5,0
+A01126,Female,Black or African American,55.6,0
+A01127,Female,White,69.0,0
+A01128,Female,White,51.6,0
+A01129,Female,White,59.7,0
+A01130,Male,Black or African American,64.8,0
+A01131,Female,White,60.3,0
+A01132,Male,White,75.5,0
+A01133,Male,Declined,91.2,1
+A01134,Male,Hispanic or Latino,69.6,0
+A01135,Female,Two or More Races,64.2,0
+A01136,Male,Hispanic or Latino,52.9,0
+A01137,Female,Asian,80.0,1
+A01138,Male,White,80.5,1
+A01139,Unknown,Black or African American,61.8,0
+A01140,Female,Two or More Races,57.5,0
+A01141,Female,Black or African American,66.7,0
+A01142,Female,White,45.2,0
+A01143,Female,Asian,71.0,0
+A01144,Unknown,Hispanic or Latino,62.7,0
+A01145,Female,White,84.7,1
+A01146,Male,Asian,65.8,0
+A01147,Male,White,61.5,0
+A01148,Male,Two or More Races,72.3,0
+A01149,Female,Black or African American,39.6,0
+A01150,Female,Black or African American,69.2,0
+A01151,Female,Asian,59.7,0
+A01152,Female,Asian,66.8,0
+A01153,Male,Hispanic or Latino,81.0,1
+A01154,Male,Hispanic or Latino,51.8,0
+A01155,Male,White,74.8,0
+A01156,Female,Hispanic or Latino,52.4,0
+A01157,Male,White,56.0,0
+A01158,Female,White,82.4,1
+A01159,Male,White,66.1,0
+A01160,Female,Asian,51.6,0
+A01161,Male,Black or African American,83.6,1
+A01162,Male,White,75.8,0
+A01163,Female,White,68.1,0
+A01164,Female,Asian,88.9,1
+A01165,Male,Hispanic or Latino,83.7,1
+A01166,Unknown,White,66.1,0
+A01167,Female,White,63.7,0
+A01168,Male,Native Hawaiian or Pacific Islander,69.9,0
+A01169,Male,Asian,69.9,0
+A01170,Male,Hispanic or Latino,81.2,1
+A01171,Female,Hispanic or Latino,44.3,0
+A01172,Female,Black or African American,75.3,0
+A01173,Male,Hispanic or Latino,41.6,0
+A01174,Male,Black or African American,72.4,0
+A01175,Female,White,46.1,0
+A01176,Female,Hispanic or Latino,61.5,0
+A01177,Male,Declined,91.3,1
+A01178,Female,Hispanic or Latino,72.0,0
+A01179,Male,Black or African American,77.0,1
+A01180,Female,White,51.7,0
+A01181,Male,White,94.2,1
+A01182,Male,Hispanic or Latino,62.6,0
+A01183,Female,White,48.5,0
+A01184,Female,White,76.5,1
+A01185,Female,White,51.9,0
+A01186,Unknown,Black or African American,58.6,0
+A01187,Female,Black or African American,33.5,0
+A01188,Female,Black or African American,77.0,1
+A01189,Male,White,50.0,0
+A01190,Female,White,53.8,0
+A01191,Male,Hispanic or Latino,75.1,0
+A01192,Female,White,59.0,0
+A01193,Male,White,66.5,0
+A01194,Unknown,Declined,81.3,1
+A01195,Male,White,77.5,1
+A01196,Male,White,67.2,0
+A01197,Male,White,60.7,0
+A01198,Unknown,White,77.3,1
+A01199,Male,Two or More Races,48.2,0
+A01200,Female,Asian,71.0,0
+A01201,Male,White,70.6,0
+A01202,Female,Black or African American,42.5,0
+A01203,Female,White,46.6,0
+A01204,Female,White,84.4,1
+A01205,Female,White,64.5,0
+A01206,Female,Hispanic or Latino,60.5,0
+A01207,Male,Two or More Races,69.1,0
+A01208,Male,Hispanic or Latino,78.9,1
+A01209,Female,Black or African American,37.4,0
+A01210,Male,White,81.4,1
+A01211,Female,Declined,51.7,0
+A01212,Female,White,50.3,0
+A01213,Female,Black or African American,49.5,0
+A01214,Female,White,74.0,0
+A01215,Male,Asian,55.7,0
+A01216,Female,Two or More Races,61.1,0
+A01217,Male,White,81.3,1
+A01218,Female,Asian,69.0,0
+A01219,Female,Hispanic or Latino,51.1,0
+A01220,Male,Asian,78.9,1
+A01221,Female,Asian,74.4,0
+A01222,Female,Hispanic or Latino,78.6,1
+A01223,Female,Asian,63.0,0
+A01224,Female,Asian,41.8,0
+A01225,Male,Black or African American,57.3,0
+A01226,Male,White,54.2,0
+A01227,Female,Asian,62.8,0
+A01228,Male,White,78.2,1
+A01229,Female,Declined,67.6,0
+A01230,Female,White,53.3,0
+A01231,Female,White,80.9,1
+A01232,Male,White,70.4,0
+A01233,Male,Hispanic or Latino,49.5,0
+A01234,Male,Asian,62.6,0
+A01235,Male,White,62.5,0
+A01236,Male,Hispanic or Latino,62.1,0
+A01237,Male,Asian,75.8,0
+A01238,Female,Hispanic or Latino,86.2,1
+A01239,Male,Asian,84.0,1
+A01240,Male,White,72.5,0
+A01241,Female,Black or African American,45.6,0
+A01242,Female,Hispanic or Latino,57.8,0
+A01243,Male,Asian,91.7,1
+A01244,Unknown,White,69.4,0
+A01245,Unknown,White,63.6,0
+A01246,Male,Black or African American,62.9,0
+A01247,Female,Hispanic or Latino,59.8,0
+A01248,Male,White,76.5,1
+A01249,Male,Black or African American,49.2,0
+A01250,Male,Black or African American,60.7,0
+A01251,Male,White,52.7,0
+A01252,Unknown,Black or African American,55.1,0
+A01253,Female,Two or More Races,60.7,0
+A01254,Male,White,51.2,0
+A01255,Male,Asian,67.0,0
+A01256,Male,White,53.3,0
+A01257,Male,Black or African American,72.2,0
+A01258,Male,White,69.5,0
+A01259,Male,Asian,74.4,0
+A01260,Male,White,57.5,0
+A01261,Male,Asian,33.9,0
+A01262,Female,Asian,70.6,0
+A01263,Male,Asian,74.0,0
+A01264,Female,Hispanic or Latino,68.2,0
+A01265,Male,White,96.0,1
+A01266,Female,Native Hawaiian or Pacific Islander,67.5,0
+A01267,Unknown,White,68.7,0
+A01268,Female,Asian,52.3,0
+A01269,Male,White,73.6,0
+A01270,Male,White,85.5,1
+A01271,Female,Asian,60.5,0
+A01272,Female,Hispanic or Latino,64.8,0
+A01273,Male,White,52.3,0
+A01274,Male,Black or African American,44.4,0
+A01275,Male,White,79.8,1
+A01276,Male,Hispanic or Latino,63.4,0
+A01277,Male,White,54.7,0
+A01278,Female,Black or African American,60.3,0
+A01279,Male,White,69.4,0
+A01280,Male,White,66.1,0
+A01281,Female,Black or African American,57.1,0
+A01282,Female,Hispanic or Latino,81.3,1
+A01283,Male,Two or More Races,66.5,0
+A01284,Male,Declined,67.5,0
+A01285,Male,White,75.3,0
+A01286,Female,Black or African American,34.3,0
+A01287,Male,White,91.4,1
+A01288,Male,White,66.8,0
+A01289,Male,Two or More Races,73.4,0
+A01290,Female,Black or African American,73.6,0
+A01291,Female,White,65.3,0
+A01292,Female,White,65.9,0
+A01293,Unknown,Black or African American,70.4,0
+A01294,Male,Hispanic or Latino,90.1,1
+A01295,Male,Asian,90.6,1
+A01296,Male,Asian,52.9,0
+A01297,Female,Asian,47.3,0
+A01298,Female,Asian,63.7,0
+A01299,Male,White,60.5,0
+A01300,Male,White,67.2,0
+A01301,Female,White,74.5,0
+A01302,Male,White,50.8,0
+A01303,Female,White,58.8,0
+A01304,Unknown,Hispanic or Latino,72.5,0
+A01305,Male,White,67.1,0
+A01306,Female,White,40.8,0
+A01307,Male,White,70.5,0
+A01308,Female,Declined,57.2,0
+A01309,Female,White,69.3,0
+A01310,Female,Hispanic or Latino,66.7,0
+A01311,Female,Hispanic or Latino,50.2,0
+A01312,Female,Two or More Races,73.1,0
+A01313,Female,Asian,83.5,1
+A01314,Female,White,52.1,0
+A01315,Female,Asian,41.7,0
+A01316,Male,Native Hawaiian or Pacific Islander,80.4,1
+A01317,Male,Black or African American,61.8,0
+A01318,Male,White,80.1,1
+A01319,Male,Hispanic or Latino,87.4,1
+A01320,Female,Black or African American,53.9,0
+A01321,Female,Declined,64.2,0
+A01322,Male,White,60.4,0
+A01323,Male,White,90.4,1
+A01324,Male,Asian,52.3,0
+A01325,Female,Asian,68.1,0
+A01326,Male,Asian,55.8,0
+A01327,Male,Hispanic or Latino,60.0,0
+A01328,Unknown,White,81.0,1
+A01329,Female,Black or African American,28.5,0
+A01330,Male,Two or More Races,63.2,0
+A01331,Female,Declined,71.0,0
+A01332,Male,Two or More Races,74.4,0
+A01333,Male,White,62.3,0
+A01334,Male,White,34.5,0
+A01335,Female,Black or African American,55.5,0
+A01336,Male,White,49.9,0
+A01337,Male,Black or African American,64.4,0
+A01338,Unknown,Black or African American,71.0,0
+A01339,Female,Black or African American,40.9,0
+A01340,Male,White,59.3,0
+A01341,Male,White,65.7,0
+A01342,Male,Hispanic or Latino,75.1,0
+A01343,Unknown,Black or African American,59.0,0
+A01344,Male,White,90.3,1
+A01345,Male,White,65.2,0
+A01346,Female,White,51.9,0
+A01347,Female,White,65.5,0
+A01348,Female,White,61.4,0
+A01349,Female,Asian,59.4,0
+A01350,Male,White,61.5,0
+A01351,Female,White,55.4,0
+A01352,Female,White,50.6,0
+A01353,Male,White,81.7,1
+A01354,Female,Hispanic or Latino,62.7,0
+A01355,Male,White,93.4,1
+A01356,Male,Declined,72.2,0
+A01357,Male,Black or African American,75.6,0
+A01358,Male,White,86.1,1
+A01359,Female,White,64.2,0
+A01360,Male,White,91.4,1
+A01361,Female,White,66.9,0
+A01362,Male,White,77.9,1
+A01363,Female,Hispanic or Latino,66.6,0
+A01364,Female,Asian,61.2,0
+A01365,Male,White,64.5,0
+A01366,Male,Black or African American,64.2,0
+A01367,Male,White,62.6,0
+A01368,Male,Hispanic or Latino,71.0,0
+A01369,Male,White,61.3,0
+A01370,Female,Hispanic or Latino,74.3,0
+A01371,Male,White,69.4,0
+A01372,Female,Declined,48.6,0
+A01373,Female,White,77.7,1
+A01374,Male,White,64.9,0
+A01375,Female,White,72.2,0
+A01376,Female,Hispanic or Latino,68.7,0
+A01377,Female,White,54.0,0
+A01378,Male,Black or African American,65.1,0
+A01379,Male,White,83.7,1
+A01380,Male,White,68.6,0
+A01381,Female,Hispanic or Latino,77.4,1
+A01382,Female,Hispanic or Latino,66.1,0
+A01383,Male,Hispanic or Latino,56.2,0
+A01384,Male,Asian,59.3,0
+A01385,Female,Black or African American,63.2,0
+A01386,Female,White,55.0,0
+A01387,Male,Hispanic or Latino,74.0,0
+A01388,Male,White,67.1,0
+A01389,Male,White,77.2,1
+A01390,Female,Two or More Races,82.6,1
+A01391,Male,Black or African American,91.1,1
+A01392,Male,Hispanic or Latino,72.3,0
+A01393,Female,Native Hawaiian or Pacific Islander,26.8,0
+A01394,Female,White,65.8,0
+A01395,Female,White,77.3,1
+A01396,Male,Declined,70.0,0
+A01397,Male,White,60.1,0
+A01398,Male,White,84.9,1
+A01399,Male,Asian,86.4,1
+A01400,Male,Hispanic or Latino,70.0,0
+A01401,Female,Black or African American,61.8,0
+A01402,Male,Declined,76.8,1
+A01403,Male,White,54.3,0
+A01404,Female,White,61.8,0
+A01405,Male,White,58.7,0
+A01406,Male,Asian,63.3,0
+A01407,Female,Asian,73.2,0
+A01408,Female,White,61.5,0
+A01409,Male,Two or More Races,71.8,0
+A01410,Male,White,71.4,0
+A01411,Unknown,Asian,57.1,0
+A01412,Female,Asian,71.1,0
+A01413,Female,Hispanic or Latino,70.7,0
+A01414,Female,Hispanic or Latino,70.0,0
+A01415,Female,Asian,71.6,0
+A01416,Male,Asian,68.2,0
+A01417,Female,White,60.7,0
+A01418,Male,White,61.4,0
+A01419,Female,Black or African American,73.7,0
+A01420,Female,Hispanic or Latino,72.8,0
+A01421,Female,Asian,77.6,1
+A01422,Female,Black or African American,56.8,0
+A01423,Female,White,84.3,1
+A01424,Male,White,64.6,0
+A01425,Female,White,38.2,0
+A01426,Female,White,80.6,1
+A01427,Female,White,53.4,0
+A01428,Male,White,52.5,0
+A01429,Male,White,76.3,1
+A01430,Male,White,71.4,0
+A01431,Male,Hispanic or Latino,84.7,1
+A01432,Male,Black or African American,56.4,0
+A01433,Male,White,67.8,0
+A01434,Female,White,64.3,0
+A01435,Male,Declined,72.4,0
+A01436,Female,Black or African American,33.3,0
+A01437,Female,Declined,70.8,0
+A01438,Male,White,89.3,1
+A01439,Female,Hispanic or Latino,78.3,1
+A01440,Female,White,44.2,0
+A01441,Male,Hispanic or Latino,68.5,0
+A01442,Male,White,60.5,0
+A01443,Male,Black or African American,70.7,0
+A01444,Male,Black or African American,62.2,0
+A01445,Unknown,White,91.1,1
+A01446,Unknown,White,88.4,1
+A01447,Male,Hispanic or Latino,64.7,0
+A01448,Male,White,81.3,1
+A01449,Male,White,72.7,0
+A01450,Female,Black or African American,60.5,0
+A01451,Male,Asian,68.5,0
+A01452,Male,White,59.1,0
+A01453,Female,Hispanic or Latino,70.6,0
+A01454,Female,White,66.2,0
+A01455,Female,White,70.3,0
+A01456,Male,Hispanic or Latino,49.3,0
+A01457,Male,Black or African American,69.1,0
+A01458,Male,White,50.0,0
+A01459,Female,Hispanic or Latino,69.1,0
+A01460,Female,White,70.0,0
+A01461,Female,White,63.3,0
+A01462,Female,Black or African American,68.6,0
+A01463,Male,Black or African American,63.8,0
+A01464,Female,Black or African American,65.8,0
+A01465,Female,Two or More Races,66.9,0
+A01466,Female,White,73.9,0
+A01467,Male,White,73.0,0
+A01468,Female,American Indian or Alaska Native,41.7,0
+A01469,Female,White,56.3,0
+A01470,Male,Hispanic or Latino,87.6,1
+A01471,Male,White,63.2,0
+A01472,Female,Asian,63.4,0
+A01473,Male,White,80.4,1
+A01474,Female,White,73.7,0
+A01475,Female,Hispanic or Latino,64.9,0
+A01476,Male,White,64.4,0
+A01477,Male,White,65.8,0
+A01478,Male,Hispanic or Latino,62.6,0
+A01479,Female,Asian,55.0,0
+A01480,Female,Two or More Races,73.4,0
+A01481,Female,White,47.6,0
+A01482,Male,White,74.7,0
+A01483,Unknown,Two or More Races,79.3,1
+A01484,Female,White,73.7,0
+A01485,Male,Black or African American,63.7,0
+A01486,Male,White,57.2,0
+A01487,Male,Declined,79.4,1
+A01488,Female,White,67.1,0
+A01489,Male,White,77.6,1
+A01490,Female,White,76.7,1
+A01491,Male,Black or African American,52.3,0
+A01492,Male,White,74.9,0
+A01493,Unknown,White,68.8,0
+A01494,Female,Two or More Races,83.7,1
+A01495,Male,American Indian or Alaska Native,62.1,0
+A01496,Male,Black or African American,56.0,0
+A01497,Female,White,74.5,0
+A01498,Male,Asian,98.4,1
+A01499,Male,White,69.6,0
+A01500,Unknown,White,83.5,1
+A01501,Female,White,73.2,0
+A01502,Male,White,87.5,1
+A01503,Male,Asian,80.2,1
+A01504,Male,Black or African American,50.1,0
+A01505,Female,Asian,74.2,0
+A01506,Female,Asian,60.8,0
+A01507,Male,White,62.1,0
+A01508,Male,White,77.9,1
+A01509,Male,Two or More Races,55.6,0
+A01510,Female,Black or African American,65.1,0
+A01511,Male,Two or More Races,82.2,1
+A01512,Female,Black or African American,21.4,0
+A01513,Female,White,57.5,0
+A01514,Female,White,54.2,0
+A01515,Female,White,68.7,0
+A01516,Female,Asian,54.0,0
+A01517,Female,White,82.3,1
+A01518,Female,Black or African American,48.5,0
+A01519,Male,Asian,57.4,0
+A01520,Male,Asian,66.1,0
+A01521,Female,Asian,66.4,0
+A01522,Male,White,80.7,1
+A01523,Male,White,72.5,0
+A01524,Male,White,61.8,0
+A01525,Female,White,52.2,0
+A01526,Female,American Indian or Alaska Native,66.9,0
+A01527,Male,Black or African American,72.7,0
+A01528,Female,Black or African American,47.7,0
+A01529,Male,Asian,64.9,0
+A01530,Female,Asian,61.5,0
+A01531,Female,Hispanic or Latino,42.6,0
+A01532,Female,White,76.4,1
+A01533,Male,White,87.9,1
+A01534,Male,Two or More Races,65.2,0
+A01535,Male,Hispanic or Latino,52.6,0
+A01536,Male,White,77.9,1
+A01537,Female,Asian,66.7,0
+A01538,Male,Black or African American,51.1,0
+A01539,Female,White,91.8,1
+A01540,Male,White,44.9,0
+A01541,Female,Two or More Races,67.0,0
+A01542,Male,Black or African American,71.7,0
+A01543,Male,Hispanic or Latino,52.2,0
+A01544,Male,American Indian or Alaska Native,70.0,0
+A01545,Unknown,Hispanic or Latino,72.1,0
+A01546,Female,Hispanic or Latino,56.7,0
+A01547,Female,Asian,46.4,0
+A01548,Male,White,90.8,1
+A01549,Female,Asian,88.2,1
+A01550,Female,Two or More Races,46.5,0
+A01551,Female,White,49.3,0
+A01552,Male,Hispanic or Latino,54.1,0
+A01553,Male,White,57.4,0
+A01554,Male,White,76.9,1
+A01555,Male,White,65.9,0
+A01556,Male,White,50.5,0
+A01557,Female,White,43.3,0
+A01558,Male,Hispanic or Latino,54.3,0
+A01559,Female,Black or African American,51.5,0
+A01560,Male,Asian,51.6,0
+A01561,Female,White,76.2,1
+A01562,Male,White,65.5,0
+A01563,Female,Black or African American,64.4,0
+A01564,Female,Declined,74.4,0
+A01565,Male,Black or African American,62.2,0
+A01566,Male,White,78.0,1
+A01567,Female,White,68.4,0
+A01568,Male,White,77.2,1
+A01569,Male,Hispanic or Latino,75.6,0
+A01570,Male,Declined,82.5,1
+A01571,Male,Native Hawaiian or Pacific Islander,62.2,0
+A01572,Female,White,65.4,0
+A01573,Male,White,60.6,0
+A01574,Male,White,40.1,0
+A01575,Male,White,65.6,0
+A01576,Male,Asian,58.9,0
+A01577,Female,White,75.3,0
+A01578,Male,Hispanic or Latino,54.3,0
+A01579,Female,White,54.8,0
+A01580,Female,Black or African American,60.2,0
+A01581,Female,Native Hawaiian or Pacific Islander,71.0,0
+A01582,Female,Asian,73.1,0
+A01583,Female,Black or African American,40.5,0
+A01584,Female,White,88.4,1
+A01585,Male,White,87.2,1
+A01586,Male,White,57.1,0
+A01587,Male,Hispanic or Latino,53.3,0
+A01588,Male,Hispanic or Latino,89.3,1
+A01589,Female,Black or African American,45.3,0
+A01590,Male,Hispanic or Latino,71.6,0
+A01591,Female,White,55.8,0
+A01592,Male,Two or More Races,78.6,1
+A01593,Female,White,53.0,0
+A01594,Male,Black or African American,81.4,1
+A01595,Male,White,90.2,1
+A01596,Male,White,77.9,1
+A01597,Male,White,68.0,0
+A01598,Female,Native Hawaiian or Pacific Islander,45.0,0
+A01599,Female,Two or More Races,87.1,1
+A01600,Male,White,84.6,1
+A01601,Female,Asian,60.0,0
+A01602,Female,Black or African American,59.5,0
+A01603,Female,Declined,68.0,0
+A01604,Male,White,71.0,0
+A01605,Female,Black or African American,61.4,0
+A01606,Male,Hispanic or Latino,74.6,0
+A01607,Female,Declined,42.6,0
+A01608,Male,White,95.6,1
+A01609,Male,White,100.0,1
+A01610,Female,White,57.8,0
+A01611,Male,White,58.4,0
+A01612,Male,Hispanic or Latino,85.8,1
+A01613,Female,White,44.3,0
+A01614,Female,Hispanic or Latino,71.9,0
+A01615,Female,Hispanic or Latino,57.7,0
+A01616,Female,Asian,74.3,0
+A01617,Female,Hispanic or Latino,68.7,0
+A01618,Male,Black or African American,67.8,0
+A01619,Male,Asian,73.2,0
+A01620,Male,Asian,55.9,0
+A01621,Male,Black or African American,44.5,0
+A01622,Male,American Indian or Alaska Native,61.8,0
+A01623,Female,Two or More Races,56.2,0
+A01624,Male,White,63.1,0
+A01625,Female,Asian,69.3,0
+A01626,Unknown,Black or African American,40.4,0
+A01627,Male,Black or African American,60.7,0
+A01628,Male,Asian,86.4,1
+A01629,Male,White,74.4,0
+A01630,Female,Black or African American,53.7,0
+A01631,Male,Black or African American,38.6,0
+A01632,Female,White,52.4,0
+A01633,Female,White,64.9,0
+A01634,Male,White,64.5,0
+A01635,Female,Hispanic or Latino,62.6,0
+A01636,Female,Black or African American,46.9,0
+A01637,Male,Hispanic or Latino,68.5,0
+A01638,Female,White,55.8,0
+A01639,Male,Two or More Races,100.0,1
+A01640,Male,Hispanic or Latino,55.2,0
+A01641,Female,Black or African American,32.9,0
+A01642,Male,American Indian or Alaska Native,76.5,1
+A01643,Male,White,70.0,0
+A01644,Female,White,57.3,0
+A01645,Unknown,Hispanic or Latino,69.6,0
+A01646,Female,White,57.6,0
+A01647,Male,Asian,83.4,1
+A01648,Male,Asian,72.8,0
+A01649,Female,White,50.8,0
+A01650,Female,Black or African American,59.0,0
+A01651,Male,Two or More Races,72.6,0
+A01652,Female,White,70.0,0
+A01653,Male,Hispanic or Latino,66.3,0
+A01654,Female,Hispanic or Latino,70.1,0
+A01655,Female,White,71.2,0
+A01656,Female,Hispanic or Latino,59.6,0
+A01657,Unknown,Asian,59.9,0
+A01658,Female,Hispanic or Latino,53.2,0
+A01659,Male,Two or More Races,76.2,1
+A01660,Female,White,46.9,0
+A01661,Male,Asian,96.4,1
+A01662,Male,Black or African American,55.6,0
+A01663,Female,White,67.2,0
+A01664,Male,Hispanic or Latino,75.7,0
+A01665,Male,White,50.8,0
+A01666,Female,White,57.2,0
+A01667,Female,White,96.9,1
+A01668,Male,Hispanic or Latino,61.5,0
+A01669,Unknown,White,60.0,0
+A01670,Male,White,66.9,0
+A01671,Male,White,59.4,0
+A01672,Female,Black or African American,44.8,0
+A01673,Male,Native Hawaiian or Pacific Islander,60.0,0
+A01674,Female,Black or African American,44.8,0
+A01675,Male,Hispanic or Latino,60.2,0
+A01676,Male,Declined,100.0,1
+A01677,Male,White,62.3,0
+A01678,Female,White,61.3,0
+A01679,Female,Black or African American,45.0,0
+A01680,Unknown,Black or African American,36.9,0
+A01681,Female,White,76.1,1
+A01682,Unknown,White,73.9,0
+A01683,Female,White,41.7,0
+A01684,Female,Asian,77.1,1
+A01685,Male,White,79.8,1
+A01686,Male,Two or More Races,90.5,1
+A01687,Male,Asian,59.4,0
+A01688,Unknown,White,69.0,0
+A01689,Female,White,80.4,1
+A01690,Male,Black or African American,32.4,0
+A01691,Male,White,58.4,0
+A01692,Female,Declined,77.3,1
+A01693,Unknown,Hispanic or Latino,65.9,0
+A01694,Female,Hispanic or Latino,58.2,0
+A01695,Male,Two or More Races,69.8,0
+A01696,Male,White,76.6,1
+A01697,Female,Asian,71.6,0
+A01698,Female,Hispanic or Latino,76.0,0
+A01699,Male,Hispanic or Latino,74.1,0
+A01700,Male,White,70.4,0
+A01701,Female,White,68.0,0
+A01702,Male,Hispanic or Latino,62.0,0
+A01703,Male,White,70.8,0
+A01704,Female,Asian,55.5,0
+A01705,Male,Hispanic or Latino,84.5,1
+A01706,Male,White,62.5,0
+A01707,Male,White,84.7,1
+A01708,Male,White,79.2,1
+A01709,Female,Two or More Races,64.2,0
+A01710,Male,White,77.0,1
+A01711,Female,Black or African American,49.5,0
+A01712,Male,White,73.1,0
+A01713,Female,Black or African American,65.3,0
+A01714,Male,Hispanic or Latino,84.0,1
+A01715,Male,White,69.1,0
+A01716,Female,White,45.0,0
+A01717,Female,White,61.2,0
+A01718,Female,White,59.5,0
+A01719,Male,White,71.6,0
+A01720,Female,Declined,68.9,0
+A01721,Male,White,65.9,0
+A01722,Male,Black or African American,54.5,0
+A01723,Male,White,83.6,1
+A01724,Unknown,Two or More Races,76.4,1
+A01725,Male,Hispanic or Latino,62.1,0
+A01726,Female,Hispanic or Latino,64.6,0
+A01727,Female,White,84.2,1
+A01728,Male,White,61.1,0
+A01729,Male,White,62.7,0
+A01730,Female,Declined,46.9,0
+A01731,Male,Black or African American,63.8,0
+A01732,Male,White,64.4,0
+A01733,Female,Black or African American,45.3,0
+A01734,Male,Black or African American,77.1,1
+A01735,Male,Declined,69.1,0
+A01736,Male,Black or African American,62.4,0
+A01737,Female,Black or African American,69.6,0
+A01738,Female,White,84.2,1
+A01739,Male,Black or African American,65.5,0
+A01740,Male,Asian,70.1,0
+A01741,Unknown,White,87.7,1
+A01742,Female,Hispanic or Latino,52.6,0
+A01743,Unknown,Black or African American,76.7,1
+A01744,Male,Hispanic or Latino,65.0,0
+A01745,Male,White,59.9,0
+A01746,Female,White,74.2,0
+A01747,Male,Hispanic or Latino,57.5,0
+A01748,Female,White,63.7,0
+A01749,Female,White,66.4,0
+A01750,Female,Hispanic or Latino,45.4,0
+A01751,Male,Two or More Races,58.4,0
+A01752,Male,White,69.2,0
+A01753,Female,Asian,44.7,0
+A01754,Male,Hispanic or Latino,72.1,0
+A01755,Male,White,57.2,0
+A01756,Female,White,79.5,1
+A01757,Male,Asian,59.8,0
+A01758,Female,Black or African American,41.1,0
+A01759,Male,White,68.0,0
+A01760,Unknown,Hispanic or Latino,72.4,0
+A01761,Female,Declined,66.9,0
+A01762,Male,White,61.8,0
+A01763,Female,Black or African American,44.5,0
+A01764,Male,Hispanic or Latino,70.9,0
+A01765,Female,Asian,78.0,1
+A01766,Male,White,50.4,0
+A01767,Male,Declined,72.9,0
+A01768,Male,Two or More Races,76.4,1
+A01769,Female,White,79.1,1
+A01770,Male,White,49.7,0
+A01771,Female,White,83.0,1
+A01772,Male,White,87.7,1
+A01773,Female,White,75.8,0
+A01774,Male,White,71.5,0
+A01775,Male,Black or African American,53.0,0
+A01776,Female,White,79.7,1
+A01777,Male,Black or African American,54.3,0
+A01778,Male,Asian,63.6,0
+A01779,Female,White,50.5,0
+A01780,Male,White,61.9,0
+A01781,Male,Black or African American,50.5,0
+A01782,Male,White,61.4,0
+A01783,Male,White,53.1,0
+A01784,Male,Declined,89.6,1
+A01785,Male,Asian,70.6,0
+A01786,Male,White,86.0,1
+A01787,Female,Asian,61.5,0
+A01788,Male,Declined,90.6,1
+A01789,Male,White,72.3,0
+A01790,Female,Asian,80.6,1
+A01791,Female,White,65.7,0
+A01792,Male,Black or African American,56.6,0
+A01793,Male,Declined,81.2,1
+A01794,Male,White,77.2,1
+A01795,Male,White,61.3,0
+A01796,Female,White,73.4,0
+A01797,Female,Hispanic or Latino,71.3,0
+A01798,Female,Hispanic or Latino,63.2,0
+A01799,Male,Asian,76.2,1
+A01800,Male,White,93.8,1
+A01801,Female,Hispanic or Latino,62.9,0
+A01802,Female,White,68.9,0
+A01803,Male,Black or African American,51.5,0
+A01804,Male,Asian,67.9,0
+A01805,Male,White,80.9,1
+A01806,Male,White,67.0,0
+A01807,Female,Black or African American,44.4,0
+A01808,Male,Asian,74.1,0
+A01809,Male,Asian,56.2,0
+A01810,Male,White,83.8,1
+A01811,Unknown,Black or African American,55.7,0
+A01812,Male,White,57.4,0
+A01813,Male,Black or African American,58.8,0
+A01814,Female,White,55.3,0
+A01815,Female,White,53.6,0
+A01816,Female,White,63.4,0
+A01817,Male,Hispanic or Latino,76.8,1
+A01818,Female,Hispanic or Latino,71.7,0
+A01819,Female,Asian,56.3,0
+A01820,Male,Asian,66.3,0
+A01821,Female,Black or African American,47.4,0
+A01822,Unknown,Asian,79.9,1
+A01823,Female,White,61.6,0
+A01824,Female,Declined,62.0,0
+A01825,Female,White,68.2,0
+A01826,Female,Hispanic or Latino,57.8,0
+A01827,Male,Asian,49.0,0
+A01828,Female,Hispanic or Latino,72.3,0
+A01829,Female,White,72.8,0
+A01830,Male,White,63.5,0
+A01831,Male,White,65.7,0
+A01832,Male,White,65.7,0
+A01833,Male,Two or More Races,90.1,1
+A01834,Unknown,Hispanic or Latino,56.4,0
+A01835,Female,White,83.6,1
+A01836,Female,White,54.2,0
+A01837,Male,Two or More Races,54.4,0
+A01838,Female,White,58.7,0
+A01839,Female,Hispanic or Latino,67.0,0
+A01840,Male,American Indian or Alaska Native,57.1,0
+A01841,Male,Black or African American,66.4,0
+A01842,Female,White,56.1,0
+A01843,Male,White,81.0,1
+A01844,Female,Hispanic or Latino,60.7,0
+A01845,Male,Black or African American,61.3,0
+A01846,Male,White,45.5,0
+A01847,Male,Black or African American,55.3,0
+A01848,Female,White,53.7,0
+A01849,Female,Hispanic or Latino,42.9,0
+A01850,Male,Black or African American,61.1,0
+A01851,Male,Asian,78.0,1
+A01852,Female,Hispanic or Latino,69.4,0
+A01853,Male,Hispanic or Latino,72.6,0
+A01854,Male,Asian,82.6,1
+A01855,Male,Asian,54.6,0
+A01856,Female,White,58.8,0
+A01857,Female,White,77.7,1
+A01858,Female,Asian,48.0,0
+A01859,Male,Black or African American,69.4,0
+A01860,Male,White,67.7,0
+A01861,Female,White,68.3,0
+A01862,Male,White,93.7,1
+A01863,Male,Hispanic or Latino,75.0,0
+A01864,Female,White,76.7,1
+A01865,Female,Asian,91.5,1
+A01866,Male,White,72.9,0
+A01867,Female,Hispanic or Latino,55.8,0
+A01868,Female,White,62.0,0
+A01869,Female,White,48.4,0
+A01870,Male,Hispanic or Latino,62.3,0
+A01871,Male,Black or African American,59.5,0
+A01872,Female,Black or African American,49.5,0
+A01873,Male,Asian,72.7,0
+A01874,Male,White,67.2,0
+A01875,Male,White,60.9,0
+A01876,Male,Hispanic or Latino,70.6,0
+A01877,Male,Asian,69.0,0
+A01878,Male,White,64.2,0
+A01879,Male,White,63.2,0
+A01880,Unknown,White,50.2,0
+A01881,Male,Black or African American,38.4,0
+A01882,Male,White,84.6,1
+A01883,Male,Native Hawaiian or Pacific Islander,57.1,0
+A01884,Male,Black or African American,61.0,0
+A01885,Female,Hispanic or Latino,69.3,0
+A01886,Female,White,75.0,0
+A01887,Female,Hispanic or Latino,48.8,0
+A01888,Male,Hispanic or Latino,73.8,0
+A01889,Female,White,47.2,0
+A01890,Unknown,White,88.1,1
+A01891,Female,Black or African American,63.5,0
+A01892,Male,White,58.7,0
+A01893,Female,Black or African American,60.8,0
+A01894,Female,Black or African American,72.5,0
+A01895,Male,Hispanic or Latino,62.7,0
+A01896,Male,White,84.4,1
+A01897,Female,White,66.6,0
+A01898,Female,Asian,54.1,0
+A01899,Male,Black or African American,87.6,1
+A01900,Male,Black or African American,73.7,0
+A01901,Male,White,58.8,0
+A01902,Male,White,78.7,1
+A01903,Female,White,75.5,0
+A01904,Male,White,67.6,0
+A01905,Unknown,White,56.2,0
+A01906,Male,Black or African American,44.0,0
+A01907,Male,White,82.6,1
+A01908,Female,White,67.4,0
+A01909,Male,Black or African American,60.9,0
+A01910,Female,White,70.8,0
+A01911,Female,Asian,65.2,0
+A01912,Male,White,85.4,1
+A01913,Male,Two or More Races,64.8,0
+A01914,Female,White,79.1,1
+A01915,Female,White,57.9,0
+A01916,Male,White,88.0,1
+A01917,Male,Hispanic or Latino,76.8,1
+A01918,Male,White,70.7,0
+A01919,Male,White,63.5,0
+A01920,Female,White,63.3,0
+A01921,Male,White,72.0,0
+A01922,Female,White,60.9,0
+A01923,Female,White,44.4,0
+A01924,Male,White,56.2,0
+A01925,Female,Hispanic or Latino,62.2,0
+A01926,Male,White,60.5,0
+A01927,Male,White,61.3,0
+A01928,Male,Black or African American,56.8,0
+A01929,Male,Asian,61.4,0
+A01930,Male,Hispanic or Latino,70.2,0
+A01931,Female,Black or African American,47.3,0
+A01932,Female,White,72.8,0
+A01933,Unknown,Asian,98.7,1
+A01934,Male,Asian,68.2,0
+A01935,Female,White,81.3,1
+A01936,Female,Hispanic or Latino,63.7,0
+A01937,Male,Asian,74.2,0
+A01938,Female,White,72.3,0
+A01939,Male,Black or African American,76.5,1
+A01940,Male,Hispanic or Latino,80.0,1
+A01941,Female,Black or African American,63.5,0
+A01942,Unknown,White,72.1,0
+A01943,Male,White,63.5,0
+A01944,Female,White,45.4,0
+A01945,Female,Hispanic or Latino,75.1,0
+A01946,Unknown,Asian,97.1,1
+A01947,Unknown,Hispanic or Latino,74.7,0
+A01948,Female,Black or African American,48.5,0
+A01949,Female,Asian,70.9,0
+A01950,Female,Hispanic or Latino,57.5,0
+A01951,Male,White,77.0,1
+A01952,Female,Black or African American,34.0,0
+A01953,Male,White,62.5,0
+A01954,Male,White,66.6,0
+A01955,Male,Black or African American,65.8,0
+A01956,Male,Asian,93.0,1
+A01957,Male,White,68.5,0
+A01958,Male,White,71.1,0
+A01959,Male,Asian,69.8,0
+A01960,Unknown,White,70.2,0
+A01961,Male,White,85.3,1
+A01962,Female,Hispanic or Latino,75.1,0
+A01963,Male,White,81.4,1
+A01964,Unknown,Asian,67.8,0
+A01965,Male,Asian,88.7,1
+A01966,Female,Black or African American,58.5,0
+A01967,Female,Asian,72.5,0
+A01968,Male,White,82.3,1
+A01969,Male,Black or African American,43.3,0
+A01970,Female,Hispanic or Latino,54.8,0
+A01971,Female,Asian,54.3,0
+A01972,Female,White,59.7,0
+A01973,Male,White,62.5,0
+A01974,Female,Black or African American,29.3,0
+A01975,Female,Asian,51.4,0
+A01976,Female,White,68.5,0
+A01977,Male,Hispanic or Latino,73.3,0
+A01978,Female,Asian,55.6,0
+A01979,Male,White,59.2,0
+A01980,Female,Declined,64.5,0
+A01981,Male,Asian,65.0,0
+A01982,Unknown,White,64.5,0
+A01983,Male,Hispanic or Latino,83.7,1
+A01984,Male,American Indian or Alaska Native,71.5,0
+A01985,Male,Asian,73.0,0
+A01986,Male,White,54.3,0
+A01987,Male,White,61.3,0
+A01988,Male,Hispanic or Latino,58.7,0
+A01989,Unknown,White,69.0,0
+A01990,Male,White,71.6,0
+A01991,Male,Asian,59.9,0
+A01992,Female,Hispanic or Latino,34.4,0
+A01993,Female,White,57.0,0
+A01994,Female,White,70.2,0
+A01995,Female,White,51.8,0
+A01996,Male,Black or African American,62.6,0
+A01997,Female,Hispanic or Latino,76.1,1
+A01998,Female,Declined,74.8,0
+A01999,Female,White,76.8,1
+A02000,Male,Two or More Races,57.7,0
+A02001,Female,Asian,64.2,0
+A02002,Male,White,85.7,1
+A02003,Female,Hispanic or Latino,56.6,0
+A02004,Female,Hispanic or Latino,77.1,1
+A02005,Female,Hispanic or Latino,66.9,0
+A02006,Male,Hispanic or Latino,69.9,0
+A02007,Female,Declined,54.2,0
+A02008,Female,Hispanic or Latino,54.4,0
+A02009,Female,Native Hawaiian or Pacific Islander,74.5,0
+A02010,Female,White,64.9,0
+A02011,Female,White,51.1,0
+A02012,Male,White,52.7,0
+A02013,Male,Black or African American,45.9,0
+A02014,Male,Hispanic or Latino,67.1,0
+A02015,Female,Asian,72.6,0
+A02016,Female,White,61.3,0
+A02017,Male,Asian,77.0,1
+A02018,Female,Two or More Races,77.7,1
+A02019,Male,White,41.9,0
+A02020,Male,Asian,71.2,0
+A02021,Male,Hispanic or Latino,73.9,0
+A02022,Male,White,68.1,0
+A02023,Male,White,65.2,0
+A02024,Male,Asian,54.9,0
+A02025,Female,White,73.5,0
+A02026,Male,Two or More Races,49.9,0
+A02027,Female,White,88.1,1
+A02028,Female,White,64.2,0
+A02029,Female,Asian,48.9,0
+A02030,Unknown,White,53.1,0
+A02031,Female,Two or More Races,56.9,0
+A02032,Female,Asian,80.8,1
+A02033,Female,White,63.8,0
+A02034,Male,Asian,85.0,1
+A02035,Female,White,58.2,0
+A02036,Male,Asian,53.0,0
+A02037,Female,White,72.0,0
+A02038,Female,Hispanic or Latino,69.6,0
+A02039,Female,White,72.7,0
+A02040,Female,White,70.9,0
+A02041,Male,Black or African American,77.0,1
+A02042,Male,White,79.7,1
+A02043,Female,Asian,53.0,0
+A02044,Male,White,77.1,1
+A02045,Male,Asian,65.3,0
+A02046,Female,Black or African American,35.5,0
+A02047,Male,White,67.4,0
+A02048,Female,White,73.4,0
+A02049,Male,White,81.2,1
+A02050,Male,White,57.1,0
+A02051,Female,Two or More Races,49.2,0
+A02052,Female,White,68.8,0
+A02053,Male,White,49.5,0
+A02054,Male,White,69.7,0
+A02055,Unknown,Hispanic or Latino,53.0,0
+A02056,Female,White,79.5,1
+A02057,Male,Black or African American,60.4,0
+A02058,Female,White,36.9,0
+A02059,Female,White,51.3,0
+A02060,Female,Two or More Races,68.5,0
+A02061,Female,Hispanic or Latino,70.4,0
+A02062,Female,Black or African American,54.5,0
+A02063,Female,White,66.7,0
+A02064,Female,Asian,63.8,0
+A02065,Male,Asian,74.5,0
+A02066,Male,White,89.5,1
+A02067,Male,Asian,69.4,0
+A02068,Unknown,White,64.9,0
+A02069,Male,White,47.6,0
+A02070,Female,Black or African American,44.3,0
+A02071,Male,White,83.2,1
+A02072,Female,Hispanic or Latino,70.1,0
+A02073,Unknown,White,62.6,0
+A02074,Male,Two or More Races,80.1,1
+A02075,Female,Hispanic or Latino,55.9,0
+A02076,Male,Hispanic or Latino,74.1,0
+A02077,Male,Declined,62.5,0
+A02078,Male,White,66.8,0
+A02079,Male,Asian,76.8,1
+A02080,Female,Hispanic or Latino,58.3,0
+A02081,Female,Hispanic or Latino,68.3,0
+A02082,Female,Black or African American,57.2,0
+A02083,Male,Two or More Races,74.3,0
+A02084,Male,Hispanic or Latino,60.8,0
+A02085,Female,White,77.3,1
+A02086,Male,Black or African American,65.8,0
+A02087,Female,White,55.8,0
+A02088,Male,White,72.9,0
+A02089,Female,Hispanic or Latino,61.6,0
+A02090,Female,Hispanic or Latino,53.2,0
+A02091,Female,White,56.8,0
+A02092,Unknown,Black or African American,59.0,0
+A02093,Female,Black or African American,64.8,0
+A02094,Male,Asian,76.4,1
+A02095,Male,Hispanic or Latino,84.2,1
+A02096,Female,White,48.6,0
+A02097,Male,Black or African American,56.2,0
+A02098,Male,Black or African American,80.3,1
+A02099,Female,Asian,75.7,0
+A02100,Unknown,White,68.9,0
+A02101,Female,White,52.6,0
+A02102,Female,White,60.7,0
+A02103,Male,Asian,50.9,0
+A02104,Male,White,63.7,0
+A02105,Female,White,63.6,0
+A02106,Male,Black or African American,62.1,0
+A02107,Female,Black or African American,37.7,0
+A02108,Female,White,70.8,0
+A02109,Female,Hispanic or Latino,62.9,0
+A02110,Male,White,62.1,0
+A02111,Male,White,68.0,0
+A02112,Male,Black or African American,46.4,0
+A02113,Male,Black or African American,65.2,0
+A02114,Male,Hispanic or Latino,74.3,0
+A02115,Male,Asian,79.1,1
+A02116,Female,Black or African American,52.3,0
+A02117,Female,White,92.6,1
+A02118,Male,White,60.6,0
+A02119,Male,White,46.8,0
+A02120,Male,Asian,80.9,1
+A02121,Male,White,77.7,1
+A02122,Male,White,64.4,0
+A02123,Male,White,73.9,0
+A02124,Female,Hispanic or Latino,72.2,0
+A02125,Male,Hispanic or Latino,72.9,0
+A02126,Male,Two or More Races,51.0,0
+A02127,Female,Hispanic or Latino,53.4,0
+A02128,Male,Asian,71.6,0
+A02129,Female,White,86.4,1
+A02130,Male,Black or African American,50.7,0
+A02131,Male,Hispanic or Latino,75.6,0
+A02132,Male,Black or African American,52.4,0
+A02133,Male,Hispanic or Latino,39.6,0
+A02134,Male,Black or African American,77.5,1
+A02135,Male,White,75.0,0
+A02136,Female,White,68.6,0
+A02137,Female,White,46.9,0
+A02138,Male,White,53.4,0
+A02139,Female,Hispanic or Latino,73.9,0
+A02140,Male,American Indian or Alaska Native,65.5,0
+A02141,Male,Declined,76.2,1
+A02142,Female,Native Hawaiian or Pacific Islander,58.9,0
+A02143,Male,Asian,73.0,0
+A02144,Female,White,44.3,0
+A02145,Female,White,68.0,0
+A02146,Male,Black or African American,43.2,0
+A02147,Male,Black or African American,88.9,1
+A02148,Male,Asian,77.5,1
+A02149,Male,Asian,65.2,0
+A02150,Male,Hispanic or Latino,84.3,1
+A02151,Male,Asian,64.4,0
+A02152,Unknown,Native Hawaiian or Pacific Islander,58.7,0
+A02153,Female,White,58.5,0
+A02154,Female,White,45.4,0
+A02155,Female,White,45.8,0
+A02156,Male,White,57.6,0
+A02157,Female,White,70.3,0
+A02158,Unknown,Black or African American,63.7,0
+A02159,Male,White,84.2,1
+A02160,Female,White,53.4,0
+A02161,Male,Native Hawaiian or Pacific Islander,82.5,1
+A02162,Male,Declined,70.3,0
+A02163,Male,American Indian or Alaska Native,80.6,1
+A02164,Male,Black or African American,45.6,0
+A02165,Male,Hispanic or Latino,78.8,1
+A02166,Female,White,75.4,0
+A02167,Female,White,63.1,0
+A02168,Male,Black or African American,70.8,0
+A02169,Female,Asian,49.7,0
+A02170,Unknown,White,69.0,0
+A02171,Male,White,67.6,0
+A02172,Male,White,75.7,0
+A02173,Female,Hispanic or Latino,77.4,1
+A02174,Female,Black or African American,43.2,0
+A02175,Male,Black or African American,66.2,0
+A02176,Female,Asian,78.7,1
+A02177,Male,White,79.8,1
+A02178,Unknown,White,50.6,0
+A02179,Male,White,66.7,0
+A02180,Female,Asian,44.4,0
+A02181,Female,Hispanic or Latino,79.3,1
+A02182,Female,Hispanic or Latino,55.7,0
+A02183,Male,Black or African American,56.3,0
+A02184,Male,White,67.2,0
+A02185,Male,Hispanic or Latino,62.3,0
+A02186,Male,White,79.1,1
+A02187,Unknown,White,89.1,1
+A02188,Male,Hispanic or Latino,72.0,0
+A02189,Female,White,64.1,0
+A02190,Female,Two or More Races,66.1,0
+A02191,Male,Hispanic or Latino,68.1,0
+A02192,Female,Asian,67.7,0
+A02193,Male,White,63.1,0
+A02194,Male,White,49.7,0
+A02195,Male,Asian,85.5,1
+A02196,Male,Hispanic or Latino,52.1,0
+A02197,Unknown,Black or African American,55.5,0
+A02198,Male,Black or African American,63.7,0
+A02199,Male,Asian,63.1,0
+A02200,Female,Two or More Races,52.3,0
+A02201,Female,White,53.3,0
+A02202,Male,Two or More Races,63.4,0
+A02203,Female,White,65.5,0
+A02204,Female,White,74.9,0
+A02205,Male,Asian,78.0,1
+A02206,Male,Native Hawaiian or Pacific Islander,87.4,1
+A02207,Female,White,59.4,0
+A02208,Male,Hispanic or Latino,66.4,0
+A02209,Female,White,70.0,0
+A02210,Female,White,65.3,0
+A02211,Male,Hispanic or Latino,81.7,1
+A02212,Male,Hispanic or Latino,61.6,0
+A02213,Male,Asian,75.2,0
+A02214,Male,Two or More Races,77.8,1
+A02215,Male,White,75.6,0
+A02216,Male,White,76.1,1
+A02217,Female,White,52.1,0
+A02218,Female,Two or More Races,65.9,0
+A02219,Male,Two or More Races,69.9,0
+A02220,Female,Black or African American,89.1,1
+A02221,Male,White,86.5,1
+A02222,Male,Black or African American,80.7,1
+A02223,Male,Hispanic or Latino,72.0,0
+A02224,Male,Black or African American,69.2,0
+A02225,Female,White,60.9,0
+A02226,Male,White,57.6,0
+A02227,Male,Asian,59.8,0
+A02228,Male,White,66.7,0
+A02229,Male,White,75.3,0
+A02230,Female,Asian,43.5,0
+A02231,Female,White,70.9,0
+A02232,Male,Hispanic or Latino,72.0,0
+A02233,Female,Hispanic or Latino,55.9,0
+A02234,Unknown,Black or African American,65.8,0
+A02235,Male,White,79.2,1
+A02236,Female,White,63.0,0
+A02237,Female,White,71.7,0
+A02238,Male,White,63.5,0
+A02239,Female,Declined,52.7,0
+A02240,Male,White,55.8,0
+A02241,Male,Declined,85.9,1
+A02242,Male,White,74.4,0
+A02243,Male,Two or More Races,70.1,0
+A02244,Female,Black or African American,63.2,0
+A02245,Female,White,68.1,0
+A02246,Male,White,65.9,0
+A02247,Female,Hispanic or Latino,45.8,0
+A02248,Female,Hispanic or Latino,57.6,0
+A02249,Male,Asian,80.4,1
+A02250,Male,Hispanic or Latino,71.2,0
+A02251,Female,White,57.6,0
+A02252,Female,White,86.5,1
+A02253,Female,Asian,58.1,0
+A02254,Female,White,67.8,0
+A02255,Male,White,64.9,0
+A02256,Male,Hispanic or Latino,73.6,0
+A02257,Female,White,65.6,0
+A02258,Male,Two or More Races,65.1,0
+A02259,Female,Two or More Races,65.4,0
+A02260,Female,Hispanic or Latino,49.2,0
+A02261,Male,White,90.0,1
+A02262,Male,White,84.1,1
+A02263,Female,White,58.1,0
+A02264,Female,Asian,43.4,0
+A02265,Male,White,71.3,0
+A02266,Male,White,51.6,0
+A02267,Male,Asian,48.7,0
+A02268,Male,White,75.4,0
+A02269,Female,Black or African American,64.3,0
+A02270,Female,White,56.5,0
+A02271,Female,Black or African American,45.3,0
+A02272,Male,Asian,66.1,0
+A02273,Female,White,70.8,0
+A02274,Unknown,White,74.0,0
+A02275,Female,Hispanic or Latino,49.9,0
+A02276,Male,Hispanic or Latino,65.0,0
+A02277,Male,Two or More Races,75.2,0
+A02278,Female,Black or African American,60.0,0
+A02279,Female,Black or African American,59.5,0
+A02280,Male,White,68.4,0
+A02281,Female,White,43.8,0
+A02282,Male,Hispanic or Latino,66.0,0
+A02283,Female,Black or African American,45.0,0
+A02284,Male,Declined,78.2,1
+A02285,Female,Black or African American,49.5,0
+A02286,Male,Asian,88.4,1
+A02287,Male,Asian,64.8,0
+A02288,Female,Asian,52.0,0
+A02289,Female,Declined,89.6,1
+A02290,Female,Hispanic or Latino,65.2,0
+A02291,Female,White,54.1,0
+A02292,Female,White,80.2,1
+A02293,Unknown,Black or African American,67.9,0
+A02294,Male,Hispanic or Latino,71.7,0
+A02295,Male,White,65.4,0
+A02296,Female,Asian,65.6,0
+A02297,Female,Hispanic or Latino,58.1,0
+A02298,Male,Declined,85.2,1
+A02299,Female,Black or African American,58.2,0
+A02300,Male,White,65.8,0
+A02301,Male,White,92.7,1
+A02302,Female,White,62.0,0
+A02303,Male,White,69.4,0
+A02304,Female,White,68.0,0
+A02305,Female,Hispanic or Latino,55.7,0
+A02306,Female,Black or African American,50.2,0
+A02307,Female,Hispanic or Latino,54.4,0
+A02308,Male,Hispanic or Latino,72.2,0
+A02309,Female,White,79.7,1
+A02310,Female,Asian,45.0,0
+A02311,Male,White,67.4,0
+A02312,Unknown,White,89.5,1
+A02313,Male,White,60.5,0
+A02314,Male,Asian,83.1,1
+A02315,Male,Two or More Races,65.1,0
+A02316,Male,Declined,79.0,1
+A02317,Female,Asian,77.9,1
+A02318,Female,Declined,69.8,0
+A02319,Female,White,33.3,0
+A02320,Female,American Indian or Alaska Native,95.4,1
+A02321,Male,White,78.9,1
+A02322,Female,White,60.9,0
+A02323,Female,Two or More Races,87.2,1
+A02324,Male,Asian,62.0,0
+A02325,Male,White,78.6,1
+A02326,Male,Hispanic or Latino,66.8,0
+A02327,Male,Black or African American,58.9,0
+A02328,Female,White,59.6,0
+A02329,Female,White,67.0,0
+A02330,Unknown,Asian,73.8,0
+A02331,Male,Asian,96.9,1
+A02332,Female,White,58.8,0
+A02333,Female,Declined,61.8,0
+A02334,Female,White,46.3,0
+A02335,Female,Asian,71.5,0
+A02336,Male,Hispanic or Latino,92.5,1
+A02337,Female,White,75.4,0
+A02338,Male,White,63.9,0
+A02339,Female,White,69.3,0
+A02340,Female,White,64.1,0
+A02341,Male,Asian,86.0,1
+A02342,Male,White,51.1,0
+A02343,Female,Hispanic or Latino,62.5,0
+A02344,Male,White,71.7,0
+A02345,Female,Declined,65.2,0
+A02346,Female,White,68.6,0
+A02347,Male,White,80.6,1
+A02348,Male,Hispanic or Latino,69.1,0
+A02349,Male,White,66.7,0
+A02350,Female,White,53.9,0
+A02351,Male,Hispanic or Latino,44.3,0
+A02352,Male,Black or African American,69.8,0
+A02353,Female,White,75.4,0
+A02354,Female,Hispanic or Latino,75.9,0
+A02355,Male,Black or African American,52.3,0
+A02356,Male,Hispanic or Latino,62.0,0
+A02357,Female,Asian,79.3,1
+A02358,Male,White,69.5,0
+A02359,Female,Black or African American,56.3,0
+A02360,Unknown,White,88.4,1
+A02361,Female,White,50.1,0
+A02362,Male,White,50.3,0
+A02363,Unknown,White,65.3,0
+A02364,Female,Black or African American,68.8,0
+A02365,Female,Black or African American,60.6,0
+A02366,Male,White,70.0,0
+A02367,Male,Hispanic or Latino,64.6,0
+A02368,Female,White,58.0,0
+A02369,Female,White,53.1,0
+A02370,Male,Asian,59.7,0
+A02371,Male,White,59.3,0
+A02372,Female,White,86.4,1
+A02373,Male,Hispanic or Latino,72.1,0
+A02374,Female,White,58.6,0
+A02375,Female,White,30.1,0
+A02376,Female,Two or More Races,77.8,1
+A02377,Female,Black or African American,58.0,0
+A02378,Female,Black or African American,58.5,0
+A02379,Female,White,61.1,0
+A02380,Female,White,90.9,1
+A02381,Male,White,100.0,1
+A02382,Female,Asian,77.7,1
+A02383,Male,White,84.8,1
+A02384,Female,Asian,76.5,1
+A02385,Female,White,69.3,0
+A02386,Female,Asian,64.4,0
+A02387,Female,White,67.8,0
+A02388,Male,White,65.2,0
+A02389,Unknown,White,72.9,0
+A02390,Female,Declined,42.6,0
+A02391,Female,Two or More Races,68.8,0
+A02392,Female,White,62.9,0
+A02393,Male,White,74.2,0
+A02394,Male,White,69.7,0
+A02395,Unknown,Hispanic or Latino,65.7,0
+A02396,Female,White,50.1,0
+A02397,Male,Black or African American,54.6,0
+A02398,Male,Asian,46.0,0
+A02399,Female,Hispanic or Latino,51.0,0
+A02400,Male,White,78.5,1
