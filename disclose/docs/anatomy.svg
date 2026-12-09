@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="370" viewBox="0 0 860 370" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect width="860" height="370" rx="12" fill="#ffffff"/>
+  <text x="30" y="38" font-size="18" font-weight="600" fill="#1f2328">Where Disclose looks inside a file</text>
+  <g font-size="13">
+    <rect x="530" y="22" width="14" height="14" rx="3" fill="#dafbe1" stroke="#1a7f37"/><text x="550" y="34" fill="#1f2328">label (a declaration)</text>
+    <rect x="690" y="22" width="14" height="14" rx="3" fill="#fff1e5" stroke="#bc4c00"/><text x="710" y="34" fill="#1f2328">trace (a fingerprint)</text>
+  </g>
+
+  <!-- PNG -->
+  <g transform="translate(30,60)" font-size="13" fill="#1f2328">
+    <text font-size="15" font-weight="600" y="16">PNG</text>
+    <rect y="28" width="250" height="28" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><text x="12" y="47">IHDR · header</text>
+    <rect y="62" width="250" height="28" rx="5" fill="#dafbe1" stroke="#1a7f37"/><text x="12" y="81">iTXt  XML:com.adobe.xmp → DST</text>
+    <rect y="96" width="250" height="28" rx="5" fill="#dafbe1" stroke="#1a7f37"/><text x="12" y="115">caBX  C2PA manifest</text>
+    <rect y="130" width="250" height="28" rx="5" fill="#fff1e5" stroke="#bc4c00"/><text x="12" y="149">tEXt  "parameters" (SD settings)</text>
+    <rect y="164" width="250" height="28" rx="5" fill="#fff1e5" stroke="#bc4c00"/><text x="12" y="183">zTXt  "workflow" (ComfyUI)</text>
+    <rect y="198" width="250" height="28" rx="5" fill="#fff1e5" stroke="#bc4c00"/><text x="12" y="217">eXIf  Software / Artist</text>
+    <rect y="232" width="250" height="28" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><text x="12" y="251">IDAT · pixels (never read)</text>
+  </g>
+
+  <!-- JPEG -->
+  <g transform="translate(305,60)" font-size="13" fill="#1f2328">
+    <text font-size="15" font-weight="600" y="16">JPEG</text>
+    <rect y="28" width="250" height="28" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><text x="12" y="47">SOI · APP0 JFIF</text>
+    <rect y="62" width="250" height="28" rx="5" fill="#fff1e5" stroke="#bc4c00"/><text x="12" y="81">APP1  EXIF Software / Make</text>
+    <rect y="96" width="250" height="28" rx="5" fill="#dafbe1" stroke="#1a7f37"/><text x="12" y="115">APP1  XMP → DST</text>
+    <rect y="130" width="250" height="28" rx="5" fill="#dafbe1" stroke="#1a7f37"/><text x="12" y="149">APP11 JUMBF → C2PA manifest</text>
+    <rect y="164" width="250" height="28" rx="5" fill="#fff1e5" stroke="#bc4c00"/><text x="12" y="183">COM   comment</text>
+    <rect y="198" width="250" height="62" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><text x="12" y="234">SOS · pixels (never read)</text>
+  </g>
+
+  <!-- WebP -->
+  <g transform="translate(580,60)" font-size="13" fill="#1f2328">
+    <text font-size="15" font-weight="600" y="16">WebP</text>
+    <rect y="28" width="250" height="28" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><text x="12" y="47">RIFF · VP8X</text>
+    <rect y="62" width="250" height="28" rx="5" fill="#dafbe1" stroke="#1a7f37"/><text x="12" y="81">"XMP "  → DST</text>
+    <rect y="96" width="250" height="28" rx="5" fill="#dafbe1" stroke="#1a7f37"/><text x="12" y="115">"C2PA"  manifest</text>
+    <rect y="130" width="250" height="28" rx="5" fill="#fff1e5" stroke="#bc4c00"/><text x="12" y="149">"EXIF"  Software</text>
+    <rect y="164" width="250" height="96" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><text x="12" y="217">VP8 / VP8L · pixels (never read)</text>
+  </g>
+  <text x="30" y="350" font-size="12" fill="#57606a">DST = IPTC Digital Source Type (e.g. trainedAlgorithmicMedia). A DST can also sit inside a C2PA manifest; Disclose reads both.</text>
+</svg>

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disclose"
+version = "0.1.0"
+description = "Check and add machine-readable AI labels (IPTC Digital Source Type, C2PA) on images."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+disclose = "disclose.cli:main"
+
+[tool.setuptools]
+packages = ["disclose"]
