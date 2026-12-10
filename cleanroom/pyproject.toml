@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cleanroom"
+version = "0.1.0"
+description = "Find benchmark items that leaked into training data, and measure the score inflation they cause."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+cleanroom = "cleanroom.cli:main"
+
+[tool.setuptools]
+packages = ["cleanroom"]

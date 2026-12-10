@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="749" height="638" viewBox="0 0 749 638" role="img" aria-label="cleanroom terminal report">
+<rect width="749" height="638" rx="10" fill="#0d1117"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f56"/><circle cx="40" cy="18" r="6" fill="#ffbd2e"/><circle cx="60" cy="18" r="6" fill="#27c93f"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="61"><tspan fill="#79c0ff">$&#160;cleanroom&#160;examples/benchmark.jsonl&#160;examples/corpus&#160;--scores&#160;examples/scores.jsonl&#160;--top&#160;6</tspan></text>
+<text x="20" y="80"></text>
+<text x="20" y="99"><tspan fill="#ffffff" font-weight="700">cleanroom&#160;·&#160;benchmark&#160;contamination&#160;report</tspan></text>
+<text x="20" y="118"><tspan fill="#c9d1d9">benchmark&#160;&#160;examples/benchmark.jsonl&#160;&#160;(20&#160;items,&#160;13-grams)</tspan></text>
+<text x="20" y="137"><tspan fill="#c9d1d9">corpus&#160;&#160;&#160;&#160;&#160;3&#160;files&#160;·&#160;372&#160;tokens&#160;·&#160;0.00s</tspan></text>
+<text x="20" y="156"></text>
+<text x="20" y="175"><tspan fill="#c9d1d9">&#160;&#160;</tspan><tspan fill="#7ee787">clean&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#c9d1d9">&#160;&#160;&#160;&#160;14&#160;&#160;██████████████░░░░░░&#160;&#160;&#160;70%</tspan></text>
+<text x="20" y="194"><tspan fill="#c9d1d9">&#160;&#160;</tspan><tspan fill="#e3b341">partial&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#c9d1d9">&#160;&#160;&#160;&#160;&#160;1&#160;&#160;█░░░░░░░░░░░░░░░░░░░&#160;&#160;&#160;&#160;5%</tspan></text>
+<text x="20" y="213"><tspan fill="#c9d1d9">&#160;&#160;</tspan><tspan fill="#ff7b72">contaminated&#160;</tspan><tspan fill="#c9d1d9">&#160;&#160;&#160;&#160;&#160;5&#160;&#160;█████░░░░░░░░░░░░░░░&#160;&#160;&#160;25%</tspan></text>
+<text x="20" y="232"></text>
+<text x="20" y="251"><tspan fill="#ffffff" font-weight="700">Most-exposed&#160;items</tspan></text>
+<text x="20" y="270"><tspan fill="#c9d1d9">&#160;&#160;q03&#160;&#160;100%&#160;&#160;</tspan><tspan fill="#ff7b72">contaminated</tspan><tspan fill="#c9d1d9">&#160;&#160;corpus/web_crawl.txt:9</tspan></text>
+<text x="20" y="289"><tspan fill="#c9d1d9">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;A&#160;solar&#160;panel&#160;rated&#160;at&#160;400&#160;watts&#160;receives&#160;full&#160;…&quot;</tspan></text>
+<text x="20" y="308"><tspan fill="#c9d1d9">&#160;&#160;q05&#160;&#160;100%&#160;&#160;</tspan><tspan fill="#ff7b72">contaminated</tspan><tspan fill="#c9d1d9">&#160;&#160;corpus/forum_dump.jsonl:3</tspan></text>
+<text x="20" y="327"><tspan fill="#c9d1d9">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;A&#160;clinical&#160;trial&#160;reports&#160;a&#160;relative&#160;risk&#160;reduct…&quot;</tspan></text>
+<text x="20" y="346"><tspan fill="#c9d1d9">&#160;&#160;q08&#160;&#160;100%&#160;&#160;</tspan><tspan fill="#ff7b72">contaminated</tspan><tspan fill="#c9d1d9">&#160;&#160;corpus/web_crawl.txt:13</tspan></text>
+<text x="20" y="365"><tspan fill="#c9d1d9">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;If&#160;a&#160;screening&#160;test&#160;is&#160;ninety-nine&#160;percent&#160;accu…&quot;</tspan></text>
+<text x="20" y="384"><tspan fill="#c9d1d9">&#160;&#160;q13&#160;&#160;100%&#160;&#160;</tspan><tspan fill="#ff7b72">contaminated</tspan><tspan fill="#c9d1d9">&#160;&#160;corpus/forum_dump.jsonl:2</tspan></text>
+<text x="20" y="403"><tspan fill="#c9d1d9">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;A&#160;study&#160;finds&#160;that&#160;people&#160;who&#160;carry&#160;lighters&#160;ar…&quot;</tspan></text>
+<text x="20" y="422"><tspan fill="#c9d1d9">&#160;&#160;q15&#160;&#160;100%&#160;&#160;</tspan><tspan fill="#ff7b72">contaminated</tspan><tspan fill="#c9d1d9">&#160;&#160;corpus/ebook_notes.md.gz:4</tspan></text>
+<text x="20" y="441"><tspan fill="#c9d1d9">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;An&#160;electric&#160;car&#160;uses&#160;eighteen&#160;kilowatt-hours&#160;pe…&quot;</tspan></text>
+<text x="20" y="460"><tspan fill="#c9d1d9">&#160;&#160;q11&#160;&#160;&#160;25%&#160;&#160;</tspan><tspan fill="#e3b341">partial&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#c9d1d9">&#160;&#160;corpus/web_crawl.txt:17</tspan></text>
+<text x="20" y="479"><tspan fill="#c9d1d9">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;Why&#160;can&#160;a&#160;heavy&#160;rainfall&#160;cause&#160;more&#160;flooding&#160;in…&quot;</tspan></text>
+<text x="20" y="498"></text>
+<text x="20" y="517"><tspan fill="#ffffff" font-weight="700">Score&#160;inflation</tspan></text>
+<text x="20" y="536"><tspan fill="#c9d1d9">&#160;&#160;all&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;70.0%&#160;±&#160;20.6%&#160;&#160;(n=20)</tspan></text>
+<text x="20" y="555"><tspan fill="#c9d1d9">&#160;&#160;clean&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;57.1%&#160;±&#160;26.9%&#160;&#160;(n=14)</tspan></text>
+<text x="20" y="574"><tspan fill="#c9d1d9">&#160;&#160;partial&#160;&#160;&#160;&#160;&#160;&#160;&#160;100.0%&#160;±&#160;0.0%&#160;&#160;(n=1)</tspan></text>
+<text x="20" y="593"><tspan fill="#c9d1d9">&#160;&#160;contaminated&#160;&#160;100.0%&#160;±&#160;0.0%&#160;&#160;(n=5)</tspan></text>
+<text x="20" y="612"><tspan fill="#ff7b72">&#160;&#160;→&#160;the&#160;model&#160;scores&#160;42.9&#160;pts&#160;higher&#160;on&#160;leaked&#160;items&#160;than&#160;on&#160;clean&#160;ones.</tspan></text>
+</g></svg>
