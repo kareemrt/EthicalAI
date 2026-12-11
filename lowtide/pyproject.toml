@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lowtide"
+version = "0.1.0"
+description = "Estimate the energy, carbon and water footprint of AI workloads, and run them when the grid is cleanest."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+lowtide = "lowtide.cli:main"
+
+[tool.setuptools]
+packages = ["lowtide"]

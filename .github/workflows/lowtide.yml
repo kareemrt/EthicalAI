@@ -1,0 +1,22 @@
+name: lowtide
+on:
+  push:
+    paths: ["lowtide/**", ".github/workflows/lowtide.yml"]
+  pull_request:
+    paths: ["lowtide/**"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.13"]
+    defaults:
+      run:
+        working-directory: lowtide
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -t . -v
+      - run: python -m lowtide estimate --params 7B --tokens 2T -n 64 --format md
