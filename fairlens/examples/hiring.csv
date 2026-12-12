@@ -1,0 +1,2401 @@
+applicant_id,gender,age_band,disability,qualified,hired
+A00001,Female,Under 40,No,1,1
+A00002,Female,Under 40,No,1,1
+A00003,Female,Under 40,No,0,0
+A00004,Female,Under 40,Yes,0,0
+A00005,Nonbinary,Under 40,No,1,1
+A00006,Female,Under 40,No,1,1
+A00007,Male,Under 40,No,1,1
+A00008,Female,40+,No,1,0
+A00009,Female,Under 40,No,0,0
+A00010,Male,Under 40,No,0,0
+A00011,Nonbinary,Under 40,No,0,0
+A00012,Male,Under 40,No,0,0
+A00013,Male,Under 40,No,0,0
+A00014,Female,40+,Yes,0,0
+A00015,Female,40+,No,0,0
+A00016,Female,Under 40,No,1,1
+A00017,Female,Under 40,No,0,0
+A00018,Female,Under 40,No,1,1
+A00019,Male,40+,No,0,0
+A00020,Female,Under 40,No,0,0
+A00021,Female,Under 40,No,0,0
+A00022,Female,Under 40,No,1,1
+A00023,Male,40+,No,0,0
+A00024,Female,40+,No,0,0
+A00025,Female,Under 40,No,0,1
+A00026,Female,Under 40,No,1,1
+A00027,Female,Under 40,No,1,1
+A00028,Male,Under 40,No,1,1
+A00029,Female,Under 40,No,0,0
+A00030,Male,Under 40,No,1,1
+A00031,Male,Under 40,No,0,0
+A00032,Female,Under 40,No,0,0
+A00033,Male,40+,No,1,1
+A00034,Male,Under 40,No,1,1
+A00035,Male,40+,No,0,0
+A00036,Male,Under 40,No,1,1
+A00037,Female,Under 40,No,0,0
+A00038,Female,40+,Yes,0,0
+A00039,Female,Under 40,No,1,1
+A00040,Male,40+,No,0,0
+A00041,Female,40+,Yes,0,0
+A00042,Female,Under 40,No,1,0
+A00043,Nonbinary,Under 40,No,0,0
+A00044,Female,Under 40,No,0,0
+A00045,Female,40+,Yes,0,0
+A00046,Male,Under 40,No,0,0
+A00047,Male,40+,No,0,0
+A00048,Female,Under 40,No,1,1
+A00049,Female,Under 40,No,0,0
+A00050,Female,Under 40,Yes,1,0
+A00051,Male,Under 40,No,1,1
+A00052,Female,Under 40,No,1,1
+A00053,Male,Under 40,No,0,0
+A00054,Male,Under 40,No,1,1
+A00055,Male,Under 40,No,0,0
+A00056,Female,Under 40,No,0,0
+A00057,Female,Under 40,No,0,0
+A00058,Male,40+,No,0,0
+A00059,Male,Under 40,No,1,1
+A00060,Female,Under 40,No,0,0
+A00061,Female,40+,No,1,0
+A00062,Nonbinary,Under 40,Yes,1,1
+A00063,Nonbinary,40+,No,1,0
+A00064,Female,Under 40,No,0,1
+A00065,Male,Under 40,No,1,1
+A00066,Male,Under 40,Yes,0,0
+A00067,Female,Under 40,No,0,0
+A00068,Female,Under 40,Yes,0,0
+A00069,Female,40+,No,0,0
+A00070,Female,40+,No,1,0
+A00071,Male,40+,No,0,1
+A00072,Male,Under 40,No,0,0
+A00073,Female,Under 40,No,1,1
+A00074,Female,Under 40,No,1,1
+A00075,Male,Under 40,No,1,1
+A00076,Female,Under 40,No,0,0
+A00077,Female,Under 40,Yes,1,0
+A00078,Female,Under 40,No,1,1
+A00079,Male,40+,No,0,0
+A00080,Male,Under 40,No,1,1
+A00081,Female,40+,No,1,1
+A00082,Male,40+,No,1,1
+A00083,Female,Under 40,No,1,1
+A00084,Nonbinary,40+,No,1,0
+A00085,Female,Under 40,No,1,1
+A00086,Male,Under 40,No,1,1
+A00087,Female,Under 40,No,1,1
+A00088,Female,Under 40,No,0,0
+A00089,Male,40+,No,1,0
+A00090,Female,40+,No,1,0
+A00091,Male,Under 40,No,0,0
+A00092,Male,Under 40,No,0,0
+A00093,Male,40+,No,0,0
+A00094,Female,Under 40,No,1,0
+A00095,Male,Under 40,No,0,0
+A00096,Female,40+,No,0,0
+A00097,Male,Under 40,No,1,1
+A00098,Female,40+,No,0,0
+A00099,Male,Under 40,No,0,0
+A00100,Male,Under 40,No,1,1
+A00101,Male,Under 40,No,1,1
+A00102,Female,40+,No,0,0
+A00103,Male,Under 40,No,1,0
+A00104,Female,40+,Yes,1,0
+A00105,Male,40+,No,1,1
+A00106,Male,Under 40,No,1,1
+A00107,Male,Under 40,No,0,0
+A00108,Male,Under 40,No,0,1
+A00109,Female,Under 40,No,1,1
+A00110,Female,Under 40,No,1,0
+A00111,Male,Under 40,Yes,0,0
+A00112,Female,Under 40,No,0,0
+A00113,Female,Under 40,No,1,1
+A00114,Male,Under 40,Yes,1,1
+A00115,Male,Under 40,No,0,0
+A00116,Male,Under 40,Yes,0,0
+A00117,Male,Under 40,No,0,0
+A00118,Male,Under 40,No,0,0
+A00119,Female,Under 40,No,0,0
+A00120,Female,40+,No,0,0
+A00121,Female,Under 40,No,0,0
+A00122,Female,40+,Yes,1,1
+A00123,Female,Under 40,No,1,1
+A00124,Female,Under 40,No,0,0
+A00125,Female,Under 40,No,1,1
+A00126,Female,40+,No,0,0
+A00127,Male,Under 40,No,1,1
+A00128,Female,40+,No,0,1
+A00129,Female,40+,No,0,0
+A00130,Female,Under 40,Yes,0,0
+A00131,Nonbinary,Under 40,No,1,1
+A00132,Male,40+,No,0,0
+A00133,Female,Under 40,No,0,0
+A00134,Male,Under 40,No,1,1
+A00135,Male,40+,No,1,0
+A00136,Male,Under 40,No,0,1
+A00137,Female,Under 40,Yes,0,0
+A00138,Female,Under 40,No,0,0
+A00139,Female,Under 40,No,0,0
+A00140,Female,40+,Yes,1,1
+A00141,Female,Under 40,No,1,0
+A00142,Male,Under 40,No,0,0
+A00143,Male,Under 40,No,0,0
+A00144,Male,Under 40,No,1,1
+A00145,Male,40+,No,1,1
+A00146,Nonbinary,Under 40,No,1,1
+A00147,Male,40+,No,0,0
+A00148,Female,Under 40,Yes,0,1
+A00149,Male,Under 40,No,1,1
+A00150,Female,Under 40,No,0,0
+A00151,Nonbinary,Under 40,No,0,0
+A00152,Female,Under 40,No,1,0
+A00153,Female,Under 40,No,1,1
+A00154,Male,40+,No,1,1
+A00155,Male,Under 40,No,0,0
+A00156,Female,40+,No,1,0
+A00157,Female,Under 40,No,0,0
+A00158,Male,40+,No,1,0
+A00159,Male,40+,No,1,1
+A00160,Male,40+,No,0,0
+A00161,Male,40+,No,1,1
+A00162,Female,40+,No,1,0
+A00163,Female,Under 40,No,0,0
+A00164,Nonbinary,40+,Yes,1,1
+A00165,Female,Under 40,No,1,1
+A00166,Female,Under 40,No,0,0
+A00167,Male,Under 40,No,1,1
+A00168,Female,40+,No,1,1
+A00169,Female,40+,No,1,1
+A00170,Nonbinary,Under 40,No,0,0
+A00171,Nonbinary,Under 40,No,0,0
+A00172,Male,Under 40,No,1,1
+A00173,Nonbinary,Under 40,Yes,1,0
+A00174,Female,Under 40,No,0,1
+A00175,Male,Under 40,No,1,1
+A00176,Female,Under 40,No,0,0
+A00177,Female,Under 40,No,1,1
+A00178,Female,40+,No,1,1
+A00179,Female,Under 40,No,1,1
+A00180,Male,Under 40,No,1,0
+A00181,Female,Under 40,No,1,0
+A00182,Nonbinary,Under 40,No,0,0
+A00183,Female,40+,No,0,0
+A00184,Male,Under 40,No,1,1
+A00185,Male,40+,No,0,0
+A00186,Male,Under 40,No,0,0
+A00187,Female,Under 40,No,0,0
+A00188,Female,40+,Yes,0,0
+A00189,Male,Under 40,Yes,0,0
+A00190,Female,40+,No,1,0
+A00191,Male,Under 40,No,1,1
+A00192,Female,Under 40,No,0,0
+A00193,Female,Under 40,No,1,0
+A00194,Female,Under 40,No,0,0
+A00195,Female,Under 40,No,0,0
+A00196,Female,Under 40,No,0,0
+A00197,Male,40+,No,1,0
+A00198,Female,Under 40,No,1,1
+A00199,Male,Under 40,No,1,0
+A00200,Male,Under 40,No,0,0
+A00201,Male,Under 40,No,0,0
+A00202,Male,Under 40,Yes,0,0
+A00203,Male,Under 40,No,0,1
+A00204,Female,40+,No,0,0
+A00205,Male,Under 40,No,0,0
+A00206,Female,Under 40,No,1,1
+A00207,Female,40+,No,0,0
+A00208,Male,Under 40,No,0,0
+A00209,Male,Under 40,No,0,1
+A00210,Nonbinary,Under 40,No,0,0
+A00211,Nonbinary,Under 40,No,0,0
+A00212,Female,40+,No,0,0
+A00213,Male,40+,No,0,0
+A00214,Female,Under 40,No,0,0
+A00215,Male,40+,No,1,0
+A00216,Female,Under 40,No,1,1
+A00217,Female,Under 40,No,1,1
+A00218,Female,Under 40,Yes,1,1
+A00219,Female,Under 40,No,0,0
+A00220,Female,Under 40,No,0,0
+A00221,Male,Under 40,Yes,0,0
+A00222,Male,Under 40,No,1,1
+A00223,Female,40+,No,0,0
+A00224,Female,Under 40,No,0,0
+A00225,Male,Under 40,No,1,1
+A00226,Male,40+,No,1,0
+A00227,Male,Under 40,No,0,0
+A00228,Female,Under 40,No,1,0
+A00229,Male,40+,No,1,0
+A00230,Female,40+,No,1,0
+A00231,Nonbinary,Under 40,No,1,1
+A00232,Female,40+,Yes,0,0
+A00233,Male,Under 40,No,0,0
+A00234,Male,40+,Yes,0,0
+A00235,Male,40+,No,0,0
+A00236,Female,Under 40,No,1,0
+A00237,Female,Under 40,No,0,0
+A00238,Female,Under 40,No,0,0
+A00239,Male,40+,No,0,0
+A00240,Male,40+,No,1,0
+A00241,Male,40+,No,1,1
+A00242,Female,40+,No,0,0
+A00243,Male,Under 40,No,1,0
+A00244,Female,Under 40,No,1,1
+A00245,Female,40+,No,1,0
+A00246,Male,40+,No,1,1
+A00247,Female,40+,No,0,0
+A00248,Female,40+,No,0,0
+A00249,Female,Under 40,No,0,1
+A00250,Male,Under 40,No,1,1
+A00251,Female,40+,No,0,0
+A00252,Female,40+,No,1,0
+A00253,Female,40+,No,0,0
+A00254,Female,Under 40,No,0,1
+A00255,Male,Under 40,No,1,0
+A00256,Male,Under 40,No,1,1
+A00257,Male,40+,No,0,0
+A00258,Female,Under 40,No,0,0
+A00259,Female,Under 40,No,0,0
+A00260,Female,40+,No,1,1
+A00261,Male,40+,No,1,1
+A00262,Female,Under 40,No,1,1
+A00263,Nonbinary,40+,No,0,0
+A00264,Female,40+,No,0,0
+A00265,Female,Under 40,No,1,1
+A00266,Female,Under 40,No,0,0
+A00267,Male,Under 40,No,0,0
+A00268,Male,40+,No,0,0
+A00269,Female,Under 40,No,0,0
+A00270,Male,40+,No,0,0
+A00271,Female,Under 40,No,1,0
+A00272,Male,Under 40,No,1,1
+A00273,Male,Under 40,No,0,0
+A00274,Male,40+,No,0,0
+A00275,Female,Under 40,No,0,0
+A00276,Male,Under 40,No,0,0
+A00277,Male,Under 40,No,0,0
+A00278,Male,Under 40,No,1,0
+A00279,Female,40+,No,1,1
+A00280,Female,Under 40,No,1,1
+A00281,Female,Under 40,No,0,0
+A00282,Male,Under 40,No,1,1
+A00283,Female,40+,No,0,0
+A00284,Male,Under 40,Yes,1,0
+A00285,Male,40+,No,1,0
+A00286,Female,40+,No,0,0
+A00287,Female,Under 40,No,1,1
+A00288,Male,Under 40,No,1,1
+A00289,Female,Under 40,No,1,0
+A00290,Male,Under 40,No,0,0
+A00291,Female,40+,No,1,1
+A00292,Male,40+,No,1,1
+A00293,Female,40+,No,1,0
+A00294,Male,Under 40,No,0,0
+A00295,Male,40+,No,0,0
+A00296,Male,Under 40,No,1,0
+A00297,Male,Under 40,No,1,1
+A00298,Female,Under 40,No,0,0
+A00299,Male,40+,No,0,0
+A00300,Male,40+,No,1,1
+A00301,Nonbinary,Under 40,No,0,1
+A00302,Male,40+,Yes,1,0
+A00303,Male,Under 40,No,1,0
+A00304,Male,Under 40,No,1,1
+A00305,Male,40+,No,1,1
+A00306,Male,40+,No,0,0
+A00307,Male,Under 40,No,0,0
+A00308,Male,Under 40,No,1,1
+A00309,Male,40+,No,0,0
+A00310,Male,Under 40,No,1,1
+A00311,Male,Under 40,No,0,0
+A00312,Male,Under 40,No,0,0
+A00313,Male,Under 40,No,0,0
+A00314,Female,Under 40,No,0,0
+A00315,Male,Under 40,No,0,0
+A00316,Female,Under 40,No,1,1
+A00317,Male,40+,No,0,1
+A00318,Female,40+,No,0,0
+A00319,Female,Under 40,No,0,0
+A00320,Female,Under 40,No,0,0
+A00321,Female,Under 40,No,0,0
+A00322,Nonbinary,Under 40,No,1,1
+A00323,Male,Under 40,No,1,1
+A00324,Male,40+,No,0,0
+A00325,Male,40+,No,0,0
+A00326,Nonbinary,40+,No,1,0
+A00327,Male,Under 40,No,0,0
+A00328,Male,Under 40,No,1,1
+A00329,Female,40+,No,0,0
+A00330,Male,Under 40,No,1,0
+A00331,Male,40+,No,1,1
+A00332,Nonbinary,40+,No,1,0
+A00333,Nonbinary,40+,No,1,1
+A00334,Male,Under 40,No,0,0
+A00335,Male,Under 40,No,1,1
+A00336,Male,40+,No,1,0
+A00337,Male,40+,No,1,0
+A00338,Male,40+,Yes,1,1
+A00339,Male,40+,No,0,0
+A00340,Female,Under 40,No,0,0
+A00341,Female,40+,No,0,0
+A00342,Male,40+,No,0,0
+A00343,Male,Under 40,No,0,0
+A00344,Female,Under 40,No,1,1
+A00345,Female,Under 40,No,1,0
+A00346,Female,Under 40,No,0,0
+A00347,Male,Under 40,No,1,1
+A00348,Nonbinary,40+,No,0,0
+A00349,Male,Under 40,Yes,0,0
+A00350,Nonbinary,Under 40,No,1,1
+A00351,Female,Under 40,No,0,0
+A00352,Male,40+,No,0,0
+A00353,Female,40+,No,0,0
+A00354,Male,40+,No,1,1
+A00355,Nonbinary,40+,No,1,1
+A00356,Female,40+,Yes,0,1
+A00357,Male,40+,No,0,1
+A00358,Female,40+,Yes,0,0
+A00359,Male,40+,No,1,1
+A00360,Female,Under 40,No,1,1
+A00361,Male,Under 40,No,1,1
+A00362,Male,Under 40,Yes,0,0
+A00363,Female,Under 40,No,0,0
+A00364,Male,Under 40,No,0,0
+A00365,Male,Under 40,No,1,0
+A00366,Male,Under 40,No,1,1
+A00367,Female,Under 40,No,1,1
+A00368,Male,Under 40,Yes,1,0
+A00369,Female,40+,No,1,0
+A00370,Female,Under 40,No,1,0
+A00371,Nonbinary,40+,No,1,0
+A00372,Female,40+,No,0,1
+A00373,Male,Under 40,No,1,0
+A00374,Male,Under 40,No,0,0
+A00375,Male,Under 40,No,0,0
+A00376,Female,Under 40,No,0,0
+A00377,Female,Under 40,No,0,0
+A00378,Male,Under 40,No,0,0
+A00379,Male,Under 40,No,1,0
+A00380,Male,Under 40,No,0,0
+A00381,Male,Under 40,No,0,0
+A00382,Female,Under 40,No,1,1
+A00383,Female,Under 40,No,0,0
+A00384,Male,Under 40,No,1,0
+A00385,Female,40+,Yes,0,0
+A00386,Male,Under 40,No,0,0
+A00387,Female,Under 40,No,0,1
+A00388,Female,40+,No,1,0
+A00389,Male,Under 40,No,1,0
+A00390,Male,Under 40,No,0,0
+A00391,Female,Under 40,No,1,1
+A00392,Male,Under 40,No,0,0
+A00393,Male,40+,No,1,0
+A00394,Male,Under 40,Yes,0,0
+A00395,Female,Under 40,No,0,0
+A00396,Male,40+,No,1,0
+A00397,Male,40+,No,1,0
+A00398,Female,Under 40,No,1,1
+A00399,Female,Under 40,Yes,0,0
+A00400,Male,40+,No,0,1
+A00401,Male,Under 40,No,1,1
+A00402,Male,Under 40,No,0,0
+A00403,Male,Under 40,No,0,0
+A00404,Male,40+,No,1,0
+A00405,Male,Under 40,No,1,1
+A00406,Female,Under 40,No,1,1
+A00407,Male,Under 40,No,0,0
+A00408,Male,Under 40,No,0,0
+A00409,Female,Under 40,No,0,0
+A00410,Male,Under 40,No,0,0
+A00411,Male,Under 40,No,0,0
+A00412,Male,Under 40,No,0,0
+A00413,Female,Under 40,No,0,1
+A00414,Female,40+,No,1,1
+A00415,Female,40+,No,0,0
+A00416,Male,40+,No,0,0
+A00417,Male,40+,Yes,1,0
+A00418,Female,40+,No,0,0
+A00419,Male,Under 40,No,0,0
+A00420,Female,Under 40,No,0,0
+A00421,Female,Under 40,No,1,0
+A00422,Male,Under 40,No,1,1
+A00423,Female,Under 40,No,1,0
+A00424,Female,40+,No,0,0
+A00425,Female,40+,No,1,0
+A00426,Male,40+,No,0,0
+A00427,Male,Under 40,No,1,1
+A00428,Male,Under 40,Yes,0,0
+A00429,Female,Under 40,No,0,0
+A00430,Male,40+,No,1,0
+A00431,Nonbinary,Under 40,No,0,0
+A00432,Female,40+,No,0,0
+A00433,Male,40+,No,0,0
+A00434,Female,Under 40,No,0,0
+A00435,Female,Under 40,No,0,0
+A00436,Nonbinary,Under 40,No,1,0
+A00437,Female,40+,No,1,0
+A00438,Male,40+,No,0,0
+A00439,Female,Under 40,No,0,0
+A00440,Female,Under 40,No,0,1
+A00441,Female,Under 40,No,0,0
+A00442,Male,Under 40,No,0,0
+A00443,Male,Under 40,No,1,1
+A00444,Male,Under 40,No,1,1
+A00445,Female,40+,No,0,0
+A00446,Male,Under 40,No,0,0
+A00447,Female,40+,No,1,0
+A00448,Nonbinary,Under 40,Yes,1,1
+A00449,Male,Under 40,No,0,0
+A00450,Male,Under 40,No,1,1
+A00451,Nonbinary,Under 40,No,1,1
+A00452,Female,Under 40,No,1,0
+A00453,Female,Under 40,No,1,1
+A00454,Female,40+,No,1,0
+A00455,Female,Under 40,No,1,1
+A00456,Male,40+,No,1,0
+A00457,Female,40+,No,0,0
+A00458,Female,Under 40,No,0,0
+A00459,Male,Under 40,No,1,1
+A00460,Female,40+,No,0,0
+A00461,Female,40+,No,0,0
+A00462,Female,Under 40,No,1,0
+A00463,Female,40+,No,0,0
+A00464,Male,Under 40,No,1,1
+A00465,Female,40+,No,1,0
+A00466,Male,40+,No,1,1
+A00467,Female,40+,No,1,1
+A00468,Male,40+,No,0,0
+A00469,Male,Under 40,No,0,0
+A00470,Male,Under 40,No,1,1
+A00471,Female,Under 40,No,1,1
+A00472,Female,40+,No,0,0
+A00473,Female,40+,No,1,0
+A00474,Male,Under 40,No,0,0
+A00475,Female,Under 40,No,0,0
+A00476,Male,40+,No,0,0
+A00477,Male,40+,No,1,0
+A00478,Female,40+,No,0,0
+A00479,Male,Under 40,No,0,0
+A00480,Male,40+,No,0,1
+A00481,Male,40+,No,0,0
+A00482,Male,Under 40,No,1,1
+A00483,Female,Under 40,No,1,0
+A00484,Male,Under 40,No,0,0
+A00485,Male,Under 40,No,0,0
+A00486,Male,Under 40,No,0,0
+A00487,Female,40+,No,0,0
+A00488,Male,Under 40,No,1,1
+A00489,Female,Under 40,No,0,0
+A00490,Female,Under 40,No,1,1
+A00491,Female,Under 40,Yes,0,1
+A00492,Male,40+,No,1,0
+A00493,Female,Under 40,No,1,0
+A00494,Male,Under 40,Yes,0,0
+A00495,Female,Under 40,No,0,0
+A00496,Female,Under 40,No,0,0
+A00497,Female,40+,No,0,0
+A00498,Female,40+,No,1,0
+A00499,Female,40+,No,1,0
+A00500,Male,40+,No,0,0
+A00501,Male,Under 40,No,1,1
+A00502,Female,40+,No,1,0
+A00503,Female,Under 40,No,1,0
+A00504,Female,40+,No,0,0
+A00505,Female,40+,No,1,1
+A00506,Female,40+,No,0,0
+A00507,Female,Under 40,No,1,1
+A00508,Female,Under 40,No,0,0
+A00509,Male,40+,Yes,0,0
+A00510,Female,40+,No,1,0
+A00511,Male,Under 40,No,1,1
+A00512,Male,Under 40,No,0,0
+A00513,Female,40+,No,0,0
+A00514,Male,Under 40,No,1,1
+A00515,Male,Under 40,No,0,0
+A00516,Female,Under 40,No,0,0
+A00517,Female,Under 40,No,0,0
+A00518,Female,Under 40,No,1,0
+A00519,Male,40+,No,1,0
+A00520,Male,Under 40,No,1,1
+A00521,Nonbinary,Under 40,No,1,0
+A00522,Female,Under 40,No,1,1
+A00523,Female,Under 40,No,1,0
+A00524,Male,40+,No,0,0
+A00525,Female,40+,No,0,0
+A00526,Male,Under 40,No,0,0
+A00527,Male,Under 40,No,1,1
+A00528,Male,Under 40,Yes,0,0
+A00529,Female,Under 40,No,0,1
+A00530,Female,Under 40,No,1,1
+A00531,Female,40+,No,1,0
+A00532,Male,40+,No,0,1
+A00533,Female,Under 40,No,0,0
+A00534,Female,Under 40,No,0,0
+A00535,Female,Under 40,No,1,0
+A00536,Male,Under 40,No,1,0
+A00537,Male,Under 40,No,1,1
+A00538,Male,Under 40,No,1,1
+A00539,Female,Under 40,No,0,1
+A00540,Female,40+,No,1,0
+A00541,Female,Under 40,No,0,0
+A00542,Female,Under 40,No,0,0
+A00543,Male,Under 40,No,1,0
+A00544,Male,40+,No,1,0
+A00545,Male,Under 40,No,1,1
+A00546,Female,Under 40,No,1,0
+A00547,Male,Under 40,No,1,1
+A00548,Female,Under 40,No,0,0
+A00549,Male,Under 40,No,1,1
+A00550,Female,40+,No,0,0
+A00551,Male,Under 40,No,1,1
+A00552,Nonbinary,Under 40,No,1,0
+A00553,Female,Under 40,No,1,1
+A00554,Female,Under 40,No,0,0
+A00555,Female,Under 40,No,0,0
+A00556,Female,40+,Yes,0,0
+A00557,Male,40+,No,1,1
+A00558,Male,40+,No,0,0
+A00559,Female,40+,No,1,0
+A00560,Female,Under 40,No,1,1
+A00561,Female,Under 40,No,1,1
+A00562,Female,40+,No,0,1
+A00563,Male,40+,No,1,1
+A00564,Female,40+,No,0,0
+A00565,Male,Under 40,No,0,0
+A00566,Female,40+,No,0,0
+A00567,Male,Under 40,No,0,0
+A00568,Female,Under 40,Yes,1,1
+A00569,Female,40+,No,1,0
+A00570,Female,40+,No,1,1
+A00571,Female,Under 40,No,1,0
+A00572,Female,Under 40,No,0,0
+A00573,Female,Under 40,No,1,0
+A00574,Male,Under 40,No,0,0
+A00575,Female,40+,No,0,1
+A00576,Male,Under 40,No,1,1
+A00577,Female,40+,Yes,0,0
+A00578,Female,Under 40,No,1,1
+A00579,Male,Under 40,No,0,0
+A00580,Male,Under 40,No,0,0
+A00581,Male,40+,No,1,0
+A00582,Male,Under 40,No,0,0
+A00583,Male,40+,No,0,0
+A00584,Male,40+,No,0,0
+A00585,Female,Under 40,No,0,1
+A00586,Male,Under 40,No,1,1
+A00587,Male,Under 40,No,0,0
+A00588,Male,40+,No,1,0
+A00589,Male,Under 40,No,1,1
+A00590,Female,Under 40,Yes,1,0
+A00591,Female,Under 40,No,1,1
+A00592,Male,Under 40,No,0,1
+A00593,Female,Under 40,Yes,1,1
+A00594,Nonbinary,40+,No,1,1
+A00595,Female,Under 40,No,0,0
+A00596,Male,Under 40,No,0,0
+A00597,Male,Under 40,No,0,0
+A00598,Male,Under 40,No,1,0
+A00599,Female,Under 40,No,1,0
+A00600,Female,Under 40,Yes,1,0
+A00601,Female,Under 40,No,1,0
+A00602,Male,40+,No,0,0
+A00603,Male,Under 40,No,0,1
+A00604,Male,40+,No,0,0
+A00605,Female,Under 40,No,1,0
+A00606,Female,Under 40,No,0,0
+A00607,Male,Under 40,No,0,0
+A00608,Male,Under 40,No,0,0
+A00609,Female,Under 40,Yes,0,0
+A00610,Male,40+,No,1,0
+A00611,Female,Under 40,No,0,0
+A00612,Female,Under 40,No,0,0
+A00613,Female,Under 40,No,1,0
+A00614,Male,Under 40,No,1,0
+A00615,Male,Under 40,No,0,0
+A00616,Female,40+,No,0,0
+A00617,Female,Under 40,No,1,1
+A00618,Male,Under 40,No,0,0
+A00619,Female,Under 40,No,1,1
+A00620,Male,Under 40,No,0,0
+A00621,Female,Under 40,No,1,0
+A00622,Female,Under 40,No,0,0
+A00623,Female,Under 40,Yes,1,0
+A00624,Male,Under 40,No,1,1
+A00625,Male,Under 40,No,0,0
+A00626,Male,Under 40,No,0,0
+A00627,Male,Under 40,No,0,0
+A00628,Male,Under 40,No,0,0
+A00629,Female,Under 40,No,0,0
+A00630,Male,Under 40,No,1,0
+A00631,Female,Under 40,No,0,1
+A00632,Male,40+,No,1,0
+A00633,Female,Under 40,Yes,0,0
+A00634,Female,Under 40,No,1,0
+A00635,Female,Under 40,No,1,0
+A00636,Male,Under 40,No,1,1
+A00637,Male,40+,No,1,1
+A00638,Female,Under 40,No,0,0
+A00639,Male,Under 40,No,1,0
+A00640,Male,Under 40,No,0,0
+A00641,Male,Under 40,No,0,0
+A00642,Male,40+,No,0,0
+A00643,Female,40+,No,1,0
+A00644,Female,40+,No,0,0
+A00645,Male,Under 40,No,0,0
+A00646,Male,Under 40,No,0,0
+A00647,Male,Under 40,No,1,0
+A00648,Male,Under 40,No,1,0
+A00649,Male,Under 40,No,0,1
+A00650,Male,Under 40,No,0,0
+A00651,Male,Under 40,Yes,1,0
+A00652,Female,40+,Yes,1,1
+A00653,Female,Under 40,No,0,1
+A00654,Female,40+,No,0,0
+A00655,Male,Under 40,Yes,0,0
+A00656,Male,Under 40,No,0,0
+A00657,Male,Under 40,No,0,0
+A00658,Male,Under 40,No,1,0
+A00659,Male,Under 40,Yes,1,0
+A00660,Nonbinary,Under 40,Yes,0,1
+A00661,Female,Under 40,No,0,0
+A00662,Male,Under 40,No,0,1
+A00663,Male,40+,No,0,1
+A00664,Male,Under 40,No,1,1
+A00665,Female,Under 40,No,1,1
+A00666,Male,Under 40,No,0,0
+A00667,Female,Under 40,No,1,1
+A00668,Male,Under 40,No,1,1
+A00669,Male,Under 40,No,1,1
+A00670,Female,Under 40,No,0,0
+A00671,Female,40+,No,0,0
+A00672,Male,Under 40,No,1,1
+A00673,Female,Under 40,No,1,0
+A00674,Female,Under 40,No,0,0
+A00675,Male,Under 40,No,0,0
+A00676,Female,Under 40,No,0,0
+A00677,Male,Under 40,Yes,1,0
+A00678,Female,Under 40,No,1,0
+A00679,Male,Under 40,No,1,1
+A00680,Female,Under 40,Yes,0,0
+A00681,Female,Under 40,No,0,0
+A00682,Male,Under 40,No,0,0
+A00683,Female,40+,No,1,0
+A00684,Male,40+,No,0,0
+A00685,Male,40+,No,0,0
+A00686,Female,40+,No,0,0
+A00687,Nonbinary,Under 40,Yes,1,0
+A00688,Male,Under 40,No,1,1
+A00689,Female,Under 40,No,0,0
+A00690,Male,Under 40,No,0,0
+A00691,Male,40+,No,1,0
+A00692,Male,Under 40,No,0,0
+A00693,Female,Under 40,No,1,0
+A00694,Female,Under 40,No,1,1
+A00695,Female,40+,No,1,1
+A00696,Female,40+,No,0,0
+A00697,Female,40+,No,0,0
+A00698,Female,40+,No,1,0
+A00699,Male,40+,No,0,0
+A00700,Male,40+,No,0,0
+A00701,Male,Under 40,No,0,0
+A00702,Male,Under 40,No,1,1
+A00703,Male,Under 40,No,0,0
+A00704,Male,Under 40,No,1,0
+A00705,Female,40+,No,1,0
+A00706,Male,40+,No,1,0
+A00707,Female,40+,No,0,0
+A00708,Male,40+,No,0,1
+A00709,Female,Under 40,Yes,0,0
+A00710,Male,Under 40,No,1,0
+A00711,Male,Under 40,No,1,1
+A00712,Female,40+,No,0,0
+A00713,Female,40+,No,0,0
+A00714,Female,Under 40,No,0,0
+A00715,Female,Under 40,No,1,0
+A00716,Female,Under 40,No,1,1
+A00717,Nonbinary,40+,No,1,0
+A00718,Female,Under 40,No,1,1
+A00719,Female,Under 40,Yes,1,1
+A00720,Male,Under 40,No,0,0
+A00721,Female,Under 40,No,0,0
+A00722,Male,40+,No,1,0
+A00723,Male,Under 40,No,1,0
+A00724,Female,40+,No,1,0
+A00725,Female,Under 40,No,0,0
+A00726,Male,Under 40,No,1,1
+A00727,Male,40+,No,0,0
+A00728,Female,40+,No,1,1
+A00729,Male,Under 40,No,0,0
+A00730,Male,40+,Yes,1,0
+A00731,Female,Under 40,No,0,0
+A00732,Male,Under 40,No,1,0
+A00733,Male,40+,No,0,0
+A00734,Male,40+,No,0,0
+A00735,Male,40+,No,0,0
+A00736,Male,Under 40,No,0,0
+A00737,Female,Under 40,No,1,1
+A00738,Nonbinary,40+,No,0,1
+A00739,Male,Under 40,No,0,0
+A00740,Female,Under 40,No,0,0
+A00741,Female,40+,No,1,0
+A00742,Female,Under 40,No,1,0
+A00743,Female,40+,No,0,1
+A00744,Male,Under 40,No,1,1
+A00745,Male,40+,No,1,0
+A00746,Male,Under 40,No,0,0
+A00747,Nonbinary,Under 40,Yes,1,1
+A00748,Female,Under 40,No,0,0
+A00749,Female,Under 40,No,1,1
+A00750,Male,Under 40,No,1,0
+A00751,Female,Under 40,No,0,0
+A00752,Male,40+,Yes,0,0
+A00753,Female,Under 40,No,0,0
+A00754,Male,Under 40,No,1,1
+A00755,Nonbinary,Under 40,No,1,1
+A00756,Male,40+,No,1,1
+A00757,Female,40+,No,0,0
+A00758,Male,Under 40,No,1,1
+A00759,Male,Under 40,No,1,1
+A00760,Male,40+,Yes,0,0
+A00761,Male,Under 40,No,0,0
+A00762,Female,Under 40,No,1,1
+A00763,Male,40+,No,1,0
+A00764,Male,Under 40,No,0,0
+A00765,Male,Under 40,No,1,0
+A00766,Female,Under 40,No,1,1
+A00767,Female,Under 40,No,0,0
+A00768,Female,40+,No,0,0
+A00769,Male,40+,No,0,0
+A00770,Female,Under 40,Yes,0,1
+A00771,Female,40+,No,1,0
+A00772,Male,Under 40,No,1,1
+A00773,Nonbinary,40+,No,1,1
+A00774,Male,Under 40,No,0,0
+A00775,Male,Under 40,No,1,0
+A00776,Female,40+,No,1,0
+A00777,Female,Under 40,No,0,0
+A00778,Male,Under 40,No,0,0
+A00779,Male,Under 40,No,0,1
+A00780,Female,Under 40,No,1,1
+A00781,Male,Under 40,No,0,0
+A00782,Female,40+,No,1,1
+A00783,Nonbinary,Under 40,No,1,0
+A00784,Male,40+,No,1,1
+A00785,Male,Under 40,No,0,0
+A00786,Female,Under 40,No,0,0
+A00787,Male,Under 40,No,0,0
+A00788,Male,40+,No,0,0
+A00789,Male,Under 40,No,0,0
+A00790,Male,Under 40,Yes,1,0
+A00791,Female,Under 40,No,1,1
+A00792,Female,40+,No,0,0
+A00793,Male,40+,No,1,1
+A00794,Female,Under 40,No,0,0
+A00795,Female,40+,No,0,0
+A00796,Male,Under 40,No,1,1
+A00797,Female,Under 40,Yes,1,0
+A00798,Male,Under 40,Yes,1,0
+A00799,Male,40+,No,1,1
+A00800,Male,Under 40,No,0,0
+A00801,Female,Under 40,No,0,0
+A00802,Male,Under 40,No,1,1
+A00803,Female,Under 40,Yes,0,0
+A00804,Male,Under 40,No,1,1
+A00805,Female,Under 40,No,1,1
+A00806,Male,40+,No,1,0
+A00807,Female,Under 40,No,1,1
+A00808,Female,40+,No,0,0
+A00809,Male,Under 40,No,1,0
+A00810,Male,40+,No,1,1
+A00811,Male,Under 40,No,0,0
+A00812,Female,Under 40,No,0,0
+A00813,Male,Under 40,No,1,1
+A00814,Male,Under 40,Yes,1,0
+A00815,Female,40+,No,1,0
+A00816,Female,Under 40,No,1,1
+A00817,Male,Under 40,No,1,1
+A00818,Female,Under 40,No,0,1
+A00819,Male,40+,No,1,0
+A00820,Female,Under 40,No,1,1
+A00821,Female,Under 40,No,1,1
+A00822,Female,Under 40,No,0,0
+A00823,Female,Under 40,No,0,0
+A00824,Nonbinary,40+,No,0,0
+A00825,Female,Under 40,No,1,1
+A00826,Female,40+,No,0,0
+A00827,Female,Under 40,No,0,0
+A00828,Female,40+,No,1,1
+A00829,Male,Under 40,No,0,0
+A00830,Male,Under 40,No,0,0
+A00831,Female,40+,Yes,0,0
+A00832,Female,40+,No,1,0
+A00833,Male,Under 40,No,1,1
+A00834,Female,Under 40,No,0,0
+A00835,Female,40+,No,0,0
+A00836,Female,Under 40,Yes,0,0
+A00837,Male,Under 40,No,1,0
+A00838,Female,Under 40,Yes,1,1
+A00839,Female,40+,No,1,1
+A00840,Male,Under 40,No,1,1
+A00841,Male,40+,No,1,1
+A00842,Nonbinary,Under 40,No,0,0
+A00843,Male,Under 40,No,1,1
+A00844,Female,Under 40,No,0,0
+A00845,Male,Under 40,Yes,1,1
+A00846,Male,Under 40,No,1,1
+A00847,Nonbinary,40+,No,0,0
+A00848,Male,40+,No,1,1
+A00849,Male,Under 40,No,0,0
+A00850,Female,Under 40,No,0,0
+A00851,Male,Under 40,No,1,1
+A00852,Male,Under 40,No,0,0
+A00853,Male,40+,No,0,0
+A00854,Male,Under 40,No,0,0
+A00855,Female,Under 40,Yes,1,1
+A00856,Nonbinary,40+,No,0,0
+A00857,Male,40+,No,1,1
+A00858,Female,Under 40,No,1,1
+A00859,Female,Under 40,Yes,0,0
+A00860,Male,Under 40,No,0,1
+A00861,Male,Under 40,No,0,0
+A00862,Male,Under 40,No,0,0
+A00863,Female,40+,No,1,0
+A00864,Male,40+,No,0,0
+A00865,Female,Under 40,No,1,1
+A00866,Female,Under 40,No,1,1
+A00867,Female,40+,Yes,1,1
+A00868,Male,40+,No,1,0
+A00869,Female,Under 40,No,1,1
+A00870,Female,Under 40,No,0,0
+A00871,Female,40+,No,1,0
+A00872,Female,40+,No,1,1
+A00873,Male,Under 40,No,1,0
+A00874,Male,Under 40,No,1,0
+A00875,Male,40+,No,1,0
+A00876,Male,Under 40,No,0,1
+A00877,Male,Under 40,No,1,1
+A00878,Male,Under 40,No,1,1
+A00879,Male,40+,No,0,0
+A00880,Female,40+,No,1,1
+A00881,Male,40+,No,0,0
+A00882,Female,Under 40,No,1,1
+A00883,Female,Under 40,No,1,0
+A00884,Male,Under 40,No,1,1
+A00885,Male,Under 40,No,0,0
+A00886,Female,Under 40,No,0,0
+A00887,Male,Under 40,No,0,0
+A00888,Male,Under 40,No,0,0
+A00889,Male,Under 40,No,0,0
+A00890,Female,40+,Yes,1,0
+A00891,Male,Under 40,No,0,0
+A00892,Female,Under 40,No,1,0
+A00893,Female,Under 40,No,1,1
+A00894,Female,Under 40,No,0,0
+A00895,Female,40+,No,1,1
+A00896,Female,40+,No,1,0
+A00897,Male,40+,No,0,0
+A00898,Female,Under 40,No,0,0
+A00899,Female,40+,No,0,0
+A00900,Female,Under 40,No,0,0
+A00901,Male,Under 40,No,0,0
+A00902,Female,Under 40,No,0,0
+A00903,Female,40+,No,0,0
+A00904,Female,40+,No,1,1
+A00905,Female,Under 40,No,1,1
+A00906,Male,Under 40,No,0,0
+A00907,Female,40+,No,0,0
+A00908,Male,40+,No,0,0
+A00909,Male,Under 40,No,1,0
+A00910,Female,40+,No,0,0
+A00911,Male,40+,No,0,1
+A00912,Male,Under 40,No,1,0
+A00913,Male,40+,No,1,1
+A00914,Female,Under 40,No,0,0
+A00915,Female,Under 40,No,1,1
+A00916,Female,40+,Yes,1,0
+A00917,Male,Under 40,No,0,0
+A00918,Male,Under 40,No,0,0
+A00919,Male,Under 40,No,0,0
+A00920,Female,Under 40,No,0,0
+A00921,Female,40+,No,0,0
+A00922,Male,Under 40,No,0,0
+A00923,Male,Under 40,No,0,0
+A00924,Female,40+,Yes,1,0
+A00925,Male,40+,No,1,1
+A00926,Male,Under 40,No,0,0
+A00927,Female,40+,Yes,0,0
+A00928,Female,40+,No,0,0
+A00929,Female,40+,No,1,0
+A00930,Male,40+,Yes,0,0
+A00931,Male,Under 40,No,0,0
+A00932,Male,Under 40,No,1,1
+A00933,Female,Under 40,No,1,0
+A00934,Male,Under 40,No,0,0
+A00935,Male,40+,No,0,0
+A00936,Male,40+,No,1,0
+A00937,Male,Under 40,Yes,1,1
+A00938,Female,40+,No,1,0
+A00939,Male,40+,No,0,0
+A00940,Female,Under 40,No,0,0
+A00941,Female,Under 40,No,1,1
+A00942,Male,Under 40,No,1,0
+A00943,Male,40+,No,1,0
+A00944,Female,Under 40,No,0,0
+A00945,Female,Under 40,No,1,1
+A00946,Female,Under 40,No,0,1
+A00947,Male,40+,No,0,0
+A00948,Female,Under 40,No,0,0
+A00949,Male,40+,No,1,0
+A00950,Male,Under 40,No,1,0
+A00951,Male,Under 40,No,1,0
+A00952,Male,Under 40,No,0,0
+A00953,Female,40+,No,0,0
+A00954,Male,Under 40,No,1,1
+A00955,Male,Under 40,No,1,1
+A00956,Male,Under 40,No,1,0
+A00957,Female,40+,No,1,1
+A00958,Male,Under 40,No,1,1
+A00959,Male,40+,Yes,0,0
+A00960,Male,Under 40,Yes,1,1
+A00961,Male,40+,No,1,0
+A00962,Male,Under 40,Yes,1,1
+A00963,Female,Under 40,No,0,1
+A00964,Female,Under 40,No,0,0
+A00965,Female,40+,No,1,1
+A00966,Female,40+,Yes,0,0
+A00967,Female,Under 40,No,0,1
+A00968,Male,40+,No,1,0
+A00969,Male,Under 40,No,0,0
+A00970,Female,40+,No,0,0
+A00971,Female,Under 40,No,0,1
+A00972,Male,40+,No,1,0
+A00973,Female,40+,No,0,0
+A00974,Male,40+,Yes,0,0
+A00975,Female,Under 40,Yes,0,0
+A00976,Male,40+,No,1,0
+A00977,Female,Under 40,No,0,0
+A00978,Female,40+,No,0,0
+A00979,Female,40+,No,0,0
+A00980,Female,40+,No,0,0
+A00981,Female,Under 40,No,1,0
+A00982,Female,40+,No,1,0
+A00983,Male,Under 40,No,1,1
+A00984,Male,40+,Yes,1,0
+A00985,Male,40+,No,0,0
+A00986,Male,Under 40,No,0,0
+A00987,Male,Under 40,Yes,0,0
+A00988,Female,Under 40,No,1,0
+A00989,Female,Under 40,No,0,0
+A00990,Female,Under 40,No,0,0
+A00991,Female,40+,No,1,0
+A00992,Female,Under 40,No,1,1
+A00993,Male,Under 40,No,1,0
+A00994,Female,40+,No,0,0
+A00995,Male,Under 40,No,1,1
+A00996,Male,40+,No,0,0
+A00997,Female,40+,Yes,0,0
+A00998,Male,Under 40,No,1,1
+A00999,Female,Under 40,No,1,1
+A01000,Male,Under 40,No,0,0
+A01001,Male,40+,No,0,0
+A01002,Female,Under 40,No,1,1
+A01003,Female,Under 40,No,0,0
+A01004,Male,Under 40,Yes,0,0
+A01005,Male,40+,No,0,0
+A01006,Nonbinary,Under 40,Yes,1,1
+A01007,Male,Under 40,No,1,0
+A01008,Male,40+,Yes,0,0
+A01009,Male,Under 40,No,1,0
+A01010,Female,Under 40,No,1,0
+A01011,Male,40+,No,1,1
+A01012,Male,Under 40,Yes,1,0
+A01013,Male,Under 40,Yes,1,0
+A01014,Female,40+,Yes,1,0
+A01015,Female,Under 40,No,0,0
+A01016,Nonbinary,40+,No,0,0
+A01017,Male,Under 40,No,0,0
+A01018,Female,Under 40,No,0,0
+A01019,Female,Under 40,No,0,0
+A01020,Male,Under 40,No,1,1
+A01021,Male,Under 40,No,1,1
+A01022,Female,Under 40,No,0,0
+A01023,Male,40+,No,0,0
+A01024,Male,Under 40,No,1,1
+A01025,Female,Under 40,No,1,1
+A01026,Male,Under 40,No,1,1
+A01027,Male,40+,No,1,1
+A01028,Female,40+,No,1,0
+A01029,Female,Under 40,No,1,0
+A01030,Male,Under 40,No,0,0
+A01031,Male,Under 40,Yes,1,1
+A01032,Female,Under 40,No,0,0
+A01033,Female,Under 40,No,1,1
+A01034,Male,Under 40,No,1,1
+A01035,Nonbinary,40+,No,0,0
+A01036,Female,40+,No,0,0
+A01037,Male,40+,No,1,0
+A01038,Female,40+,No,0,0
+A01039,Female,40+,No,1,1
+A01040,Female,Under 40,No,1,1
+A01041,Female,40+,No,0,0
+A01042,Female,Under 40,No,0,0
+A01043,Female,40+,No,1,1
+A01044,Male,Under 40,No,1,0
+A01045,Nonbinary,Under 40,Yes,0,0
+A01046,Male,40+,No,0,0
+A01047,Female,Under 40,No,1,1
+A01048,Male,Under 40,No,1,1
+A01049,Male,Under 40,No,1,1
+A01050,Female,40+,No,0,0
+A01051,Female,40+,No,1,1
+A01052,Female,40+,No,0,0
+A01053,Female,Under 40,No,1,1
+A01054,Male,40+,No,1,0
+A01055,Male,40+,No,0,0
+A01056,Female,Under 40,No,0,0
+A01057,Male,40+,No,1,1
+A01058,Female,40+,No,0,0
+A01059,Female,Under 40,No,0,0
+A01060,Male,Under 40,No,1,0
+A01061,Female,Under 40,No,0,0
+A01062,Female,40+,No,1,1
+A01063,Male,Under 40,No,0,0
+A01064,Female,Under 40,No,1,1
+A01065,Female,Under 40,No,0,0
+A01066,Male,Under 40,No,1,1
+A01067,Male,Under 40,No,0,0
+A01068,Female,Under 40,No,1,1
+A01069,Female,Under 40,No,0,0
+A01070,Female,Under 40,No,1,0
+A01071,Female,40+,No,0,0
+A01072,Male,Under 40,No,0,0
+A01073,Female,40+,No,0,1
+A01074,Female,Under 40,No,0,0
+A01075,Male,Under 40,No,1,1
+A01076,Male,Under 40,Yes,1,1
+A01077,Female,Under 40,No,1,1
+A01078,Female,Under 40,No,0,0
+A01079,Nonbinary,Under 40,No,0,0
+A01080,Male,Under 40,No,1,1
+A01081,Male,Under 40,No,1,0
+A01082,Female,Under 40,No,0,0
+A01083,Female,40+,No,1,0
+A01084,Female,Under 40,No,0,0
+A01085,Female,Under 40,No,0,0
+A01086,Male,Under 40,No,1,1
+A01087,Nonbinary,40+,No,0,0
+A01088,Female,Under 40,No,0,0
+A01089,Male,Under 40,No,1,1
+A01090,Female,Under 40,No,0,0
+A01091,Female,Under 40,No,0,0
+A01092,Male,Under 40,No,1,0
+A01093,Male,40+,No,1,0
+A01094,Male,40+,No,0,1
+A01095,Male,40+,No,1,0
+A01096,Female,40+,No,1,0
+A01097,Female,40+,No,0,0
+A01098,Female,40+,No,1,1
+A01099,Female,Under 40,No,1,1
+A01100,Female,Under 40,Yes,0,0
+A01101,Nonbinary,Under 40,No,1,0
+A01102,Male,40+,No,1,0
+A01103,Male,Under 40,No,1,1
+A01104,Female,40+,No,1,0
+A01105,Female,40+,No,1,0
+A01106,Female,Under 40,No,0,0
+A01107,Male,Under 40,No,0,0
+A01108,Male,Under 40,No,1,0
+A01109,Male,Under 40,No,1,0
+A01110,Female,Under 40,No,1,0
+A01111,Female,40+,No,1,0
+A01112,Male,Under 40,No,1,1
+A01113,Female,40+,No,0,0
+A01114,Male,Under 40,No,0,0
+A01115,Male,40+,No,0,0
+A01116,Male,40+,No,1,1
+A01117,Male,Under 40,No,0,0
+A01118,Female,Under 40,No,1,1
+A01119,Male,Under 40,No,0,1
+A01120,Male,Under 40,No,0,0
+A01121,Male,Under 40,No,1,0
+A01122,Female,Under 40,No,1,1
+A01123,Female,Under 40,No,1,1
+A01124,Male,Under 40,No,0,1
+A01125,Female,Under 40,No,1,1
+A01126,Female,Under 40,No,1,0
+A01127,Male,Under 40,No,1,1
+A01128,Female,40+,No,0,0
+A01129,Female,40+,No,0,0
+A01130,Female,Under 40,Yes,0,0
+A01131,Female,40+,No,0,0
+A01132,Female,40+,No,0,0
+A01133,Female,Under 40,No,0,0
+A01134,Female,Under 40,No,0,1
+A01135,Male,Under 40,No,0,0
+A01136,Female,40+,No,1,0
+A01137,Male,40+,No,1,1
+A01138,Male,Under 40,No,0,0
+A01139,Male,Under 40,No,0,1
+A01140,Male,Under 40,Yes,1,0
+A01141,Female,Under 40,No,0,0
+A01142,Female,Under 40,No,0,0
+A01143,Female,Under 40,Yes,1,0
+A01144,Male,Under 40,No,1,1
+A01145,Female,Under 40,No,1,1
+A01146,Male,Under 40,No,0,0
+A01147,Male,40+,No,0,0
+A01148,Female,Under 40,Yes,1,0
+A01149,Male,Under 40,Yes,1,1
+A01150,Male,Under 40,No,1,1
+A01151,Female,Under 40,No,1,1
+A01152,Female,Under 40,No,0,0
+A01153,Female,Under 40,No,1,0
+A01154,Female,40+,No,0,0
+A01155,Female,Under 40,No,0,0
+A01156,Female,Under 40,No,1,1
+A01157,Male,Under 40,No,0,1
+A01158,Male,Under 40,No,1,1
+A01159,Male,40+,No,1,0
+A01160,Female,40+,No,0,0
+A01161,Female,40+,No,1,0
+A01162,Male,40+,No,1,0
+A01163,Female,Under 40,No,1,1
+A01164,Male,Under 40,No,1,1
+A01165,Male,40+,No,1,0
+A01166,Female,Under 40,No,0,0
+A01167,Male,Under 40,No,0,0
+A01168,Male,40+,No,0,0
+A01169,Male,Under 40,No,0,0
+A01170,Male,40+,No,0,0
+A01171,Female,Under 40,No,0,0
+A01172,Male,Under 40,No,0,0
+A01173,Female,Under 40,No,0,0
+A01174,Male,Under 40,No,1,1
+A01175,Female,Under 40,No,1,1
+A01176,Male,Under 40,No,0,0
+A01177,Female,Under 40,No,0,0
+A01178,Male,Under 40,No,0,0
+A01179,Nonbinary,40+,No,0,1
+A01180,Male,40+,No,0,0
+A01181,Female,Under 40,No,1,1
+A01182,Male,Under 40,No,0,0
+A01183,Male,40+,No,1,0
+A01184,Female,Under 40,No,0,0
+A01185,Male,40+,Yes,0,0
+A01186,Female,40+,No,1,0
+A01187,Male,Under 40,No,0,0
+A01188,Female,Under 40,No,0,0
+A01189,Female,40+,No,1,0
+A01190,Female,Under 40,No,1,1
+A01191,Female,40+,No,0,0
+A01192,Male,Under 40,No,0,0
+A01193,Male,Under 40,No,0,0
+A01194,Female,Under 40,No,1,1
+A01195,Female,40+,No,0,0
+A01196,Male,Under 40,No,1,1
+A01197,Male,Under 40,No,1,1
+A01198,Female,Under 40,No,0,0
+A01199,Female,Under 40,No,0,0
+A01200,Female,40+,No,1,0
+A01201,Male,40+,No,0,0
+A01202,Female,40+,No,1,0
+A01203,Male,Under 40,Yes,0,0
+A01204,Female,Under 40,No,0,0
+A01205,Male,Under 40,No,0,0
+A01206,Male,Under 40,No,0,1
+A01207,Male,Under 40,No,0,0
+A01208,Female,Under 40,No,0,0
+A01209,Female,Under 40,Yes,0,0
+A01210,Female,Under 40,No,1,0
+A01211,Female,Under 40,No,0,1
+A01212,Female,Under 40,Yes,1,0
+A01213,Female,Under 40,Yes,1,1
+A01214,Female,Under 40,No,0,0
+A01215,Female,40+,No,1,0
+A01216,Male,Under 40,Yes,0,0
+A01217,Female,40+,No,1,0
+A01218,Male,Under 40,No,0,0
+A01219,Male,40+,No,0,0
+A01220,Male,Under 40,No,1,1
+A01221,Female,40+,No,1,0
+A01222,Male,Under 40,No,0,0
+A01223,Female,Under 40,No,0,0
+A01224,Female,Under 40,No,0,0
+A01225,Female,40+,No,0,0
+A01226,Female,40+,No,1,0
+A01227,Female,Under 40,No,0,0
+A01228,Male,Under 40,No,1,1
+A01229,Female,Under 40,No,1,1
+A01230,Female,40+,No,0,0
+A01231,Male,40+,No,0,0
+A01232,Female,Under 40,No,0,0
+A01233,Female,Under 40,Yes,0,0
+A01234,Male,40+,No,1,0
+A01235,Male,40+,No,1,0
+A01236,Female,Under 40,No,0,0
+A01237,Male,Under 40,Yes,1,0
+A01238,Male,40+,No,0,1
+A01239,Male,40+,No,0,0
+A01240,Male,Under 40,No,1,0
+A01241,Male,Under 40,Yes,1,1
+A01242,Female,Under 40,No,0,0
+A01243,Female,Under 40,No,0,0
+A01244,Female,40+,No,1,1
+A01245,Female,40+,No,0,0
+A01246,Female,Under 40,No,1,0
+A01247,Male,Under 40,No,1,1
+A01248,Male,40+,No,0,0
+A01249,Male,Under 40,No,1,1
+A01250,Male,Under 40,Yes,0,0
+A01251,Female,Under 40,No,1,1
+A01252,Male,Under 40,No,0,0
+A01253,Female,Under 40,No,1,0
+A01254,Female,40+,No,0,0
+A01255,Male,Under 40,No,1,0
+A01256,Male,Under 40,No,1,1
+A01257,Female,40+,No,1,0
+A01258,Male,40+,No,1,0
+A01259,Female,40+,No,0,0
+A01260,Male,40+,No,0,1
+A01261,Male,Under 40,No,1,0
+A01262,Female,Under 40,No,0,0
+A01263,Male,Under 40,No,1,1
+A01264,Female,Under 40,No,0,0
+A01265,Female,40+,No,1,0
+A01266,Male,40+,No,1,1
+A01267,Female,Under 40,No,0,0
+A01268,Male,Under 40,No,1,1
+A01269,Female,Under 40,No,0,0
+A01270,Female,40+,No,0,0
+A01271,Male,40+,No,1,1
+A01272,Female,Under 40,No,1,0
+A01273,Female,Under 40,No,1,1
+A01274,Female,Under 40,No,1,1
+A01275,Male,Under 40,No,0,0
+A01276,Male,Under 40,Yes,0,0
+A01277,Female,Under 40,No,0,0
+A01278,Female,40+,No,1,0
+A01279,Female,Under 40,No,1,1
+A01280,Male,Under 40,No,1,0
+A01281,Female,40+,No,1,1
+A01282,Female,Under 40,No,0,1
+A01283,Male,40+,No,1,0
+A01284,Female,40+,No,1,0
+A01285,Female,40+,No,1,0
+A01286,Male,Under 40,No,0,0
+A01287,Male,Under 40,Yes,1,0
+A01288,Male,Under 40,No,1,0
+A01289,Female,40+,No,0,0
+A01290,Male,Under 40,No,1,1
+A01291,Female,40+,No,1,0
+A01292,Male,40+,No,0,0
+A01293,Male,Under 40,Yes,1,0
+A01294,Male,Under 40,No,0,0
+A01295,Female,Under 40,Yes,0,0
+A01296,Female,40+,No,0,0
+A01297,Female,40+,No,1,1
+A01298,Nonbinary,Under 40,Yes,0,0
+A01299,Female,40+,No,0,0
+A01300,Male,40+,No,0,0
+A01301,Female,Under 40,No,0,0
+A01302,Male,Under 40,No,0,0
+A01303,Female,Under 40,No,1,1
+A01304,Female,40+,No,0,0
+A01305,Male,40+,No,0,0
+A01306,Male,Under 40,No,1,1
+A01307,Male,40+,Yes,1,1
+A01308,Female,40+,No,0,0
+A01309,Male,Under 40,Yes,0,0
+A01310,Male,Under 40,No,0,0
+A01311,Female,Under 40,No,0,0
+A01312,Female,Under 40,No,0,1
+A01313,Female,40+,No,1,0
+A01314,Female,Under 40,No,0,0
+A01315,Female,Under 40,No,1,0
+A01316,Male,Under 40,No,0,0
+A01317,Female,Under 40,No,0,0
+A01318,Male,Under 40,No,0,0
+A01319,Female,Under 40,No,0,1
+A01320,Male,40+,No,0,0
+A01321,Male,Under 40,No,1,1
+A01322,Male,40+,No,1,1
+A01323,Male,Under 40,No,0,0
+A01324,Male,Under 40,Yes,0,0
+A01325,Male,Under 40,No,0,0
+A01326,Female,Under 40,No,0,0
+A01327,Female,Under 40,Yes,0,0
+A01328,Male,Under 40,No,1,1
+A01329,Female,40+,No,1,1
+A01330,Female,Under 40,No,0,0
+A01331,Female,Under 40,No,0,0
+A01332,Male,Under 40,Yes,0,0
+A01333,Female,Under 40,No,0,0
+A01334,Male,Under 40,No,1,1
+A01335,Female,40+,No,1,0
+A01336,Female,Under 40,No,1,0
+A01337,Male,Under 40,No,1,1
+A01338,Female,40+,No,0,0
+A01339,Male,Under 40,No,1,1
+A01340,Male,40+,No,1,1
+A01341,Nonbinary,40+,No,1,0
+A01342,Female,40+,No,0,0
+A01343,Male,Under 40,No,1,0
+A01344,Nonbinary,Under 40,No,1,1
+A01345,Female,40+,No,0,0
+A01346,Female,Under 40,Yes,1,1
+A01347,Male,40+,No,1,0
+A01348,Female,Under 40,No,0,0
+A01349,Male,40+,No,0,1
+A01350,Male,Under 40,No,1,1
+A01351,Male,Under 40,No,0,0
+A01352,Female,40+,No,1,1
+A01353,Male,Under 40,No,1,1
+A01354,Female,Under 40,No,0,0
+A01355,Male,Under 40,No,0,0
+A01356,Male,40+,No,0,0
+A01357,Female,Under 40,No,0,0
+A01358,Female,Under 40,No,0,0
+A01359,Male,40+,No,1,0
+A01360,Male,Under 40,No,1,0
+A01361,Female,40+,No,1,0
+A01362,Male,40+,No,0,0
+A01363,Male,40+,No,1,1
+A01364,Male,40+,No,1,1
+A01365,Nonbinary,Under 40,No,0,0
+A01366,Male,Under 40,No,1,0
+A01367,Female,Under 40,No,0,0
+A01368,Male,40+,No,1,1
+A01369,Male,Under 40,No,0,0
+A01370,Male,40+,No,1,0
+A01371,Female,40+,No,0,0
+A01372,Male,Under 40,No,1,0
+A01373,Male,Under 40,No,0,0
+A01374,Nonbinary,Under 40,No,0,0
+A01375,Male,Under 40,No,0,0
+A01376,Female,40+,No,1,1
+A01377,Female,Under 40,No,1,1
+A01378,Female,40+,No,0,0
+A01379,Female,Under 40,No,0,0
+A01380,Male,40+,No,1,1
+A01381,Female,Under 40,Yes,0,0
+A01382,Female,Under 40,No,1,1
+A01383,Male,Under 40,No,0,0
+A01384,Female,40+,No,0,0
+A01385,Female,Under 40,No,0,0
+A01386,Female,40+,No,0,0
+A01387,Male,Under 40,No,0,0
+A01388,Female,Under 40,No,1,1
+A01389,Female,40+,No,0,0
+A01390,Female,Under 40,Yes,0,0
+A01391,Female,Under 40,No,0,0
+A01392,Female,Under 40,Yes,0,0
+A01393,Female,Under 40,Yes,1,0
+A01394,Female,Under 40,Yes,0,0
+A01395,Female,40+,No,1,0
+A01396,Female,Under 40,No,1,0
+A01397,Male,Under 40,Yes,1,0
+A01398,Female,Under 40,No,0,0
+A01399,Female,40+,Yes,0,0
+A01400,Female,Under 40,Yes,0,0
+A01401,Male,Under 40,No,0,0
+A01402,Male,Under 40,No,0,0
+A01403,Male,Under 40,No,1,1
+A01404,Female,Under 40,No,0,0
+A01405,Female,40+,No,0,0
+A01406,Female,40+,No,1,1
+A01407,Female,Under 40,No,0,0
+A01408,Female,40+,No,1,0
+A01409,Nonbinary,Under 40,No,0,0
+A01410,Female,40+,No,0,0
+A01411,Female,Under 40,No,0,1
+A01412,Male,40+,No,1,0
+A01413,Male,Under 40,No,0,0
+A01414,Female,Under 40,No,0,0
+A01415,Nonbinary,Under 40,No,1,1
+A01416,Male,Under 40,No,0,0
+A01417,Male,Under 40,No,0,0
+A01418,Female,40+,No,1,0
+A01419,Male,Under 40,Yes,0,1
+A01420,Female,Under 40,No,1,1
+A01421,Male,Under 40,No,1,0
+A01422,Female,Under 40,No,1,0
+A01423,Female,Under 40,No,0,0
+A01424,Female,Under 40,No,0,1
+A01425,Male,Under 40,No,1,1
+A01426,Nonbinary,40+,Yes,0,0
+A01427,Female,Under 40,No,0,0
+A01428,Female,Under 40,Yes,0,1
+A01429,Female,Under 40,No,0,0
+A01430,Male,Under 40,No,1,0
+A01431,Male,40+,No,1,1
+A01432,Female,40+,No,0,0
+A01433,Male,Under 40,No,1,0
+A01434,Female,40+,No,0,0
+A01435,Male,40+,Yes,1,0
+A01436,Female,Under 40,No,0,1
+A01437,Female,Under 40,Yes,0,0
+A01438,Male,40+,No,1,0
+A01439,Male,40+,No,0,0
+A01440,Male,Under 40,No,1,1
+A01441,Female,Under 40,No,0,0
+A01442,Male,Under 40,No,0,0
+A01443,Female,Under 40,No,1,1
+A01444,Male,Under 40,Yes,1,1
+A01445,Male,Under 40,No,0,0
+A01446,Male,Under 40,No,0,0
+A01447,Female,Under 40,Yes,0,0
+A01448,Female,Under 40,No,1,1
+A01449,Male,Under 40,No,1,1
+A01450,Female,Under 40,No,1,1
+A01451,Female,Under 40,No,0,0
+A01452,Male,Under 40,No,0,0
+A01453,Female,40+,No,1,0
+A01454,Male,Under 40,No,0,0
+A01455,Male,Under 40,No,1,1
+A01456,Male,40+,Yes,1,0
+A01457,Female,Under 40,No,0,0
+A01458,Male,Under 40,Yes,1,0
+A01459,Male,Under 40,No,1,0
+A01460,Female,Under 40,No,0,0
+A01461,Male,40+,No,1,0
+A01462,Female,Under 40,No,1,1
+A01463,Male,40+,No,1,0
+A01464,Male,Under 40,No,0,0
+A01465,Female,40+,No,0,0
+A01466,Female,40+,No,1,0
+A01467,Male,40+,No,0,0
+A01468,Male,40+,Yes,0,0
+A01469,Male,Under 40,No,0,0
+A01470,Male,Under 40,No,0,0
+A01471,Nonbinary,40+,No,1,0
+A01472,Male,40+,No,1,1
+A01473,Female,Under 40,No,1,1
+A01474,Female,Under 40,No,1,1
+A01475,Male,Under 40,No,1,1
+A01476,Nonbinary,Under 40,No,1,0
+A01477,Male,40+,No,1,1
+A01478,Female,Under 40,No,0,0
+A01479,Male,40+,No,0,0
+A01480,Female,Under 40,Yes,0,0
+A01481,Female,40+,No,0,0
+A01482,Male,Under 40,No,0,0
+A01483,Female,Under 40,Yes,1,1
+A01484,Male,Under 40,No,0,0
+A01485,Male,Under 40,No,1,0
+A01486,Female,40+,No,1,1
+A01487,Male,Under 40,No,0,0
+A01488,Male,Under 40,No,0,1
+A01489,Female,40+,No,0,0
+A01490,Male,40+,No,1,0
+A01491,Female,Under 40,No,0,0
+A01492,Female,Under 40,No,0,0
+A01493,Female,40+,Yes,0,0
+A01494,Female,Under 40,No,1,0
+A01495,Male,Under 40,No,0,0
+A01496,Female,Under 40,No,0,0
+A01497,Female,Under 40,Yes,1,0
+A01498,Female,40+,No,0,0
+A01499,Male,Under 40,No,1,1
+A01500,Female,40+,No,0,1
+A01501,Male,Under 40,No,0,0
+A01502,Female,40+,No,1,1
+A01503,Female,Under 40,No,0,0
+A01504,Male,Under 40,No,0,0
+A01505,Nonbinary,Under 40,No,1,1
+A01506,Male,Under 40,No,1,1
+A01507,Nonbinary,Under 40,No,0,1
+A01508,Male,40+,No,0,1
+A01509,Male,Under 40,No,0,1
+A01510,Female,40+,No,1,1
+A01511,Male,Under 40,No,0,0
+A01512,Female,Under 40,No,1,1
+A01513,Male,40+,No,1,0
+A01514,Female,Under 40,No,1,1
+A01515,Female,Under 40,No,0,0
+A01516,Female,Under 40,No,0,0
+A01517,Male,Under 40,No,1,0
+A01518,Male,40+,No,1,0
+A01519,Female,40+,No,1,0
+A01520,Male,Under 40,No,0,0
+A01521,Male,Under 40,No,1,1
+A01522,Male,Under 40,Yes,0,0
+A01523,Female,Under 40,No,0,0
+A01524,Male,Under 40,No,1,1
+A01525,Male,Under 40,Yes,0,0
+A01526,Female,40+,No,0,0
+A01527,Female,Under 40,No,0,1
+A01528,Female,40+,No,1,0
+A01529,Male,40+,No,0,0
+A01530,Female,40+,No,1,0
+A01531,Male,Under 40,No,0,0
+A01532,Male,40+,No,0,0
+A01533,Female,Under 40,No,1,1
+A01534,Male,40+,No,1,0
+A01535,Male,40+,No,1,0
+A01536,Female,40+,No,0,0
+A01537,Female,40+,No,0,0
+A01538,Female,40+,No,1,0
+A01539,Male,Under 40,No,0,0
+A01540,Male,Under 40,No,0,0
+A01541,Male,Under 40,No,0,0
+A01542,Male,Under 40,No,0,0
+A01543,Female,40+,No,0,0
+A01544,Male,Under 40,No,1,1
+A01545,Female,40+,Yes,0,0
+A01546,Male,Under 40,No,0,0
+A01547,Male,Under 40,No,0,0
+A01548,Male,Under 40,No,1,1
+A01549,Male,40+,No,0,0
+A01550,Female,Under 40,No,0,0
+A01551,Female,Under 40,No,1,0
+A01552,Male,40+,No,0,0
+A01553,Female,Under 40,No,0,0
+A01554,Female,Under 40,Yes,1,0
+A01555,Male,Under 40,Yes,0,0
+A01556,Female,Under 40,No,0,0
+A01557,Female,Under 40,No,0,0
+A01558,Female,Under 40,No,1,1
+A01559,Nonbinary,Under 40,No,1,1
+A01560,Male,Under 40,No,0,0
+A01561,Male,40+,No,0,0
+A01562,Male,Under 40,No,1,1
+A01563,Female,40+,No,1,0
+A01564,Female,Under 40,No,1,0
+A01565,Female,Under 40,No,0,0
+A01566,Female,Under 40,Yes,1,0
+A01567,Female,Under 40,No,0,0
+A01568,Female,Under 40,Yes,1,0
+A01569,Female,Under 40,No,1,1
+A01570,Male,Under 40,No,1,1
+A01571,Female,40+,No,1,0
+A01572,Female,40+,No,0,0
+A01573,Male,Under 40,No,1,1
+A01574,Female,40+,No,0,0
+A01575,Female,Under 40,No,0,0
+A01576,Female,Under 40,No,1,1
+A01577,Male,Under 40,Yes,1,1
+A01578,Female,Under 40,No,0,0
+A01579,Male,40+,No,0,0
+A01580,Female,Under 40,No,0,0
+A01581,Male,Under 40,No,0,0
+A01582,Female,Under 40,No,1,1
+A01583,Male,Under 40,Yes,0,0
+A01584,Male,40+,No,1,0
+A01585,Male,Under 40,No,1,1
+A01586,Female,Under 40,No,1,0
+A01587,Male,40+,No,0,0
+A01588,Male,Under 40,No,0,0
+A01589,Female,Under 40,No,0,0
+A01590,Female,Under 40,No,1,1
+A01591,Female,Under 40,No,0,1
+A01592,Female,40+,No,0,0
+A01593,Male,Under 40,No,0,0
+A01594,Female,Under 40,Yes,0,0
+A01595,Male,Under 40,No,1,0
+A01596,Female,Under 40,No,1,1
+A01597,Male,Under 40,Yes,0,0
+A01598,Female,40+,No,0,1
+A01599,Male,Under 40,No,1,1
+A01600,Male,Under 40,No,1,1
+A01601,Male,40+,Yes,1,0
+A01602,Female,40+,No,0,0
+A01603,Female,40+,Yes,0,0
+A01604,Male,40+,No,0,0
+A01605,Female,40+,No,0,0
+A01606,Female,Under 40,No,1,0
+A01607,Female,40+,No,1,0
+A01608,Male,Under 40,No,0,0
+A01609,Male,Under 40,No,1,1
+A01610,Female,40+,Yes,0,0
+A01611,Female,Under 40,No,0,0
+A01612,Male,Under 40,No,0,0
+A01613,Male,Under 40,No,0,0
+A01614,Female,Under 40,No,1,1
+A01615,Female,Under 40,No,1,1
+A01616,Male,Under 40,Yes,1,0
+A01617,Male,Under 40,No,1,1
+A01618,Male,Under 40,No,1,1
+A01619,Female,Under 40,Yes,1,1
+A01620,Male,Under 40,No,0,1
+A01621,Male,Under 40,No,0,0
+A01622,Male,Under 40,No,0,0
+A01623,Female,Under 40,No,0,0
+A01624,Male,40+,No,1,0
+A01625,Female,Under 40,No,0,0
+A01626,Male,Under 40,No,0,0
+A01627,Female,40+,No,0,0
+A01628,Female,40+,No,0,1
+A01629,Female,Under 40,No,0,0
+A01630,Male,Under 40,Yes,0,0
+A01631,Male,40+,No,0,0
+A01632,Female,Under 40,No,0,0
+A01633,Male,Under 40,No,1,0
+A01634,Male,Under 40,No,0,0
+A01635,Male,Under 40,No,1,0
+A01636,Female,Under 40,No,0,0
+A01637,Female,Under 40,No,1,1
+A01638,Female,Under 40,No,1,1
+A01639,Male,Under 40,No,0,0
+A01640,Male,Under 40,Yes,0,0
+A01641,Male,Under 40,No,1,0
+A01642,Male,Under 40,No,0,0
+A01643,Male,40+,No,1,0
+A01644,Female,40+,No,0,0
+A01645,Male,40+,Yes,0,0
+A01646,Male,Under 40,No,0,0
+A01647,Female,40+,No,0,0
+A01648,Male,Under 40,No,1,1
+A01649,Nonbinary,Under 40,No,1,1
+A01650,Male,Under 40,No,0,0
+A01651,Female,40+,No,0,0
+A01652,Male,40+,No,1,1
+A01653,Female,40+,No,0,0
+A01654,Female,40+,No,0,0
+A01655,Male,40+,No,0,0
+A01656,Female,Under 40,No,0,0
+A01657,Female,Under 40,No,1,1
+A01658,Female,40+,No,0,0
+A01659,Female,Under 40,Yes,0,0
+A01660,Nonbinary,Under 40,Yes,1,1
+A01661,Female,40+,No,0,0
+A01662,Nonbinary,40+,No,0,0
+A01663,Male,40+,No,0,1
+A01664,Female,Under 40,No,1,1
+A01665,Male,Under 40,No,1,1
+A01666,Female,Under 40,No,0,0
+A01667,Female,40+,No,0,0
+A01668,Female,Under 40,No,0,1
+A01669,Female,Under 40,No,1,1
+A01670,Female,Under 40,No,1,0
+A01671,Male,Under 40,No,0,0
+A01672,Female,40+,No,1,0
+A01673,Female,40+,No,1,1
+A01674,Male,Under 40,No,0,0
+A01675,Female,Under 40,No,0,0
+A01676,Male,Under 40,No,0,0
+A01677,Male,Under 40,No,0,0
+A01678,Male,Under 40,No,0,0
+A01679,Male,Under 40,No,0,0
+A01680,Female,Under 40,No,0,0
+A01681,Male,40+,No,1,1
+A01682,Female,Under 40,No,0,0
+A01683,Female,40+,Yes,1,0
+A01684,Male,Under 40,No,0,0
+A01685,Female,40+,No,1,0
+A01686,Male,40+,Yes,0,0
+A01687,Female,Under 40,No,1,1
+A01688,Female,Under 40,No,1,1
+A01689,Male,Under 40,No,0,0
+A01690,Male,Under 40,No,0,0
+A01691,Nonbinary,40+,No,1,1
+A01692,Female,40+,No,0,0
+A01693,Nonbinary,40+,No,0,0
+A01694,Female,Under 40,No,1,1
+A01695,Female,40+,No,1,0
+A01696,Female,Under 40,No,0,1
+A01697,Male,Under 40,No,1,1
+A01698,Female,40+,No,0,0
+A01699,Female,Under 40,No,0,0
+A01700,Male,Under 40,No,1,0
+A01701,Male,40+,No,1,0
+A01702,Male,Under 40,No,0,0
+A01703,Male,40+,Yes,0,0
+A01704,Male,Under 40,No,0,0
+A01705,Female,Under 40,No,1,0
+A01706,Male,Under 40,No,1,1
+A01707,Male,40+,No,1,0
+A01708,Male,40+,No,1,0
+A01709,Female,40+,No,0,0
+A01710,Male,Under 40,Yes,0,0
+A01711,Female,Under 40,No,0,0
+A01712,Female,Under 40,No,0,0
+A01713,Female,40+,No,0,0
+A01714,Female,Under 40,No,0,1
+A01715,Male,40+,No,0,0
+A01716,Female,Under 40,No,1,1
+A01717,Male,40+,No,0,0
+A01718,Male,Under 40,No,1,1
+A01719,Male,Under 40,No,0,0
+A01720,Female,Under 40,No,1,1
+A01721,Female,Under 40,Yes,1,1
+A01722,Female,Under 40,Yes,0,0
+A01723,Male,Under 40,Yes,0,0
+A01724,Female,Under 40,No,1,1
+A01725,Female,Under 40,Yes,1,0
+A01726,Male,40+,No,1,0
+A01727,Female,Under 40,No,1,1
+A01728,Female,40+,No,0,0
+A01729,Male,40+,No,0,0
+A01730,Female,40+,No,0,0
+A01731,Male,Under 40,No,0,0
+A01732,Male,Under 40,No,0,0
+A01733,Male,40+,No,1,1
+A01734,Female,Under 40,No,1,1
+A01735,Male,Under 40,No,0,0
+A01736,Male,40+,No,1,0
+A01737,Female,40+,No,0,0
+A01738,Female,Under 40,Yes,0,0
+A01739,Male,40+,No,0,0
+A01740,Male,Under 40,No,0,0
+A01741,Male,Under 40,No,0,1
+A01742,Female,40+,No,1,0
+A01743,Female,Under 40,No,1,1
+A01744,Male,Under 40,No,0,0
+A01745,Female,Under 40,No,0,0
+A01746,Nonbinary,Under 40,No,0,0
+A01747,Male,Under 40,No,1,1
+A01748,Female,Under 40,No,0,0
+A01749,Female,Under 40,No,0,0
+A01750,Female,40+,No,1,0
+A01751,Nonbinary,Under 40,No,0,0
+A01752,Male,Under 40,No,1,0
+A01753,Female,40+,No,0,0
+A01754,Female,Under 40,No,1,1
+A01755,Male,Under 40,No,1,1
+A01756,Male,40+,No,0,0
+A01757,Female,Under 40,No,0,0
+A01758,Male,40+,No,1,0
+A01759,Male,Under 40,No,1,0
+A01760,Female,40+,No,0,0
+A01761,Male,40+,No,1,1
+A01762,Male,Under 40,Yes,0,0
+A01763,Male,Under 40,No,0,0
+A01764,Female,40+,No,1,0
+A01765,Female,Under 40,No,0,0
+A01766,Male,Under 40,No,1,1
+A01767,Male,40+,No,0,0
+A01768,Female,40+,No,1,0
+A01769,Male,Under 40,No,0,0
+A01770,Male,Under 40,No,1,1
+A01771,Male,Under 40,No,0,0
+A01772,Male,Under 40,No,1,1
+A01773,Female,Under 40,No,1,1
+A01774,Female,Under 40,Yes,0,1
+A01775,Male,Under 40,No,0,0
+A01776,Male,40+,Yes,1,0
+A01777,Female,40+,No,0,0
+A01778,Female,Under 40,No,1,1
+A01779,Male,40+,No,0,0
+A01780,Female,40+,Yes,1,0
+A01781,Male,40+,No,1,1
+A01782,Male,Under 40,Yes,0,0
+A01783,Female,Under 40,No,0,1
+A01784,Nonbinary,Under 40,No,1,1
+A01785,Female,Under 40,No,0,0
+A01786,Male,40+,No,0,0
+A01787,Female,40+,No,0,0
+A01788,Female,40+,No,0,1
+A01789,Male,Under 40,No,0,0
+A01790,Female,40+,No,1,1
+A01791,Male,Under 40,No,0,0
+A01792,Male,40+,No,1,1
+A01793,Female,Under 40,No,0,1
+A01794,Female,Under 40,No,1,1
+A01795,Female,40+,Yes,0,0
+A01796,Male,Under 40,No,0,0
+A01797,Female,Under 40,Yes,0,0
+A01798,Female,Under 40,No,0,0
+A01799,Female,Under 40,No,0,0
+A01800,Female,Under 40,No,0,0
+A01801,Female,40+,No,1,1
+A01802,Male,40+,No,0,0
+A01803,Female,40+,Yes,0,0
+A01804,Male,40+,Yes,0,0
+A01805,Female,Under 40,No,1,0
+A01806,Female,40+,No,1,0
+A01807,Male,40+,No,1,0
+A01808,Male,Under 40,No,0,0
+A01809,Female,Under 40,No,0,0
+A01810,Male,Under 40,No,1,0
+A01811,Male,40+,No,1,1
+A01812,Male,Under 40,No,0,1
+A01813,Male,Under 40,Yes,0,0
+A01814,Male,Under 40,No,0,0
+A01815,Male,Under 40,No,0,0
+A01816,Male,Under 40,Yes,0,0
+A01817,Male,Under 40,No,1,1
+A01818,Male,40+,No,0,0
+A01819,Male,Under 40,No,0,0
+A01820,Female,40+,No,0,0
+A01821,Male,Under 40,Yes,1,0
+A01822,Male,Under 40,No,1,1
+A01823,Female,40+,No,0,0
+A01824,Male,Under 40,No,0,0
+A01825,Female,Under 40,No,1,0
+A01826,Male,Under 40,No,1,1
+A01827,Female,Under 40,No,0,0
+A01828,Female,40+,No,0,0
+A01829,Female,Under 40,No,0,0
+A01830,Male,Under 40,Yes,1,0
+A01831,Male,Under 40,Yes,0,0
+A01832,Female,Under 40,No,0,0
+A01833,Female,40+,No,1,1
+A01834,Female,Under 40,No,0,0
+A01835,Female,Under 40,No,1,1
+A01836,Female,Under 40,No,0,0
+A01837,Female,40+,No,0,0
+A01838,Female,Under 40,No,1,1
+A01839,Male,40+,No,0,0
+A01840,Male,40+,No,1,0
+A01841,Female,Under 40,No,0,0
+A01842,Female,Under 40,No,1,0
+A01843,Female,Under 40,No,0,0
+A01844,Female,Under 40,No,0,0
+A01845,Female,Under 40,No,1,0
+A01846,Male,40+,No,0,0
+A01847,Female,40+,No,1,1
+A01848,Male,Under 40,No,1,1
+A01849,Male,40+,No,0,0
+A01850,Female,Under 40,No,0,0
+A01851,Male,Under 40,No,0,0
+A01852,Female,Under 40,No,0,0
+A01853,Female,40+,No,1,0
+A01854,Male,Under 40,No,0,0
+A01855,Female,Under 40,No,0,1
+A01856,Male,Under 40,No,0,0
+A01857,Male,40+,No,0,1
+A01858,Female,Under 40,No,1,1
+A01859,Female,Under 40,No,0,0
+A01860,Female,Under 40,No,1,1
+A01861,Female,Under 40,No,0,0
+A01862,Male,40+,No,1,0
+A01863,Female,Under 40,No,0,0
+A01864,Female,40+,Yes,0,0
+A01865,Female,Under 40,No,1,1
+A01866,Female,Under 40,No,0,0
+A01867,Female,40+,No,1,1
+A01868,Female,Under 40,Yes,1,0
+A01869,Female,Under 40,No,1,0
+A01870,Male,Under 40,No,1,0
+A01871,Male,40+,Yes,1,0
+A01872,Male,40+,No,0,0
+A01873,Female,Under 40,No,0,1
+A01874,Male,Under 40,Yes,0,0
+A01875,Female,Under 40,No,0,0
+A01876,Female,Under 40,No,0,0
+A01877,Male,40+,No,0,0
+A01878,Male,40+,No,1,0
+A01879,Female,40+,No,0,0
+A01880,Male,Under 40,No,0,0
+A01881,Male,40+,No,0,1
+A01882,Female,40+,No,0,0
+A01883,Female,40+,No,0,0
+A01884,Male,40+,Yes,0,0
+A01885,Male,Under 40,No,0,0
+A01886,Male,40+,No,0,0
+A01887,Male,40+,No,0,0
+A01888,Male,40+,No,1,0
+A01889,Female,Under 40,No,1,1
+A01890,Female,40+,No,0,0
+A01891,Male,Under 40,No,0,0
+A01892,Male,Under 40,No,0,0
+A01893,Female,Under 40,No,1,1
+A01894,Male,Under 40,No,1,0
+A01895,Female,Under 40,No,1,1
+A01896,Male,40+,No,1,1
+A01897,Female,Under 40,No,0,0
+A01898,Nonbinary,Under 40,No,1,1
+A01899,Female,40+,No,1,0
+A01900,Female,Under 40,No,1,1
+A01901,Female,40+,No,0,0
+A01902,Female,40+,No,1,0
+A01903,Nonbinary,Under 40,No,0,0
+A01904,Male,Under 40,No,1,0
+A01905,Male,Under 40,No,0,0
+A01906,Male,40+,Yes,1,0
+A01907,Male,Under 40,Yes,1,0
+A01908,Male,40+,No,0,0
+A01909,Female,Under 40,No,1,0
+A01910,Female,Under 40,No,1,1
+A01911,Female,Under 40,No,1,0
+A01912,Male,40+,No,1,1
+A01913,Female,40+,No,0,0
+A01914,Male,40+,No,0,0
+A01915,Female,40+,No,1,1
+A01916,Male,40+,No,0,0
+A01917,Male,Under 40,No,1,0
+A01918,Female,40+,No,1,1
+A01919,Male,Under 40,No,1,1
+A01920,Female,Under 40,No,1,1
+A01921,Female,40+,No,1,1
+A01922,Female,40+,No,1,0
+A01923,Female,Under 40,No,0,1
+A01924,Female,Under 40,No,1,1
+A01925,Female,Under 40,No,1,0
+A01926,Female,Under 40,No,1,1
+A01927,Male,Under 40,No,1,0
+A01928,Male,40+,No,1,0
+A01929,Male,40+,No,1,0
+A01930,Male,Under 40,No,1,1
+A01931,Female,40+,No,1,1
+A01932,Male,40+,Yes,1,1
+A01933,Male,Under 40,No,0,0
+A01934,Female,Under 40,No,0,0
+A01935,Male,Under 40,Yes,1,1
+A01936,Male,Under 40,No,1,1
+A01937,Female,Under 40,No,1,1
+A01938,Male,Under 40,No,0,1
+A01939,Female,Under 40,No,0,0
+A01940,Female,Under 40,No,1,1
+A01941,Female,40+,No,0,1
+A01942,Female,40+,No,1,0
+A01943,Female,Under 40,No,1,1
+A01944,Male,Under 40,No,1,1
+A01945,Female,Under 40,Yes,0,0
+A01946,Female,Under 40,No,0,0
+A01947,Male,Under 40,No,1,0
+A01948,Female,40+,No,1,0
+A01949,Male,40+,No,0,0
+A01950,Female,40+,No,0,0
+A01951,Male,Under 40,No,0,0
+A01952,Male,40+,No,1,0
+A01953,Male,40+,No,0,1
+A01954,Male,40+,No,0,0
+A01955,Female,Under 40,No,0,0
+A01956,Male,40+,No,1,1
+A01957,Male,Under 40,No,1,1
+A01958,Female,40+,No,1,0
+A01959,Male,Under 40,No,0,0
+A01960,Female,Under 40,No,1,1
+A01961,Female,40+,No,0,0
+A01962,Male,Under 40,No,0,0
+A01963,Male,Under 40,No,0,0
+A01964,Male,Under 40,No,0,0
+A01965,Male,Under 40,No,0,0
+A01966,Male,40+,No,1,1
+A01967,Male,Under 40,No,0,0
+A01968,Female,40+,No,0,0
+A01969,Male,Under 40,No,0,0
+A01970,Male,Under 40,No,0,0
+A01971,Male,Under 40,No,1,1
+A01972,Male,Under 40,No,1,0
+A01973,Male,40+,No,1,0
+A01974,Female,40+,No,0,0
+A01975,Male,40+,No,1,1
+A01976,Male,40+,No,0,0
+A01977,Male,Under 40,No,0,0
+A01978,Male,40+,No,1,0
+A01979,Male,Under 40,No,1,0
+A01980,Female,Under 40,No,1,0
+A01981,Female,Under 40,No,1,0
+A01982,Male,40+,No,1,0
+A01983,Male,Under 40,Yes,0,0
+A01984,Female,Under 40,No,1,0
+A01985,Female,Under 40,No,0,0
+A01986,Female,Under 40,No,0,0
+A01987,Female,40+,No,1,0
+A01988,Female,Under 40,No,1,1
+A01989,Female,40+,No,0,0
+A01990,Male,Under 40,No,1,1
+A01991,Female,40+,No,0,0
+A01992,Female,Under 40,No,1,0
+A01993,Male,40+,No,1,1
+A01994,Female,40+,No,0,0
+A01995,Male,Under 40,No,0,0
+A01996,Female,40+,Yes,0,0
+A01997,Female,Under 40,Yes,1,0
+A01998,Female,40+,No,0,0
+A01999,Female,40+,No,1,1
+A02000,Male,40+,No,1,1
+A02001,Male,Under 40,No,0,0
+A02002,Male,Under 40,No,0,0
+A02003,Male,Under 40,Yes,0,0
+A02004,Male,Under 40,No,0,0
+A02005,Male,40+,No,1,0
+A02006,Male,Under 40,Yes,0,0
+A02007,Female,Under 40,No,1,1
+A02008,Male,Under 40,No,1,0
+A02009,Female,Under 40,No,1,0
+A02010,Female,Under 40,Yes,1,0
+A02011,Female,Under 40,No,0,0
+A02012,Male,Under 40,No,1,1
+A02013,Male,Under 40,No,1,1
+A02014,Female,Under 40,No,1,0
+A02015,Male,Under 40,No,1,1
+A02016,Male,Under 40,No,1,1
+A02017,Female,40+,No,1,0
+A02018,Female,Under 40,No,0,0
+A02019,Female,40+,No,0,0
+A02020,Female,Under 40,No,0,0
+A02021,Male,40+,Yes,1,0
+A02022,Male,Under 40,No,1,1
+A02023,Male,Under 40,No,0,0
+A02024,Male,40+,No,1,0
+A02025,Female,Under 40,No,0,0
+A02026,Female,40+,Yes,1,0
+A02027,Female,Under 40,No,1,1
+A02028,Male,Under 40,No,1,1
+A02029,Male,Under 40,No,0,0
+A02030,Male,Under 40,No,0,0
+A02031,Male,Under 40,No,1,1
+A02032,Male,40+,No,0,0
+A02033,Female,Under 40,No,0,0
+A02034,Female,Under 40,No,1,0
+A02035,Male,Under 40,No,0,0
+A02036,Male,Under 40,No,0,0
+A02037,Male,40+,No,1,0
+A02038,Female,Under 40,No,0,0
+A02039,Male,Under 40,No,0,0
+A02040,Female,Under 40,No,0,0
+A02041,Female,Under 40,No,0,0
+A02042,Female,Under 40,No,0,1
+A02043,Female,Under 40,No,1,0
+A02044,Female,40+,No,0,0
+A02045,Male,40+,No,0,0
+A02046,Female,40+,Yes,1,0
+A02047,Male,Under 40,Yes,1,1
+A02048,Female,Under 40,No,1,0
+A02049,Male,Under 40,No,1,1
+A02050,Male,40+,Yes,1,0
+A02051,Female,Under 40,Yes,0,0
+A02052,Female,Under 40,No,1,1
+A02053,Male,Under 40,No,0,0
+A02054,Female,Under 40,No,1,1
+A02055,Female,Under 40,No,0,0
+A02056,Male,40+,No,0,0
+A02057,Female,Under 40,No,0,0
+A02058,Female,Under 40,No,0,0
+A02059,Female,Under 40,No,1,1
+A02060,Male,40+,No,0,0
+A02061,Nonbinary,Under 40,No,0,0
+A02062,Male,40+,No,0,0
+A02063,Female,Under 40,No,1,1
+A02064,Female,Under 40,No,0,0
+A02065,Male,Under 40,No,0,0
+A02066,Male,Under 40,No,1,1
+A02067,Female,Under 40,No,0,1
+A02068,Male,Under 40,No,1,0
+A02069,Male,Under 40,No,1,0
+A02070,Female,Under 40,No,0,1
+A02071,Female,40+,No,1,1
+A02072,Male,40+,Yes,1,1
+A02073,Female,Under 40,No,0,0
+A02074,Female,Under 40,No,0,0
+A02075,Female,Under 40,No,0,1
+A02076,Male,40+,No,1,1
+A02077,Male,40+,No,1,1
+A02078,Male,Under 40,Yes,0,0
+A02079,Male,Under 40,No,0,0
+A02080,Nonbinary,Under 40,No,0,0
+A02081,Male,Under 40,No,1,1
+A02082,Female,Under 40,No,0,1
+A02083,Male,40+,No,1,1
+A02084,Female,40+,No,0,0
+A02085,Female,Under 40,No,0,0
+A02086,Female,Under 40,No,0,0
+A02087,Female,Under 40,No,0,0
+A02088,Female,40+,No,1,1
+A02089,Male,40+,No,1,1
+A02090,Male,Under 40,Yes,0,0
+A02091,Female,Under 40,Yes,0,0
+A02092,Male,40+,No,1,0
+A02093,Female,Under 40,No,0,0
+A02094,Female,Under 40,No,1,1
+A02095,Female,40+,No,0,0
+A02096,Male,Under 40,No,0,0
+A02097,Nonbinary,40+,No,0,0
+A02098,Female,40+,No,1,1
+A02099,Male,Under 40,No,1,1
+A02100,Male,40+,No,0,0
+A02101,Male,Under 40,No,1,1
+A02102,Female,Under 40,No,1,1
+A02103,Male,40+,Yes,0,0
+A02104,Male,40+,No,1,0
+A02105,Male,Under 40,No,0,0
+A02106,Female,Under 40,No,1,1
+A02107,Male,40+,No,0,0
+A02108,Male,40+,Yes,1,0
+A02109,Female,40+,No,1,0
+A02110,Female,40+,No,1,1
+A02111,Male,Under 40,No,0,0
+A02112,Male,Under 40,No,0,0
+A02113,Male,Under 40,No,0,0
+A02114,Female,40+,No,0,0
+A02115,Male,Under 40,No,0,0
+A02116,Male,Under 40,No,1,0
+A02117,Female,Under 40,No,0,0
+A02118,Female,40+,No,0,0
+A02119,Female,40+,No,0,0
+A02120,Female,40+,No,1,0
+A02121,Female,Under 40,No,0,0
+A02122,Female,Under 40,No,0,0
+A02123,Female,Under 40,No,1,1
+A02124,Female,Under 40,No,0,0
+A02125,Female,Under 40,Yes,0,0
+A02126,Female,Under 40,No,0,0
+A02127,Female,Under 40,No,0,0
+A02128,Male,40+,No,1,1
+A02129,Female,Under 40,No,1,0
+A02130,Male,Under 40,No,0,0
+A02131,Female,40+,No,1,0
+A02132,Female,Under 40,No,1,1
+A02133,Male,Under 40,No,0,0
+A02134,Nonbinary,Under 40,No,0,0
+A02135,Female,Under 40,No,1,0
+A02136,Male,Under 40,No,0,0
+A02137,Male,Under 40,Yes,0,0
+A02138,Female,Under 40,No,1,1
+A02139,Female,40+,No,1,0
+A02140,Male,Under 40,Yes,0,0
+A02141,Male,Under 40,No,1,1
+A02142,Female,Under 40,No,0,0
+A02143,Male,40+,No,1,0
+A02144,Male,40+,No,0,0
+A02145,Female,Under 40,No,0,0
+A02146,Male,40+,Yes,1,0
+A02147,Female,40+,No,0,0
+A02148,Female,Under 40,No,1,1
+A02149,Male,Under 40,No,1,0
+A02150,Female,Under 40,No,0,0
+A02151,Female,40+,No,1,1
+A02152,Male,Under 40,No,0,0
+A02153,Female,Under 40,No,1,1
+A02154,Male,Under 40,No,1,1
+A02155,Female,Under 40,No,0,0
+A02156,Male,Under 40,No,1,1
+A02157,Male,40+,Yes,0,0
+A02158,Female,Under 40,No,0,1
+A02159,Male,Under 40,No,1,0
+A02160,Male,Under 40,No,1,1
+A02161,Male,Under 40,No,0,1
+A02162,Male,Under 40,Yes,1,0
+A02163,Male,Under 40,No,0,0
+A02164,Male,40+,No,1,0
+A02165,Female,40+,No,0,0
+A02166,Female,40+,No,0,0
+A02167,Male,40+,No,1,1
+A02168,Male,Under 40,Yes,1,1
+A02169,Male,40+,No,1,0
+A02170,Female,40+,No,0,1
+A02171,Male,40+,No,1,0
+A02172,Male,Under 40,No,0,0
+A02173,Male,Under 40,No,0,0
+A02174,Female,Under 40,No,1,1
+A02175,Male,40+,No,1,0
+A02176,Nonbinary,40+,No,0,0
+A02177,Female,Under 40,No,0,0
+A02178,Female,40+,No,1,0
+A02179,Female,40+,No,0,0
+A02180,Male,Under 40,No,0,0
+A02181,Nonbinary,Under 40,Yes,1,0
+A02182,Male,40+,No,0,0
+A02183,Female,Under 40,No,0,0
+A02184,Female,40+,No,1,1
+A02185,Female,40+,No,0,0
+A02186,Female,Under 40,Yes,1,1
+A02187,Female,Under 40,No,0,1
+A02188,Male,Under 40,No,1,1
+A02189,Female,Under 40,No,1,1
+A02190,Female,Under 40,No,0,0
+A02191,Male,Under 40,No,1,1
+A02192,Female,Under 40,No,0,0
+A02193,Male,40+,No,0,0
+A02194,Male,40+,No,0,0
+A02195,Male,Under 40,No,0,0
+A02196,Female,Under 40,No,0,0
+A02197,Male,40+,No,0,0
+A02198,Male,40+,No,1,0
+A02199,Male,40+,No,1,1
+A02200,Male,Under 40,No,1,1
+A02201,Male,Under 40,No,1,0
+A02202,Male,40+,No,0,0
+A02203,Male,Under 40,No,1,0
+A02204,Male,Under 40,No,1,0
+A02205,Male,Under 40,No,1,0
+A02206,Female,40+,No,1,1
+A02207,Female,40+,No,1,1
+A02208,Female,Under 40,Yes,0,0
+A02209,Male,40+,No,0,0
+A02210,Male,40+,No,0,0
+A02211,Male,40+,No,0,0
+A02212,Female,Under 40,Yes,1,0
+A02213,Male,40+,No,0,0
+A02214,Male,40+,No,0,0
+A02215,Female,Under 40,Yes,0,1
+A02216,Female,Under 40,No,1,0
+A02217,Female,Under 40,Yes,1,0
+A02218,Female,40+,No,0,0
+A02219,Male,Under 40,No,1,0
+A02220,Male,40+,No,1,0
+A02221,Female,Under 40,No,0,0
+A02222,Female,Under 40,No,1,1
+A02223,Female,40+,No,0,0
+A02224,Male,40+,No,0,0
+A02225,Male,40+,No,1,1
+A02226,Female,40+,No,1,0
+A02227,Female,40+,No,1,1
+A02228,Male,40+,No,1,0
+A02229,Male,Under 40,Yes,0,0
+A02230,Male,Under 40,No,1,1
+A02231,Male,Under 40,No,1,1
+A02232,Female,40+,No,0,0
+A02233,Nonbinary,Under 40,No,0,0
+A02234,Male,Under 40,No,1,0
+A02235,Female,Under 40,No,0,0
+A02236,Female,Under 40,No,0,0
+A02237,Male,Under 40,No,1,1
+A02238,Male,Under 40,No,1,1
+A02239,Male,Under 40,No,1,1
+A02240,Female,40+,No,0,0
+A02241,Male,40+,No,0,0
+A02242,Female,Under 40,No,1,1
+A02243,Female,Under 40,No,1,0
+A02244,Male,Under 40,No,1,1
+A02245,Female,Under 40,No,1,0
+A02246,Male,40+,No,1,0
+A02247,Female,Under 40,No,0,0
+A02248,Female,Under 40,No,0,1
+A02249,Female,Under 40,No,0,0
+A02250,Female,Under 40,No,0,0
+A02251,Male,40+,No,1,0
+A02252,Male,40+,No,0,0
+A02253,Male,Under 40,No,0,0
+A02254,Female,Under 40,No,1,1
+A02255,Nonbinary,Under 40,No,0,0
+A02256,Female,40+,No,1,0
+A02257,Male,40+,No,1,0
+A02258,Female,Under 40,No,1,1
+A02259,Male,Under 40,No,1,1
+A02260,Male,40+,No,0,0
+A02261,Male,40+,No,0,0
+A02262,Female,Under 40,No,1,1
+A02263,Female,40+,No,0,0
+A02264,Female,Under 40,No,1,1
+A02265,Nonbinary,Under 40,No,1,0
+A02266,Female,40+,No,1,1
+A02267,Male,Under 40,No,0,0
+A02268,Female,Under 40,No,1,1
+A02269,Female,Under 40,No,0,0
+A02270,Male,Under 40,No,0,0
+A02271,Female,Under 40,No,0,0
+A02272,Male,Under 40,No,1,1
+A02273,Female,Under 40,No,1,0
+A02274,Female,40+,No,0,0
+A02275,Female,40+,No,0,0
+A02276,Male,40+,No,0,0
+A02277,Female,40+,No,0,0
+A02278,Female,40+,No,1,1
+A02279,Female,Under 40,No,0,1
+A02280,Female,Under 40,No,0,0
+A02281,Male,40+,No,0,1
+A02282,Female,Under 40,No,1,1
+A02283,Male,Under 40,No,1,1
+A02284,Male,40+,Yes,1,0
+A02285,Female,Under 40,No,0,0
+A02286,Female,Under 40,No,1,1
+A02287,Female,Under 40,No,1,0
+A02288,Male,40+,No,0,0
+A02289,Female,Under 40,No,0,0
+A02290,Female,Under 40,No,0,0
+A02291,Nonbinary,Under 40,No,1,0
+A02292,Male,Under 40,No,1,1
+A02293,Female,Under 40,No,0,0
+A02294,Female,Under 40,No,1,1
+A02295,Female,40+,No,0,0
+A02296,Male,Under 40,No,1,1
+A02297,Female,Under 40,No,1,1
+A02298,Female,Under 40,No,0,0
+A02299,Male,40+,No,1,1
+A02300,Female,40+,No,1,1
+A02301,Female,40+,No,0,0
+A02302,Female,Under 40,No,1,1
+A02303,Male,Under 40,No,0,0
+A02304,Male,40+,No,1,1
+A02305,Male,Under 40,No,0,0
+A02306,Nonbinary,Under 40,No,1,0
+A02307,Male,Under 40,No,0,0
+A02308,Male,Under 40,No,0,0
+A02309,Male,40+,No,0,0
+A02310,Male,40+,No,1,0
+A02311,Male,Under 40,No,0,0
+A02312,Nonbinary,Under 40,No,0,0
+A02313,Female,Under 40,No,0,0
+A02314,Female,Under 40,No,0,0
+A02315,Female,Under 40,No,0,0
+A02316,Female,Under 40,No,0,0
+A02317,Male,Under 40,No,1,1
+A02318,Male,40+,No,1,1
+A02319,Female,Under 40,No,0,0
+A02320,Female,Under 40,No,1,1
+A02321,Male,Under 40,No,0,0
+A02322,Male,Under 40,No,0,1
+A02323,Male,40+,No,1,1
+A02324,Male,Under 40,No,0,0
+A02325,Female,40+,Yes,0,0
+A02326,Male,40+,No,0,0
+A02327,Male,Under 40,No,1,1
+A02328,Female,40+,No,1,0
+A02329,Nonbinary,40+,No,0,1
+A02330,Female,Under 40,No,1,0
+A02331,Female,40+,No,1,1
+A02332,Female,Under 40,Yes,0,0
+A02333,Female,Under 40,No,1,1
+A02334,Female,Under 40,No,0,0
+A02335,Female,40+,No,1,1
+A02336,Nonbinary,40+,No,1,0
+A02337,Female,Under 40,No,1,1
+A02338,Male,40+,No,1,1
+A02339,Male,Under 40,No,0,0
+A02340,Male,Under 40,No,0,0
+A02341,Female,40+,No,1,0
+A02342,Male,Under 40,No,0,0
+A02343,Male,40+,No,1,1
+A02344,Female,Under 40,Yes,0,0
+A02345,Male,40+,Yes,1,1
+A02346,Male,Under 40,No,1,0
+A02347,Female,Under 40,No,1,1
+A02348,Male,40+,No,0,0
+A02349,Female,Under 40,No,1,0
+A02350,Male,40+,No,1,1
+A02351,Female,40+,No,1,0
+A02352,Male,Under 40,No,1,0
+A02353,Male,Under 40,No,1,0
+A02354,Female,Under 40,No,0,0
+A02355,Female,Under 40,No,0,0
+A02356,Female,Under 40,No,1,1
+A02357,Female,Under 40,No,1,1
+A02358,Male,40+,No,0,0
+A02359,Female,40+,No,0,0
+A02360,Female,40+,No,0,0
+A02361,Female,Under 40,No,1,0
+A02362,Female,Under 40,No,0,0
+A02363,Male,Under 40,No,1,1
+A02364,Male,Under 40,No,1,0
+A02365,Female,Under 40,No,0,0
+A02366,Female,40+,No,0,0
+A02367,Male,40+,No,1,0
+A02368,Female,40+,No,0,0
+A02369,Nonbinary,40+,No,0,0
+A02370,Male,Under 40,No,0,1
+A02371,Nonbinary,Under 40,No,0,0
+A02372,Male,Under 40,No,1,1
+A02373,Female,Under 40,No,0,0
+A02374,Male,Under 40,No,0,0
+A02375,Female,Under 40,No,1,1
+A02376,Male,Under 40,No,0,0
+A02377,Female,40+,Yes,1,1
+A02378,Female,Under 40,No,0,0
+A02379,Female,40+,Yes,1,0
+A02380,Female,40+,No,1,0
+A02381,Female,Under 40,No,1,1
+A02382,Male,Under 40,No,1,1
+A02383,Male,40+,No,0,0
+A02384,Female,Under 40,No,0,0
+A02385,Female,Under 40,Yes,0,0
+A02386,Female,Under 40,No,1,1
+A02387,Male,Under 40,No,0,1
+A02388,Female,Under 40,No,0,0
+A02389,Female,40+,No,0,0
+A02390,Male,Under 40,No,0,0
+A02391,Nonbinary,40+,No,0,0
+A02392,Male,Under 40,No,1,1
+A02393,Male,40+,No,1,0
+A02394,Female,40+,Yes,0,0
+A02395,Male,40+,No,0,0
+A02396,Male,40+,No,0,0
+A02397,Male,40+,No,1,0
+A02398,Female,40+,No,0,0
+A02399,Female,Under 40,No,0,0
+A02400,Female,Under 40,No,0,0
