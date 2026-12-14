@@ -1,0 +1,249 @@
+{
+  "version": "1.0.0",
+  "thresholds": { "caution": 3, "high": 6 },
+  "combo": {
+    "min_categories": 3,
+    "bonus": 2,
+    "why": "Scams usually stack several pressure tactics at once. This message uses three or more different ones."
+  },
+  "levels": {
+    "low": {
+      "title": "No common scam signs found",
+      "message": "That does not mean it is safe. If it asks for money, codes or personal details, check with the sender using contact details you find yourself."
+    },
+    "caution": {
+      "title": "Some warning signs",
+      "message": "Slow down. Do not click links, pay, or share codes until you have checked with the sender through a phone number or website you look up yourself."
+    },
+    "high": {
+      "title": "Strong signs of a scam",
+      "message": "Do not reply, click, pay, or call any number in this message. If you are worried, contact the organization or person directly using details you already trust."
+    }
+  },
+  "categories": {
+    "pressure":      { "label": "Rushing you",                  "about": "Fake deadlines stop you from thinking it through or asking someone." },
+    "impersonation": { "label": "Posing as someone official",   "about": "Scammers borrow the name of a bank, agency or company you already trust." },
+    "payment":       { "label": "Unusual way to pay",           "about": "Gift cards, crypto and wire transfers are hard to trace and almost impossible to refund." },
+    "secrecy":       { "label": "Asking for secrecy",           "about": "Being told not to tell anyone keeps the people who would warn you out of the loop." },
+    "credentials":   { "label": "Asking for private details",   "about": "Real organizations never need your password or one-time code." },
+    "too_good":      { "label": "Too good to be true",          "about": "Prizes you never entered and guaranteed profits are bait." },
+    "fear":          { "label": "Scaring you",                  "about": "Threats of arrest, fines or hacked devices push you to act before you check." },
+    "family":        { "label": "Emergency from a 'loved one'", "about": "A 'relative' with a new number who urgently needs money is a classic script." },
+    "remote":        { "label": "Wants control of your device", "about": "Remote-access apps let a stranger see your screen and your bank account." },
+    "links":         { "label": "Suspicious link",              "about": "The link does not lead where it pretends to." }
+  },
+  "rules": [
+    {
+      "id": "deadline", "category": "pressure", "weight": 2,
+      "title": "Artificial deadline",
+      "pattern": "\\b(?:within|in the next)\\s+(?:\\d+|one|two|twenty[- ]four)\\s*(?:hours?|hrs?|minutes?|mins?|days?)\\b|\\b(?:act|respond|reply|call|pay|verify)\\s+(?:now|immediately|today|right away|asap)\\b|\\burgent(?:ly)?\\b|\\bfinal (?:notice|warning|reminder)\\b|\\blast chance\\b|\\bimmediate action\\b|\\bexpires? (?:today|tonight)\\b",
+      "why": "Real organizations give you time. A countdown is there to stop you from double-checking.",
+      "advice": "Pause. Nothing legitimate disappears because you took an hour to verify it."
+    },
+    {
+      "id": "account_threat", "category": "pressure", "weight": 2,
+      "title": "Threat to close or lock an account",
+      "pattern": "\\b(?:account|card|service|subscription|access|number|benefits)\\b[^.!?\\n]{0,40}\\b(?:suspended|locked|frozen|disabled|blocked|terminated|deactivated|restricted|cancelled|canceled)\\b|\\b(?:suspend|lock|freeze|disable|block|terminate|deactivate|restrict)\\s+your\\s+(?:account|card|service|number|benefits)\\b",
+      "why": "Saying your account will be locked creates panic so you click before you think.",
+      "advice": "Log in through the official app or a bookmarked website instead of the message."
+    },
+    {
+      "id": "gov_agency", "category": "impersonation", "weight": 1,
+      "title": "Mentions a government agency",
+      "pattern": "\\b(?:IRS|internal revenue service|social security administration|SSA|medicare|HMRC|FBI|DEA|homeland security|border protection|immigration office|US marshals?|sheriff'?s (?:office|department)|police department)\\b",
+      "why": "Government agencies contact you by post first and never demand payment by phone, text or email.",
+      "advice": "Look up the agency's official phone number yourself and call that."
+    },
+    {
+      "id": "tech_support", "category": "impersonation", "weight": 2,
+      "title": "Claims to be tech support",
+      "pattern": "\\b(?:microsoft|apple|windows|amazon|geek squad|norton|mcafee)\\b[^.!?\\n]{0,30}\\b(?:support|technician|security team|help ?desk|refund department)\\b|\\btech(?:nical)? support\\b",
+      "why": "Tech companies do not contact you out of the blue about problems on your device.",
+      "advice": "Hang up or ignore it. If you need help, contact the company through its official website."
+    },
+    {
+      "id": "bank_staff", "category": "impersonation", "weight": 1,
+      "title": "Claims to be your bank's fraud team",
+      "pattern": "\\b(?:fraud (?:department|team|unit)|security department)\\b|\\b(?:from|at|calling from) your bank\\b",
+      "why": "Scammers pose as your bank's fraud team because it sounds protective and urgent.",
+      "advice": "Hang up and call the number printed on the back of your card."
+    },
+    {
+      "id": "delivery_problem", "category": "impersonation", "weight": 1,
+      "title": "Unexpected delivery problem",
+      "pattern": "\\b(?:package|parcel|shipment|delivery)\\b[^.!?\\n]{0,50}\\b(?:could not be|couldn'?t be|unable to be|failed|on hold|undeliverable|incomplete address)\\b|\\bredeliver(?:y)?\\b",
+      "why": "Fake delivery notices are one of the most common text scams.",
+      "advice": "Track parcels only through the retailer's or carrier's own app or website."
+    },
+    {
+      "id": "gift_cards", "category": "payment", "weight": 3,
+      "title": "Asks for gift cards",
+      "pattern": "\\bgift ?cards?\\b|\\b(?:itunes|google play|steam|razer gold|vanilla) cards?\\b|\\b(?:scratch|read)\\b[^.!?\\n]{0,25}\\b(?:numbers?|codes?) on the back\\b",
+      "why": "No real business or agency accepts gift cards as payment. They are untraceable cash for scammers.",
+      "advice": "Never pay anyone with gift cards because a message or caller asked you to."
+    },
+    {
+      "id": "crypto_wire", "category": "payment", "weight": 3,
+      "title": "Asks for crypto or a wire transfer",
+      "pattern": "\\b(?:bitcoin|btc|crypto(?:currency)?|usdt|tether)\\b[^.!?\\n]{0,40}\\b(?:atm|wallet|send|transfer|pay|deposit)\\b|\\b(?:send|transfer|pay|deposit)\\b[^.!?\\n]{0,40}\\b(?:bitcoin|btc|crypto(?:currency)?|usdt|tether)\\b|\\bwire (?:transfer|the money|funds)\\b|\\bwestern union\\b|\\bmoneygram\\b",
+      "why": "Crypto and wire transfers cannot be reversed. Once sent, the money is gone.",
+      "advice": "Do not move money to 'protect' it. Your bank will never ask you to."
+    },
+    {
+      "id": "p2p_payment", "category": "payment", "weight": 2,
+      "title": "Asks for an instant payment app",
+      "pattern": "\\b(?:zelle|venmo|cash ?app)\\b",
+      "why": "Instant payment apps work like cash. Most offer no protection if you pay a scammer.",
+      "advice": "Only use payment apps with people you know in person."
+    },
+    {
+      "id": "upfront_fee", "category": "payment", "weight": 2,
+      "title": "Asks for a fee to unlock something",
+      "pattern": "\\b(?:small|one-?time|processing|release|clearance|handling|activation|unlock(?:ing)?|customs|redelivery|transfer) fee\\b|\\bpay (?:a|the) (?:fee|tax|deposit) (?:to|before|in order to)\\b",
+      "why": "Having to pay to receive a prize, parcel, loan or refund is a hallmark of fraud.",
+      "advice": "If something is yours, you do not need to pay a stranger to release it."
+    },
+    {
+      "id": "overpayment", "category": "payment", "weight": 3,
+      "title": "Overpayment or refund trick",
+      "pattern": "\\b(?:sent|paid|deposited|transferred|refunded) (?:you )?(?:too much|extra|more than)\\b|\\b(?:refund|return|send back) the (?:difference|extra|excess)\\b|\\baccidentally (?:sent|deposited|transferred|refunded)\\b",
+      "why": "The 'overpayment' is fake or reversible. The money you send back is real.",
+      "advice": "Check your balance in your own banking app. Never send back 'extra' money."
+    },
+    {
+      "id": "secrecy", "category": "secrecy", "weight": 3,
+      "title": "Tells you to keep it secret",
+      "pattern": "\\b(?:don'?t|do not|never)\\s+(?:tell|inform|contact|call|speak to|talk to|mention)\\b[^.!?\\n]{0,30}\\b(?:anyone|anybody|family|bank|police|spouse|wife|husband|kids|children|mom|mum|dad|parents|grandma|grandpa|teller|staff)\\b|\\bkeep (?:this|it) (?:a )?(?:secret|confidential|private|between us)\\b|\\b(?:stay|remain) on the (?:line|phone)\\b|\\b(?:don'?t|do not) hang up\\b",
+      "why": "Secrecy keeps away the friends, family and bank staff who would spot the scam.",
+      "advice": "Talk to someone you trust before doing anything. A real request survives a second opinion."
+    },
+    {
+      "id": "share_code", "category": "credentials", "weight": 3,
+      "title": "Asks for a one-time code",
+      "pattern": "\\b(?:send|share|give|tell|read|provide|forward|reply with)\\b[^.!?\\n]{0,30}\\b(?:code|pin|passcode|otp)\\b",
+      "except": "\\b(?:never|not|don'?t|won'?t|nobody|no one)\\b",
+      "why": "A one-time code is the key to your account. Whoever has it can log in as you.",
+      "advice": "Never share a code that was sent to you, even with someone claiming to be the company."
+    },
+    {
+      "id": "personal_info", "category": "credentials", "weight": 2,
+      "title": "Asks you to confirm private details",
+      "pattern": "\\b(?:verify|confirm|update|validate|provide|enter|send)\\b[^.!?\\n]{0,40}\\b(?:identity|password|ssn|social security number|bank details|card (?:number|details)|login details|billing (?:details|information)|date of birth|personal (?:details|information))\\b",
+      "except": "\\b(?:never|not|don'?t|won'?t|nobody|no one)\\b",
+      "why": "Your bank and other services already have your details. They do not need you to 'confirm' them by message.",
+      "advice": "Do not reply with personal details. Log in through the official app if you want to check."
+    },
+    {
+      "id": "prize", "category": "too_good", "weight": 2,
+      "title": "Unexpected prize or winnings",
+      "pattern": "\\byou(?:'ve| have)? (?:won|been selected|been chosen)\\b|\\b(?:lottery|sweepstakes|jackpot)\\b|\\bclaim your (?:prize|reward|gift|winnings|refund)\\b",
+      "why": "You cannot win a contest you never entered.",
+      "advice": "Ignore it. Real prizes never require payment or bank details to collect."
+    },
+    {
+      "id": "easy_money", "category": "too_good", "weight": 3,
+      "title": "Promises easy or guaranteed money",
+      "pattern": "\\bguaranteed (?:returns?|profits?|income)\\b|\\brisk[- ]free (?:investment|profits?|returns?|income)\\b|\\b(?:earn|make)\\s+\\$?\\d[\\d,]*\\+?\\s*(?:/|per|a|an|every)\\s*(?:day|hour|week)\\b|\\b(?:double|triple) your (?:money|investment|bitcoin|crypto)\\b|\\bunclaimed (?:funds|money|inheritance)\\b|\\bgovernment grant\\b",
+      "why": "No real investment is guaranteed, and nobody pays strangers easy money.",
+      "advice": "Talk to an independent, licensed adviser before investing anything."
+    },
+    {
+      "id": "legal_threat", "category": "fear", "weight": 2,
+      "title": "Threat of arrest or legal action",
+      "pattern": "\\b(?:arrest(?:ed)?|warrant|lawsuit|legal action|prosecution|deport(?:ed|ation)|court summons|criminal charges?)\\b",
+      "why": "Police and courts do not phone or text demanding payment to avoid arrest.",
+      "advice": "Hang up. If you are worried, call the agency on a number you look up yourself."
+    },
+    {
+      "id": "device_alarm", "category": "fear", "weight": 2,
+      "title": "Says your device is infected",
+      "pattern": "\\byour (?:computer|device|phone|pc|mac|system) (?:is|has been|was) (?:infected|hacked|compromised|at risk)\\b|\\b(?:virus(?:es)?|malware|spyware) (?:detected|found)\\b",
+      "why": "Websites and messages cannot detect viruses on your device. This is bait for a fake fix.",
+      "advice": "Close the page or message. Do not call any number it shows."
+    },
+    {
+      "id": "suspicious_activity", "category": "fear", "weight": 1,
+      "title": "Alarming 'suspicious activity' warning",
+      "pattern": "\\bsuspicious (?:activity|transaction|login|sign-?in|charge)\\b|\\bunauthori[sz]ed (?:transaction|charge|purchase|access|login)\\b",
+      "why": "Real alerts exist, but scammers copy them to get you to call or click.",
+      "advice": "Check the activity in your official banking app, or call the number on the back of your card."
+    },
+    {
+      "id": "new_number", "category": "family", "weight": 2,
+      "title": "Contact from a 'new number'",
+      "pattern": "\\bthis is my new number\\b|\\bmy new (?:phone|number)\\b|\\b(?:lost|broke|dropped) my phone\\b|\\bchanged my number\\b",
+      "why": "'New phone, who dis?' is how impersonators explain why they are texting from a stranger's number.",
+      "advice": "Call the person on the number you already have for them."
+    },
+    {
+      "id": "family_emergency", "category": "family", "weight": 2,
+      "title": "Urgent family emergency",
+      "pattern": "\\b(?:hi|hey|hello)\\s+(?:mum|mom|dad|grandma|grandpa|nana|granny|gran)\\b|\\b(?:grandma|grandpa|mom|mum|dad)[,!]?\\s+it'?s me\\b|\\b(?:i'?m|i am) in (?:trouble|jail|the hospital|hospital)\\b|\\bbail money\\b",
+      "why": "Scammers pose as relatives in trouble, sometimes with AI-cloned voices.",
+      "advice": "Hang up and call your relative directly, or ask a question only they could answer."
+    },
+    {
+      "id": "remote_access", "category": "remote", "weight": 3,
+      "title": "Wants remote access to your device",
+      "pattern": "\\b(?:anydesk|teamviewer|ultraviewer|logmein|rustdesk|quick ?assist|screenconnect)\\b|\\bremote (?:access|desktop|control|session)\\b",
+      "why": "Remote access gives a stranger full control of your computer, including your online banking.",
+      "advice": "Never install software because someone contacted you. If you already did, disconnect from the internet and get help."
+    }
+  ],
+  "links": {
+    "shorteners": ["bit.ly", "tinyurl.com", "t.co", "goo.gl", "ow.ly", "is.gd", "buff.ly", "rebrand.ly", "cutt.ly", "shorturl.at", "rb.gy", "t.ly", "s.id"],
+    "risky_tlds": ["zip", "mov", "top", "xyz", "icu", "click", "link", "rest", "support", "cfd", "sbs", "buzz", "monster", "cyou", "tk", "ml", "ga", "cf", "gq", "live", "shop", "vip", "online", "site"],
+    "brands": {
+      "paypal": ["paypal.com"],
+      "amazon": ["amazon.com", "amazon.co.uk", "amazon.ca", "amazon.de", "amzn.to"],
+      "apple": ["apple.com", "icloud.com"],
+      "microsoft": ["microsoft.com", "live.com", "office.com", "outlook.com"],
+      "netflix": ["netflix.com"],
+      "google": ["google.com", "youtube.com"],
+      "facebook": ["facebook.com", "fb.com"],
+      "instagram": ["instagram.com"],
+      "chase": ["chase.com"],
+      "wellsfargo": ["wellsfargo.com"],
+      "bankofamerica": ["bankofamerica.com"],
+      "coinbase": ["coinbase.com"],
+      "usps": ["usps.com"],
+      "fedex": ["fedex.com"],
+      "ups": ["ups.com"],
+      "dhl": ["dhl.com"],
+      "irs": ["irs.gov"],
+      "medicare": ["medicare.gov"]
+    },
+    "checks": {
+      "link_lookalike": {
+        "weight": 3, "title": "Link imitates a well-known brand",
+        "why": "The web address uses a trusted name, but it is not that company's real website.",
+        "advice": "Type the company's address yourself instead of tapping the link."
+      },
+      "link_punycode": {
+        "weight": 3, "title": "Link uses disguised characters",
+        "why": "The address contains look-alike letters from other alphabets to imitate a real site.",
+        "advice": "Do not open it. Visit the site by typing its name yourself."
+      },
+      "link_ip": {
+        "weight": 2, "title": "Link points to a raw IP address",
+        "why": "Real businesses use names, not strings of numbers, for their websites.",
+        "advice": "Do not open it."
+      },
+      "link_userinfo": {
+        "weight": 3, "title": "Link hides its real destination",
+        "why": "Everything before the '@' in a web address is ignored. The real site is after it.",
+        "advice": "Do not open it."
+      },
+      "link_shortener": {
+        "weight": 1, "title": "Shortened link hides the destination",
+        "why": "Short links hide where they lead. Common in scams, though also used legitimately.",
+        "advice": "Be cautious, especially if the rest of the message pressures you."
+      },
+      "link_risky_tld": {
+        "weight": 1, "title": "Unusual web address ending",
+        "why": "Cheap domain endings like this are disproportionately used for throwaway scam sites.",
+        "advice": "Be cautious, and check the sender another way."
+      }
+    }
+  }
+}

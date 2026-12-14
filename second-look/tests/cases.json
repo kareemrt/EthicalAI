@@ -1,0 +1,86 @@
+[
+  {
+    "name": "IRS gift card threat",
+    "text": "FINAL NOTICE from the IRS: a warrant has been issued for your arrest. Pay the outstanding balance within 24 hours using Google Play gift cards. Do not tell your bank or family about this case.",
+    "level": "high",
+    "ids": ["deadline", "gov_agency", "gift_cards", "legal_threat", "secrecy"]
+  },
+  {
+    "name": "Grandparent scam",
+    "text": "Hi Grandma, it's me! I lost my phone so this is my new number. I'm in trouble after a car accident and need bail money today. Please don't tell Mom. Can you send it with Zelle?",
+    "level": "high",
+    "ids": ["new_number", "family_emergency", "secrecy", "p2p_payment"]
+  },
+  {
+    "name": "Lookalike delivery text",
+    "text": "USPS: Your package could not be delivered due to an incomplete address. Pay the $1.99 redelivery fee at https://usps-redelivery-help.top/track",
+    "level": "high",
+    "ids": ["delivery_problem", "upfront_fee", "link_lookalike", "link_risky_tld"]
+  },
+  {
+    "name": "Tech support with remote access",
+    "text": "Microsoft Security Team: your computer has been infected with spyware. Call now and our technician will connect with AnyDesk to remove it. Stay on the line.",
+    "level": "high",
+    "ids": ["deadline", "tech_support", "device_alarm", "remote_access", "secrecy"]
+  },
+  {
+    "name": "Account takeover via one-time code",
+    "text": "Hi, this is the fraud department at your bank. We blocked a suspicious transaction. To confirm it's you please read me the 6-digit code we just sent.",
+    "level": "high",
+    "ids": ["bank_staff", "suspicious_activity", "share_code"]
+  },
+  {
+    "name": "Crypto investment pitch",
+    "text": "Join our VIP group and earn $500 per day with guaranteed returns. Simply deposit USDT to the wallet below to double your money.",
+    "level": "high",
+    "ids": ["easy_money", "crypto_wire"]
+  },
+  {
+    "name": "Disguised login link",
+    "text": "Your account has been locked. Sign in at http://paypal.com@185.22.10.4/login to restore access.",
+    "level": "high",
+    "ids": ["account_threat", "link_ip", "link_userinfo"]
+  },
+  {
+    "name": "Prize with fee",
+    "text": "Congratulations! You have won a $1,000 Walmart voucher. Claim your prize by paying a small processing fee.",
+    "level": "caution",
+    "ids": ["prize", "upfront_fee"]
+  },
+  {
+    "name": "Legitimate one-time code",
+    "text": "Your verification code is 482913. Never share this code with anyone. We will never call to ask for it.",
+    "level": "low",
+    "ids": []
+  },
+  {
+    "name": "Legitimate delivery update",
+    "text": "Your Amazon order has shipped and will arrive Thursday. Track it at https://www.amazon.com/orders",
+    "level": "low",
+    "ids": []
+  },
+  {
+    "name": "Legitimate bank alert",
+    "text": "We noticed a suspicious sign-in on your account. If this wasn't you, call the number on the back of your card.",
+    "level": "low",
+    "ids": ["suspicious_activity"]
+  },
+  {
+    "name": "Ordinary message from a friend",
+    "text": "Hey! Are we still on for lunch at noon? I found a great place on Main St, menu is at tastyplace.com/menu",
+    "level": "low",
+    "ids": []
+  },
+  {
+    "name": "Curly quotes are normalized",
+    "text": "Please don’t tell anyone at the bank. Keep it between us.",
+    "level": "caution",
+    "ids": ["secrecy"]
+  },
+  {
+    "name": "Punycode and shortener",
+    "text": "Verify here: https://xn--pypal-4ve.com/verify or bit.ly/3xYzAbc",
+    "level": "caution",
+    "ids": ["link_punycode", "link_shortener"]
+  }
+]

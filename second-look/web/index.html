@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Look</title>
+<meta name="description" content="Paste a suspicious text, email or call script. Second Look explains the scam tactics it uses. Runs entirely on your device.">
+<style>
+  :root {
+    --bg: #f7f6f2; --card: #ffffff; --ink: #1c1d21; --muted: #5d6068; --line: #e2e0d9;
+    --accent: #2f5bd3; --accent-ink: #ffffff;
+    --low: #1f7a4d; --low-bg: #e7f4ec; --caution: #8a5a00; --caution-bg: #fdf1d8; --high: #b3261e; --high-bg: #fbe6e4;
+    --mark: #ffe38a;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #131417; --card: #1c1d22; --ink: #eceef2; --muted: #a3a7b1; --line: #2e3038;
+      --accent: #7d9cff; --accent-ink: #0d1020;
+      --low: #6fd3a0; --low-bg: #16291f; --caution: #f2c25b; --caution-bg: #2d2413; --high: #ff8a80; --high-bg: #331a19;
+      --mark: #6b5713;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  header h1 { font-size: 2rem; margin: 0 0 4px; letter-spacing: -0.02em; }
+  header p { margin: 0 0 24px; color: var(--muted); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-bottom: 20px; }
+  label { font-weight: 600; display: block; margin-bottom: 8px; }
+  textarea { width: 100%; min-height: 160px; resize: vertical; font: inherit; color: inherit; background: var(--bg);
+             border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+  textarea:focus, button:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; align-items: center; }
+  button { font: inherit; font-size: 0.95rem; border-radius: 999px; padding: 8px 16px; cursor: pointer;
+           border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+  .hint { color: var(--muted); font-size: 0.9rem; margin-right: 4px; }
+  .verdict { border-radius: 14px; padding: 20px; margin-bottom: 20px; border: 1px solid currentColor; }
+  .verdict h2 { margin: 0 0 6px; font-size: 1.4rem; }
+  .verdict p { margin: 0; color: var(--ink); }
+  .low { color: var(--low); background: var(--low-bg); }
+  .caution { color: var(--caution); background: var(--caution-bg); }
+  .high { color: var(--high); background: var(--high-bg); }
+  .meter { display: flex; gap: 4px; margin-top: 14px; }
+  .meter span { flex: 1; height: 6px; border-radius: 3px; background: currentColor; opacity: 0.18; }
+  .meter span.on { opacity: 1; }
+  .message { white-space: pre-wrap; word-break: break-word; }
+  mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2px; }
+  ol.findings { list-style: none; padding: 0; margin: 0; }
+  ol.findings li { border-top: 1px solid var(--line); padding: 14px 0; }
+  ol.findings li:first-child { border-top: 0; padding-top: 0; }
+  .f-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .f-title { font-weight: 650; }
+  .tag { font-size: 0.8rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; }
+  .quote { color: var(--muted); font-style: italic; font-size: 0.95rem; }
+  .advice { margin-top: 4px; }
+  .advice::before { content: "What to do: "; font-weight: 600; }
+  h3 { margin: 0 0 12px; font-size: 1.1rem; }
+  details summary { cursor: pointer; font-weight: 600; }
+  dl { margin: 12px 0 0; } dt { font-weight: 600; margin-top: 10px; } dd { margin: 0; color: var(--muted); }
+  footer { color: var(--muted); font-size: 0.9rem; text-align: center; }
+  [hidden] { display: none !important; }
+  @media (max-width: 520px) { body { font-size: 17px; } header h1 { font-size: 1.6rem; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Second Look</h1>
+    <p>Got a message that feels off? Paste it below. You'll see which scam tactics it uses, and why they matter.</p>
+  </header>
+
+  <section class="card">
+    <label for="msg">The message, email, or what the caller said</label>
+    <textarea id="msg" placeholder="e.g. &quot;Your account will be suspended within 24 hours. Verify now at…&quot;" spellcheck="false"></textarea>
+    <div class="row">
+      <button class="primary" id="check">Check message</button>
+      <button id="clear">Clear</button>
+    </div>
+    <div class="row"><span class="hint">Try an example:</span><span id="examples" class="row" style="margin:0"></span></div>
+  </section>
+
+  <div id="result" aria-live="polite" hidden>
+    <section id="verdict" class="verdict">
+      <h2 id="v-title"></h2>
+      <p id="v-message"></p>
+      <div class="meter" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+    <section class="card" id="evidence-card">
+      <h3>What we spotted</h3>
+      <div class="message" id="highlighted"></div>
+    </section>
+    <section class="card" id="findings-card">
+      <h3>Why it matters</h3>
+      <ol class="findings" id="findings"></ol>
+    </section>
+  </div>
+
+  <section class="card">
+    <details>
+      <summary>Learn the tactics scammers use</summary>
+      <dl id="tactics"></dl>
+    </details>
+  </section>
+
+  <footer>
+    <p>🔒 Nothing you paste leaves this device. No account, no tracking, works offline.<br>
+    Second Look is a guide, not a guarantee. When in doubt, contact the sender using details you find yourself.</p>
+  </footer>
+</main>
+
+<script src="rules.js"></script>
+<script src="engine.js"></script>
+<script>
+(function () {
+  "use strict";
+  const RULES = window.SECONDLOOK_RULES;
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, props = {}, ...kids) => {
+    const node = Object.assign(document.createElement(tag), props);
+    node.append(...kids);
+    return node;
+  };
+
+  const EXAMPLES = {
+    "Delivery text": "USPS: Your package could not be delivered due to an incomplete address. Pay the $1.99 redelivery fee within 12 hours at https://usps-redelivery-help.top/track",
+    "Grandchild in trouble": "Hi Grandma, it's me! I lost my phone so this is my new number. I'm in trouble after a car accident and need bail money today. Please don't tell Mom. Can you send it with Zelle?",
+    "Bank 'fraud team'": "This is the fraud department at your bank. We blocked a suspicious transaction. To confirm it's you, please read me the 6-digit code we just sent. Do not hang up.",
+    "Genuine code": "Your verification code is 482913. Never share this code with anyone. We will never call to ask for it.",
+  };
+
+  function highlight(text, findings) {
+    const spans = findings.flatMap((f) => f.evidence.map((e) => [e.start, e.end, f.title]))
+      .sort((a, b) => a[0] - b[0]);
+    const frag = document.createDocumentFragment();
+    let pos = 0;
+    for (const [s, e, title] of spans) {
+      if (s < pos) continue;
+      frag.append(text.slice(pos, s), el("mark", { title, textContent: text.slice(s, e) }));
+      pos = e;
+    }
+    frag.append(text.slice(pos));
+    return frag;
+  }
+
+  function render() {
+    const text = $("msg").value;
+    if (!text.trim()) { $("result").hidden = true; return; }
+    const r = SecondLook.analyze(text, RULES);
+    const norm = text.replace(/[‘-‟]/g, (c) => (c < "“" ? "'" : '"'));
+
+    $("verdict").className = "verdict " + r.level;
+    $("v-title").textContent = r.verdict.title;
+    $("v-message").textContent = r.verdict.message;
+    const lit = { low: 1, caution: 2, high: 3 }[r.level];
+    [...$("verdict").querySelectorAll(".meter span")].forEach((s, i) => s.classList.toggle("on", i < lit));
+
+    $("evidence-card").hidden = $("findings-card").hidden = !r.findings.length;
+    $("highlighted").replaceChildren(highlight(norm, r.findings));
+
+    const items = r.findings.map((f) => el("li", {},
+      el("div", { className: "f-head" },
+        el("span", { className: "f-title", textContent: f.title }),
+        el("span", { className: "tag", textContent: f.category_label })),
+      el("div", { className: "quote", textContent: f.evidence.map((e) => `“${e.text}”`).join("  ·  ") }),
+      el("div", { textContent: f.why }),
+      el("div", { className: "advice", textContent: f.advice })));
+    if (r.combo) items.push(el("li", {}, el("div", { className: "f-title", textContent: "Several tactics at once" }),
+                                         el("div", { textContent: r.combo })));
+    $("findings").replaceChildren(...items);
+    $("result").hidden = false;
+  }
+
+  let timer;
+  $("msg").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 250); });
+  $("check").addEventListener("click", render);
+  $("clear").addEventListener("click", () => { $("msg").value = ""; render(); $("msg").focus(); });
+  for (const [name, text] of Object.entries(EXAMPLES)) {
+    $("examples").append(el("button", { textContent: name, onclick: () => { $("msg").value = text; render(); } }));
+  }
+  $("tactics").append(...Object.values(RULES.categories).flatMap((c) =>
+    [el("dt", { textContent: c.label }), el("dd", { textContent: c.about })]));
+})();
+</script>
+</body>
+</html>
