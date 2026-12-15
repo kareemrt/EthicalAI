@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="642" height="502" viewBox="0 0 642 502" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="What the 50 most-downloaded Hugging Face model cards disclose">
+<rect x=".5" y=".5" width="641" height="501" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="34" font-size="16" font-weight="700" fill="#1f2328">What the 50 most-downloaded Hugging Face model cards disclose</text>
+<text x="24" y="54" font-size="12" fill="#656d76">cardlint survey · 2026-12-15 · median score 26/100 · label = cards that pass</text>
+<rect x="24" y="64" width="10" height="10" rx="2" fill="#0aac23"/>
+<text x="39" y="73" font-size="11" fill="#656d76">Pass</text>
+<rect x="79.8" y="64" width="10" height="10" rx="2" fill="#fbb315"/>
+<text x="94.8" y="73" font-size="11" fill="#656d76">Weak / passing mention</text>
+<rect x="247.2" y="64" width="10" height="10" rx="2" fill="#dc3c3d"/>
+<text x="262.2" y="73" font-size="11" fill="#656d76">Missing or template filler</text>
+<text x="260" y="103" font-size="13" text-anchor="end" fill="#1f2328">No absolute claims</text>
+<rect x="272.0" y="92" width="300.0" height="14" rx="3" fill="#0aac23"><title>No absolute claims: 50 of 50 pass</title></rect>
+<text x="582" y="103" font-size="12" fill="#1f2328">100%</text>
+<text x="260" y="133" font-size="13" text-anchor="end" fill="#1f2328">License</text>
+<rect x="272.0" y="122" width="286.0" height="14" rx="3" fill="#0aac23"><title>License: 48 of 50 pass</title></rect>
+<rect x="560.0" y="122" width="12.0" height="14" rx="3" fill="#dc3c3d"><title>License: 2 of 50 open</title></rect>
+<text x="582" y="133" font-size="12" fill="#1f2328">96%</text>
+<text x="260" y="163" font-size="13" text-anchor="end" fill="#1f2328">Evaluation results</text>
+<rect x="272.0" y="152" width="124.0" height="14" rx="3" fill="#0aac23"><title>Evaluation results: 21 of 50 pass</title></rect>
+<rect x="398.0" y="152" width="34.0" height="14" rx="3" fill="#fbb315"><title>Evaluation results: 6 of 50 weak</title></rect>
+<rect x="434.0" y="152" width="138.0" height="14" rx="3" fill="#dc3c3d"><title>Evaluation results: 23 of 50 open</title></rect>
+<text x="582" y="163" font-size="12" fill="#1f2328">42%</text>
+<text x="260" y="193" font-size="13" text-anchor="end" fill="#1f2328">Model details</text>
+<rect x="272.0" y="182" width="106.0" height="14" rx="3" fill="#0aac23"><title>Model details: 18 of 50 pass</title></rect>
+<rect x="380.0" y="182" width="28.0" height="14" rx="3" fill="#fbb315"><title>Model details: 5 of 50 weak</title></rect>
+<rect x="410.0" y="182" width="162.0" height="14" rx="3" fill="#dc3c3d"><title>Model details: 27 of 50 open</title></rect>
+<text x="582" y="193" font-size="12" fill="#1f2328">36%</text>
+<text x="260" y="223" font-size="13" text-anchor="end" fill="#1f2328">Training data</text>
+<rect x="272.0" y="212" width="100.0" height="14" rx="3" fill="#0aac23"><title>Training data: 17 of 50 pass</title></rect>
+<rect x="374.0" y="212" width="22.0" height="14" rx="3" fill="#fbb315"><title>Training data: 4 of 50 weak</title></rect>
+<rect x="398.0" y="212" width="174.0" height="14" rx="3" fill="#dc3c3d"><title>Training data: 29 of 50 open</title></rect>
+<text x="582" y="223" font-size="12" fill="#1f2328">34%</text>
+<text x="260" y="253" font-size="13" text-anchor="end" fill="#1f2328">Contact &amp; accountability</text>
+<rect x="272.0" y="242" width="58.0" height="14" rx="3" fill="#0aac23"><title>Contact &amp; accountability: 10 of 50 pass</title></rect>
+<rect x="332.0" y="242" width="240.0" height="14" rx="3" fill="#dc3c3d"><title>Contact &amp; accountability: 40 of 50 open</title></rect>
+<text x="582" y="253" font-size="12" fill="#1f2328">20%</text>
+<text x="260" y="283" font-size="13" text-anchor="end" fill="#1f2328">Intended use</text>
+<rect x="272.0" y="272" width="52.0" height="14" rx="3" fill="#0aac23"><title>Intended use: 9 of 50 pass</title></rect>
+<rect x="326.0" y="272" width="34.0" height="14" rx="3" fill="#fbb315"><title>Intended use: 6 of 50 weak</title></rect>
+<rect x="362.0" y="272" width="210.0" height="14" rx="3" fill="#dc3c3d"><title>Intended use: 35 of 50 open</title></rect>
+<text x="582" y="283" font-size="12" fill="#1f2328">18%</text>
+<text x="260" y="313" font-size="13" text-anchor="end" fill="#1f2328">Risks &amp; limitations</text>
+<rect x="272.0" y="302" width="46.0" height="14" rx="3" fill="#0aac23"><title>Risks &amp; limitations: 8 of 50 pass</title></rect>
+<rect x="320.0" y="302" width="28.0" height="14" rx="3" fill="#fbb315"><title>Risks &amp; limitations: 5 of 50 weak</title></rect>
+<rect x="350.0" y="302" width="222.0" height="14" rx="3" fill="#dc3c3d"><title>Risks &amp; limitations: 37 of 50 open</title></rect>
+<text x="582" y="313" font-size="12" fill="#1f2328">16%</text>
+<text x="260" y="343" font-size="13" text-anchor="end" fill="#1f2328">Out-of-scope use</text>
+<rect x="272.0" y="332" width="4.0" height="14" rx="3" fill="#0aac23"><title>Out-of-scope use: 1 of 50 pass</title></rect>
+<rect x="278.0" y="332" width="34.0" height="14" rx="3" fill="#fbb315"><title>Out-of-scope use: 6 of 50 weak</title></rect>
+<rect x="314.0" y="332" width="258.0" height="14" rx="3" fill="#dc3c3d"><title>Out-of-scope use: 43 of 50 open</title></rect>
+<text x="582" y="343" font-size="12" fill="#1f2328">2%</text>
+<text x="260" y="373" font-size="13" text-anchor="end" fill="#1f2328">Subgroup (disaggregated) results</text>
+<rect x="272.0" y="362" width="4.0" height="14" rx="3" fill="#0aac23"><title>Subgroup (disaggregated) results: 1 of 50 pass</title></rect>
+<rect x="278.0" y="362" width="4.0" height="14" rx="3" fill="#fbb315"><title>Subgroup (disaggregated) results: 1 of 50 weak</title></rect>
+<rect x="284.0" y="362" width="288.0" height="14" rx="3" fill="#dc3c3d"><title>Subgroup (disaggregated) results: 48 of 50 open</title></rect>
+<text x="582" y="373" font-size="12" fill="#1f2328">2%</text>
+<text x="260" y="403" font-size="13" text-anchor="end" fill="#1f2328">Environmental impact</text>
+<rect x="272.0" y="392" width="22.0" height="14" rx="3" fill="#fbb315"><title>Environmental impact: 4 of 50 weak</title></rect>
+<rect x="296.0" y="392" width="276.0" height="14" rx="3" fill="#dc3c3d"><title>Environmental impact: 46 of 50 open</title></rect>
+<text x="582" y="403" font-size="12" fill="#1f2328">0%</text>
+<text x="260" y="433" font-size="13" text-anchor="end" fill="#1f2328">Human oversight &amp; recommendations</text>
+<rect x="272.0" y="422" width="10.0" height="14" rx="3" fill="#fbb315"><title>Human oversight &amp; recommendations: 2 of 50 weak</title></rect>
+<rect x="284.0" y="422" width="288.0" height="14" rx="3" fill="#dc3c3d"><title>Human oversight &amp; recommendations: 48 of 50 open</title></rect>
+<text x="582" y="433" font-size="12" fill="#1f2328">0%</text>
+<text x="260" y="463" font-size="13" text-anchor="end" fill="#1f2328">Privacy &amp; personal data</text>
+<rect x="272.0" y="452" width="10.0" height="14" rx="3" fill="#fbb315"><title>Privacy &amp; personal data: 2 of 50 weak</title></rect>
+<rect x="284.0" y="452" width="288.0" height="14" rx="3" fill="#dc3c3d"><title>Privacy &amp; personal data: 48 of 50 open</title></rect>
+<text x="582" y="463" font-size="12" fill="#1f2328">0%</text>
+</svg>

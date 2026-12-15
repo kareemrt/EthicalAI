@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="486" viewBox="0 0 600 486" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="cardlint score 100 of 100, grade A">
+<rect x=".5" y=".5" width="599" height="485" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="64" cy="62" r="40" fill="none" stroke="#eaeef2" stroke-width="9"/>
+<circle cx="64" cy="62" r="40" fill="none" stroke="#0aac23" stroke-width="9" stroke-linecap="round" stroke-dasharray="251.3 251.3" transform="rotate(-90 64 62)"/>
+<text x="64" y="70" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">100</text>
+<text x="124" y="48" font-size="20" font-weight="700" fill="#1f2328">Grade A</text>
+<text x="124" y="72" font-size="14" fill="#656d76">good_card.md</text>
+<text x="124" y="94" font-size="13" fill="#656d76">13 pass · 0 weak · 0 open · 13 checks</text>
+<line x1="20" y1="114" x2="580" y2="114" stroke="#eaeef2"/>
+<circle cx="30" cy="128" r="5" fill="#0aac23"/>
+<text x="44" y="132" font-size="13" fill="#1f2328">Model details</text>
+<text x="330" y="132" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="123" width="113.3" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="123" width="113.3" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="154" r="5" fill="#0aac23"/>
+<text x="44" y="158" font-size="13" fill="#1f2328">Intended use</text>
+<text x="330" y="158" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="149" width="170.0" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="149" width="170.0" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="180" r="5" fill="#0aac23"/>
+<text x="44" y="184" font-size="13" fill="#1f2328">Out-of-scope use</text>
+<text x="330" y="184" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="175" width="113.3" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="175" width="113.3" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="206" r="5" fill="#0aac23"/>
+<text x="44" y="210" font-size="13" fill="#1f2328">Training data</text>
+<text x="330" y="210" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="201" width="141.7" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="201" width="141.7" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="232" r="5" fill="#0aac23"/>
+<text x="44" y="236" font-size="13" fill="#1f2328">Evaluation results</text>
+<text x="330" y="236" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="227" width="170.0" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="227" width="170.0" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="258" r="5" fill="#0aac23"/>
+<text x="44" y="262" font-size="13" fill="#1f2328">Subgroup (disaggregated) results</text>
+<text x="330" y="262" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="253" width="141.7" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="253" width="141.7" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="284" r="5" fill="#0aac23"/>
+<text x="44" y="288" font-size="13" fill="#1f2328">Risks &amp; limitations</text>
+<text x="330" y="288" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="279" width="170.0" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="279" width="170.0" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="310" r="5" fill="#0aac23"/>
+<text x="44" y="314" font-size="13" fill="#1f2328">Human oversight &amp; recommendations</text>
+<text x="330" y="314" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="305" width="113.3" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="305" width="113.3" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="336" r="5" fill="#0aac23"/>
+<text x="44" y="340" font-size="13" fill="#1f2328">Environmental impact</text>
+<text x="330" y="340" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="331" width="70.8" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="331" width="70.8" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="362" r="5" fill="#0aac23"/>
+<text x="44" y="366" font-size="13" fill="#1f2328">Privacy &amp; personal data</text>
+<text x="330" y="366" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="357" width="70.8" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="357" width="70.8" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="388" r="5" fill="#0aac23"/>
+<text x="44" y="392" font-size="13" fill="#1f2328">License</text>
+<text x="330" y="392" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="383" width="70.8" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="383" width="70.8" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="414" r="5" fill="#0aac23"/>
+<text x="44" y="418" font-size="13" fill="#1f2328">Contact &amp; accountability</text>
+<text x="330" y="418" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="409" width="70.8" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="409" width="70.8" height="6" rx="3" fill="#0aac23"/>
+<circle cx="30" cy="440" r="5" fill="#0aac23"/>
+<text x="44" y="444" font-size="13" fill="#1f2328">No absolute claims</text>
+<text x="330" y="444" font-size="12" font-weight="600" fill="#656d76">PASS</text>
+<rect x="410" y="435" width="70.8" height="6" rx="3" fill="#eaeef2"/>
+<rect x="410" y="435" width="70.8" height="6" rx="3" fill="#0aac23"/>
+</svg>

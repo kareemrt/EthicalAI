@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-15",
+  "n": 50,
+  "rows": [
+    {
+      "title": "Model details",
+      "pass": 18,
+      "weak": 5,
+      "open": 27
+    },
+    {
+      "title": "Intended use",
+      "pass": 9,
+      "weak": 6,
+      "open": 35
+    },
+    {
+      "title": "Out-of-scope use",
+      "pass": 1,
+      "weak": 6,
+      "open": 43
+    },
+    {
+      "title": "Training data",
+      "pass": 17,
+      "weak": 4,
+      "open": 29
+    },
+    {
+      "title": "Evaluation results",
+      "pass": 21,
+      "weak": 6,
+      "open": 23
+    },
+    {
+      "title": "Subgroup (disaggregated) results",
+      "pass": 1,
+      "weak": 1,
+      "open": 48
+    },
+    {
+      "title": "Risks & limitations",
+      "pass": 8,
+      "weak": 5,
+      "open": 37
+    },
+    {
+      "title": "Human oversight & recommendations",
+      "pass": 0,
+      "weak": 2,
+      "open": 48
+    },
+    {
+      "title": "Environmental impact",
+      "pass": 0,
+      "weak": 4,
+      "open": 46
+    },
+    {
+      "title": "Privacy & personal data",
+      "pass": 0,
+      "weak": 2,
+      "open": 48
+    },
+    {
+      "title": "License",
+      "pass": 48,
+      "weak": 0,
+      "open": 2
+    },
+    {
+      "title": "Contact & accountability",
+      "pass": 10,
+      "weak": 0,
+      "open": 40
+    },
+    {
+      "title": "No absolute claims",
+      "pass": 50,
+      "weak": 0,
+      "open": 0
+    }
+  ],
+  "median": 26,
+  "cards": {
+    "hf:sentence-transformers/all-MiniLM-L6-v2": 30,
+    "hf:autogluon/chronos-2": 27,
+    "hf:argmaxinc/whisperkit-coreml": 10,
+    "hf:cross-encoder/ms-marco-MiniLM-L6-v2": 26,
+    "hf:BAAI/bge-small-en-v1.5": 26,
+    "hf:BAAI/bge-m3": 27,
+    "hf:Comfy-Org/MiniMax-H3": 10,
+    "hf:openai-community/gpt2": 65,
+    "hf:unsloth/Qwen4-35B-A3B-GGUF": 40,
+    "hf:google-bert/bert-base-uncased": 61,
+    "hf:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": 13,
+    "hf:BAAI/bge-large-en-v1.5": 26,
+    "hf:sentence-transformers/all-mpnet-base-v2": 30,
+    "hf:Qwen/Qwen3-4B-Instruct-2507": 29,
+    "hf:jonatasgrosman/wav2vec2-large-xlsr-53-japanese": 26,
+    "hf:openai/clip-vit-base-patch32": 72,
+    "hf:google-t5/t5-small": 64,
+    "hf:deepseek-ai/DeepSeek-V3.2": 24,
+    "hf:Comfy-Org/Z-Image-Turbo": 10,
+    "hf:microsoft/Florence-2-base": 29,
+    "hf:Comfy-Org/Wan-2.2": 10,
+    "hf:hexgrad/Kokoro-82M": 25,
+    "hf:ai-coustics/quail-voice-focus": 13,
+    "hf:Alibaba-NLP/gte-multilingual-base": 19,
+    "hf:BAAI/bge-reranker-v2-m3": 21,
+    "hf:Qwen/Qwen3-14B": 21,
+    "hf:amazon/chronos-2": 27,
+    "hf:Qwen/Qwen3-0.6B": 17,
+    "hf:audio-cpp/audio.cpp-gguf": 15,
+    "hf:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": 21,
+    "hf:intfloat/multilingual-e5-small": 41,
+    "hf:Comfy-Org/Qwen-Image-2.1": 10,
+    "hf:unsloth/Qwen3.8-27B-GGUF": 23,
+    "hf:Systran/faster-whisper-small": 10,
+    "hf:ibm-granite/granite-embedding-small-english-r2": 58,
+    "hf:nomic-ai/nomic-embed-text-v1.5": 25,
+    "hf:sentence-transformers/paraphrase-multilingual-mpnet-base-v2": 13,
+    "hf:BAAI/bge-base-en-v1.5": 26,
+    "hf:unsloth/Inkling-2-Mini-GGUF": 58,
+    "hf:ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF": 33,
+    "hf:jesdga/Qwen3.8-Flash-Next-Basalt": 10,
+    "hf:facebook/contriever": 5,
+    "hf:intfloat/multilingual-e5-large": 41,
+    "hf:unsloth/Qwen3.8-Flash-Next-GGUF": 34,
+    "hf:FacebookAI/xlm-roberta-base": 45,
+    "hf:FacebookAI/roberta-base": 61,
+    "hf:Bingsu/adetailer": 19,
+    "hf:Snowflake/snowflake-arctic-embed-l-v2.0": 26,
+    "hf:OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF": 21,
+    "hf:google/vit-base-patch16-224": 61
+  }
+}
