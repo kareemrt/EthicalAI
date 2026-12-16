@@ -1,0 +1,30 @@
+Alex Doe
+alex@example.org
+16 December 2026
+
+To: Northwind Bank
+Re: Request for human review and explanation of an automated decision (GDPR Arts. 15 and 22) | Ref. APP-55120
+
+To whom it may concern,
+
+On 2 December 2026, Northwind Bank declined my loan application using an automated scoring system. I am writing to exercise my rights under Articles 15 and 22 of the EU General Data Protection Regulation (GDPR).
+
+Article 22(3) GDPR entitles me to obtain human intervention, to express my point of view and to contest a decision based solely on automated processing. Article 15(1)(h) entitles me to meaningful information about the logic involved and the significance and envisaged consequences of such processing.
+
+My point of view: The decision relied on an income figure of €2,100/month. My actual net income is €4,100/month, as shown in the payslips I submitted.
+
+I request that you:
+
+1. Have the decision reviewed by a person with the authority and competence to change it, taking into account the points I raise in this letter.
+2. Provide meaningful information about the logic involved, including the main factors that led to this outcome in my case.
+3. Provide a copy of the personal data you used to make the decision, and its source (Art. 15(1) and 15(1)(g)).
+4. Correct any inaccurate personal data you hold about me (Art. 16).
+
+You are required to respond within one month of receipt (Art. 12(3)), extendable by two further months only if you inform me of the extension and the reasons within the first month. I therefore expect your full response by 16 January 2027.
+
+If I do not receive an adequate response, I may lodge a complaint with my national data protection authority (Art. 77 GDPR).
+
+Please confirm receipt of this request.
+
+Sincerely,
+Alex Doe

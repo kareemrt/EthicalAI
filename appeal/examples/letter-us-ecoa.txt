@@ -1,0 +1,27 @@
+Sam Rivera
+sam@example.org
+16 December 2026
+
+To: Acme Credit
+Re: Request for statement of specific reasons for adverse action (Regulation B, 12 CFR 1002.9)
+
+To whom it may concern,
+
+On 28 November 2026, Acme Credit denied my credit card application. I am writing to exercise my rights under the Equal Credit Opportunity Act (15 U.S.C. 1691(d)) and Regulation B (12 CFR 1002.9).
+
+Regulation B requires a creditor to provide a statement of the specific principal reasons for adverse action upon request made within 60 days of notification. Statements that the action was based on internal standards or a failure to achieve a qualifying score are insufficient (12 CFR 1002.9(b)(2)). The requirement applies regardless of whether the decision was made by a person or a complex algorithm.
+
+I request that you:
+
+1. Provide a written statement of the specific principal reasons for the adverse action taken on my application.
+2. Identify any consumer reporting agency whose report was used, so I can obtain and check it.
+3. Reconsider my application if any of the information relied on was inaccurate.
+
+You are required to respond within 30 days of receiving this request (12 CFR 1002.9(a)(2)(ii)). I therefore expect your full response by 15 January 2027.
+
+If I do not receive an adequate response, I may submit a complaint to the Consumer Financial Protection Bureau and my state attorney general.
+
+Please confirm receipt of this request.
+
+Sincerely,
+Sam Rivera

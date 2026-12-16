@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appeal – contest an automated decision</title>
+<style>
+:root{--bg:#f7f6f3;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e3e1dc;--accent:#2f5d50;--accent-ink:#fff;--warn:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1d1d20;--ink:#ececee;--mute:#9a9aa2;--line:#2e2e33;--accent:#7fc2ad;--accent-ink:#10201b;--warn:#e0a85a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1080px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--mute);margin:0 0 28px;max-width:62ch}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:0 0 12px}
+label{display:block;font-size:13px;color:var(--mute);margin:12px 0 4px}
+input,select,textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+textarea{min-height:72px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rights{display:grid;gap:8px;margin-top:8px}
+.right{text-align:left;width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.right[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.right b{display:block}.right small{color:var(--mute)}
+.when{font-size:13px;color:var(--mute);margin:10px 0 0}
+.note{font-size:13px;color:var(--warn);margin:6px 0 0}
+pre{white-space:pre-wrap;font:14px/1.6 ui-serif,Georgia,serif;margin:0}
+.bar{display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+.bar span{margin-right:auto;font-size:13px;color:var(--mute)}
+button.act{font:inherit;font-size:14px;border:0;border-radius:8px;padding:7px 14px;background:var(--accent);color:var(--accent-ink);cursor:pointer}
+footer{margin-top:24px;font-size:12px;color:var(--mute)}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Appeal</h1>
+  <p class="lede">An algorithm said no? Find the rights that apply, generate a request that cites the law, and know when the reply is due. Runs entirely in your browser. Nothing you type is sent anywhere.</p>
+  <div class="grid">
+    <section>
+      <h2>1 · Your situation</h2>
+      <div class="row">
+        <div><label for="where">Where you are</label><select id="where"></select></div>
+        <div><label for="about">What was decided</label><select id="about"></select></div>
+      </div>
+      <div class="rights" id="rights"></div>
+      <p class="when" id="when"></p><p class="note" id="note"></p>
+
+      <h2 style="margin-top:24px">2 · The facts</h2>
+      <label for="org">Organisation</label><input id="org" placeholder="Northwind Bank">
+      <label for="decision">What they did (completes “On [date], [org] …”)</label><input id="decision" placeholder="declined my loan application using an automated scoring system">
+      <div class="row">
+        <div><label for="decision_date">Date of decision</label><input id="decision_date" placeholder="2 December 2026"></div>
+        <div><label for="ref">Reference (optional)</label><input id="ref" placeholder="APP-55120"></div>
+      </div>
+      <label for="statement">Your point of view (optional)</label><textarea id="statement" placeholder="My income figure was wrong: I earn €4,100/month, not €2,100."></textarea>
+      <div class="row">
+        <div><label for="name">Your name</label><input id="name"></div>
+        <div><label for="sent">Sending on</label><input id="sent" type="date"></div>
+      </div>
+      <label for="contact">Your address or email</label><input id="contact">
+    </section>
+    <section>
+      <div class="bar"><span id="due"></span><button class="act" id="copy">Copy</button><button class="act" id="save">Download</button></div>
+      <pre id="letter"></pre>
+    </section>
+  </div>
+  <footer>Rights catalogue reviewed <span id="reviewed"></span>. This is a drafting aid, not legal advice. Check that the law applies to you. <span id="src"></span></footer>
+</main>
+<script>
+const DATA = {"reviewed": "2026-12", "domains": ["credit", "employment", "housing", "insurance", "platform", "benefits", "education", "healthcare", "other"], "regions": {"eu": "European Union / EEA", "uk": "United Kingdom", "us": "United States (federal)", "us-ca": "California, US", "us-co": "Colorado, US", "us-nyc": "New York City, US"}, "template": "{name}\n{contact}\n{today}\n\nTo: {org}\nRe: {subject}{ref_line}\n\nTo whom it may concern,\n\nOn {decision_date}, {org} {decision}. I am writing to exercise my rights under {law}.\n\n{basis}{statement}\n\nI request that you:\n\n{asks}\n\n{clock_sentence} I therefore expect your full response by {due}.\n\nIf I do not receive an adequate response, I may {escalate}\n\nPlease confirm receipt of this request.\n\nSincerely,\n{name}\n", "rights": [{"id": "eu-gdpr-adm", "title": "Contest an automated decision", "region": "eu", "domains": ["*"], "when": "A decision with legal or similarly significant effect on you was made solely by automated means (including profiling), e.g. an online loan refusal or automated job rejection.", "law": "Articles 15 and 22 of the EU General Data Protection Regulation (GDPR)", "subject": "Request for human review and explanation of an automated decision (GDPR Arts. 15 and 22)", "basis": "Article 22(3) GDPR entitles me to obtain human intervention, to express my point of view and to contest a decision based solely on automated processing. Article 15(1)(h) entitles me to meaningful information about the logic involved and the significance and envisaged consequences of such processing.", "asks": ["Have the decision reviewed by a person with the authority and competence to change it, taking into account the points I raise in this letter.", "Provide meaningful information about the logic involved, including the main factors that led to this outcome in my case.", "Provide a copy of the personal data you used to make the decision, and its source (Art. 15(1) and 15(1)(g)).", "Correct any inaccurate personal data you hold about me (Art. 16)."], "clock": {"n": 1, "unit": "month", "statutory": true, "label": "one month of receipt (Art. 12(3)), extendable by two further months only if you inform me of the extension and the reasons within the first month"}, "escalate": "lodge a complaint with my national data protection authority (Art. 77 GDPR).", "escalate_link": "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en", "sources": ["https://eur-lex.europa.eu/eli/reg/2016/679/oj"]}, {"id": "uk-gdpr-adm", "title": "Contest an automated decision", "region": "uk", "domains": ["*"], "when": "A significant decision about you was made by solely automated means, e.g. an automated credit, insurance or recruitment decision.", "law": "Articles 15 and 22 of the UK GDPR (Articles 22A to 22D as amended by the Data (Use and Access) Act 2025, where in force)", "subject": "Request for human review and explanation of an automated decision (UK GDPR)", "basis": "The UK GDPR requires safeguards where significant decisions are taken by solely automated means, including the right to make representations, to obtain human intervention and to contest the decision. Article 15 entitles me to meaningful information about the logic involved in automated decision-making about me.", "asks": ["Have the decision reconsidered by a person with the authority to change it, taking into account the representations in this letter.", "Explain the logic involved and the main factors that led to this outcome in my case.", "Provide a copy of the personal data used to make the decision and where it came from.", "Correct any inaccurate personal data you hold about me."], "clock": {"n": 1, "unit": "month", "statutory": true, "label": "one month of receipt, extendable by up to two further months for complex requests"}, "escalate": "complain to the Information Commissioner's Office (ICO).", "escalate_link": "https://ico.org.uk/make-a-complaint/", "sources": ["https://ico.org.uk/for-the-public/"]}, {"id": "eu-ai-act-86", "title": "Explanation of a decision made with a high-risk AI system", "region": "eu", "domains": ["credit", "employment", "insurance", "benefits", "education", "healthcare"], "when": "A deployer used a high-risk AI system (EU AI Act Annex III, e.g. credit scoring, hiring, access to public benefits) to make or support a decision that adversely affects your health, safety or fundamental rights.", "law": "Article 86 of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689)", "subject": "Request for an explanation of an individual decision (EU AI Act Art. 86)", "basis": "Article 86 of the AI Act gives affected persons the right to obtain from the deployer clear and meaningful explanations of the role of a high-risk AI system in the decision-making procedure and of the main elements of the decision taken.", "asks": ["Confirm whether a high-risk AI system was used in making this decision, and identify it.", "Explain the role the AI system played in the decision-making procedure.", "Explain the main elements of the decision taken in my case."], "clock": {"n": 30, "unit": "day", "statutory": false, "label": "a reasonable period; this letter proposes 30 days"}, "escalate": "complain to the competent national market surveillance authority (Art. 85 AI Act) and, where personal data is involved, to my data protection authority.", "escalate_link": "https://artificialintelligenceact.eu/article/85/", "notes": "Art. 86 applies once high-risk obligations apply to the system in question. The EU has proposed adjusting that timeline; check the current status before relying on it alone. Pair with eu-gdpr-adm, which already applies.", "sources": ["https://eur-lex.europa.eu/eli/reg/2024/1689/oj"]}, {"id": "eu-dsa-appeal", "title": "Appeal a content-moderation or account decision", "region": "eu", "domains": ["platform"], "when": "An online platform removed your content, restricted visibility, or suspended or terminated your account (often by automated moderation).", "law": "Articles 17, 20 and 21 of the EU Digital Services Act (Regulation (EU) 2022/2065)", "subject": "Internal complaint against a moderation decision (DSA Art. 20)", "basis": "Article 17 DSA requires a clear and specific statement of reasons for this restriction, including whether automated means were used. Article 20 entitles me to lodge a complaint through your internal complaint-handling system, which must be decided under the supervision of appropriately qualified staff and not solely by automated means (Art. 20(6)).", "asks": ["Treat this letter as a complaint under Article 20 DSA and reverse the decision without undue delay if it was not justified.", "Provide the statement of reasons required by Article 17, including the specific rule relied on and whether automated means were used to detect or decide.", "Ensure the complaint is reviewed by qualified staff and not solely by automated means.", "Inform me of the outcome and of the out-of-court dispute settlement options available under Article 21."], "clock": {"n": 14, "unit": "day", "statutory": false, "label": "a timely manner (Art. 20(4)); this letter proposes 14 days"}, "escalate": "refer the dispute to a certified out-of-court dispute settlement body (Art. 21 DSA) or complain to my national Digital Services Coordinator (Art. 53).", "escalate_link": "https://digital-strategy.ec.europa.eu/en/policies/dsa-out-of-court-dispute-settlement", "your_deadline": "Platforms must accept complaints for at least six months after the decision.", "sources": ["https://eur-lex.europa.eu/eli/reg/2022/2065/oj"]}, {"id": "us-ecoa-reasons", "title": "Get the specific reasons for a credit denial", "region": "us", "domains": ["credit"], "when": "A lender denied your credit application, revoked or reduced credit, or refused to grant credit on the terms you asked for, and did not give specific reasons.", "law": "the Equal Credit Opportunity Act (15 U.S.C. 1691(d)) and Regulation B (12 CFR 1002.9)", "subject": "Request for statement of specific reasons for adverse action (Regulation B, 12 CFR 1002.9)", "basis": "Regulation B requires a creditor to provide a statement of the specific principal reasons for adverse action upon request made within 60 days of notification. Statements that the action was based on internal standards or a failure to achieve a qualifying score are insufficient (12 CFR 1002.9(b)(2)). The requirement applies regardless of whether the decision was made by a person or a complex algorithm.", "asks": ["Provide a written statement of the specific principal reasons for the adverse action taken on my application.", "Identify any consumer reporting agency whose report was used, so I can obtain and check it.", "Reconsider my application if any of the information relied on was inaccurate."], "clock": {"n": 30, "unit": "day", "statutory": true, "label": "30 days of receiving this request (12 CFR 1002.9(a)(2)(ii))"}, "escalate": "submit a complaint to the Consumer Financial Protection Bureau and my state attorney general.", "escalate_link": "https://www.consumerfinance.gov/complaint/", "your_deadline": "Send this within 60 days of the adverse action notice.", "sources": ["https://www.ecfr.gov/current/title-12/chapter-X/part-1002/section-1002.9"]}, {"id": "us-fcra-dispute", "title": "Get and dispute the report behind an adverse decision", "region": "us", "domains": ["credit", "employment", "housing", "insurance"], "when": "You were denied credit, a job, an apartment or insurance (or got worse terms) based in part on a consumer report, such as a credit report, tenant screening or background check. Send this to the reporting agency named in the adverse action notice.", "law": "the Fair Credit Reporting Act (15 U.S.C. 1681j, 1681m and 1681i)", "subject": "Request for free file disclosure and dispute of inaccurate information (FCRA)", "basis": "Because adverse action was taken against me based on a report you supplied, I am entitled to a free copy of my file if I request it within 60 days (15 U.S.C. 1681j(b), 1681m(a)). Under 15 U.S.C. 1681i you must conduct a reasonable reinvestigation of any information I dispute, free of charge, and record its current status or delete it.", "asks": ["Send me a free copy of my complete file, including the sources of the information.", "Reinvestigate the following information, which I dispute as inaccurate or incomplete: [describe each item and why it is wrong].", "Correct or delete any information you cannot verify, and notify me of the results."], "clock": {"n": 30, "unit": "day", "statutory": true, "label": "30 days of receiving a dispute (15 U.S.C. 1681i(a)(1))"}, "escalate": "submit a complaint to the Consumer Financial Protection Bureau and consider my remedies under 15 U.S.C. 1681n and 1681o.", "escalate_link": "https://www.consumerfinance.gov/complaint/", "your_deadline": "Request the free copy within 60 days of the adverse action notice.", "sources": ["https://www.ftc.gov/legal-library/browse/statutes/fair-credit-reporting-act"]}, {"id": "us-ca-ccpa", "title": "Find out what data and automation were used about you", "region": "us-ca", "domains": ["*"], "when": "A business covered by the CCPA made or supported a decision about you (California residents), and you want the personal information it holds and how automated decision-making technology was used.", "law": "the California Consumer Privacy Act as amended by the CPRA (Cal. Civ. Code 1798.100 et seq.) and its regulations", "subject": "Consumer request to know and to correct (CCPA)", "basis": "Under Cal. Civ. Code 1798.110 I have the right to know the specific pieces and categories of personal information you have collected about me and their sources. Under 1798.106 I have the right to correct inaccurate information. Under the California Privacy Protection Agency's regulations on automated decisionmaking technology, businesses using it for significant decisions must also explain how it was used, as those rules take effect.", "asks": ["Disclose the specific pieces and categories of personal information you hold about me, the sources, and the purposes for which it was used.", "Explain whether and how automated decisionmaking technology was used in the decision about me, and how I can appeal it to a human reviewer.", "Correct any inaccurate personal information you hold about me."], "clock": {"n": 45, "unit": "day", "statutory": true, "label": "45 days of receipt, extendable once by a further 45 days with notice (Cal. Civ. Code 1798.130)"}, "escalate": "file a complaint with the California Privacy Protection Agency or the California Attorney General.", "escalate_link": "https://cppa.ca.gov/webapplications/complaint", "notes": "Most ADMT duties in the CPPA regulations apply from January 1, 2027.", "sources": ["https://cppa.ca.gov/regulations/"]}, {"id": "us-co-ai-act", "title": "Appeal an adverse high-risk AI decision", "region": "us-co", "domains": ["credit", "employment", "housing", "insurance", "education", "healthcare", "benefits", "other"], "when": "A high-risk AI system was a substantial factor in an adverse consequential decision about you in Colorado (education, employment, lending, essential government services, healthcare, housing, insurance or legal services).", "law": "the Colorado Artificial Intelligence Act (C.R.S. 6-1-1701 et seq.)", "subject": "Request for reasons, data correction and appeal of an adverse consequential decision (C.R.S. 6-1-1703)", "basis": "C.R.S. 6-1-1703(4) requires a deployer making an adverse consequential decision with a high-risk AI system to give me a statement of the principal reasons, including how the AI system contributed and the type and source of data it processed; an opportunity to correct incorrect personal data; and an opportunity to appeal, with human review if technically feasible.", "asks": ["Provide the principal reason or reasons for the decision, the degree and manner in which the AI system contributed, and the type and sources of data it processed.", "Allow me to correct any incorrect personal data the system used.", "Treat this letter as my appeal and have the decision reviewed by a human."], "clock": {"n": 30, "unit": "day", "statutory": false, "label": "a reasonable period; this letter proposes 30 days"}, "escalate": "report the matter to the Colorado Attorney General, who enforces the Act.", "escalate_link": "https://coag.gov/file-complaint/", "notes": "The Act's start date was postponed to June 30, 2026, and lawmakers have debated further changes. Check the current status.", "sources": ["https://leg.colorado.gov/bills/sb24-205"]}, {"id": "us-nyc-aedt", "title": "Ask how an automated hiring tool assessed you", "region": "us-nyc", "domains": ["employment"], "when": "An employer or employment agency used an automated employment decision tool (AEDT) to screen you for a job or promotion in New York City.", "law": "New York City Local Law 144 of 2021 (N.Y.C. Admin. Code 20-870 et seq.) and its rules (6 RCNY 5-300 et seq.)", "subject": "Request for information about an automated employment decision tool (NYC Local Law 144)", "basis": "Local Law 144 requires an employer using an automated employment decision tool to publish a bias audit summary, to notify candidates of its use and of the job qualifications it assesses, to allow candidates to request an alternative selection process or accommodation, and, on written request, to disclose the type of data collected, its source and the data retention policy within 30 days.", "asks": ["Disclose the type of data collected for the automated employment decision tool, the source of that data, and your data retention policy.", "Tell me where your most recent bias audit summary for the tool is published.", "Consider my application through an alternative selection process or with a reasonable accommodation."], "clock": {"n": 30, "unit": "day", "statutory": true, "label": "30 days of a written request (N.Y.C. Admin. Code 20-871(b)(3))"}, "escalate": "file a complaint with the NYC Department of Consumer and Worker Protection.", "escalate_link": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page", "sources": ["https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-updated/"]}]};
+const $ = id => document.getElementById(id);
+const FIELDS = ["org","decision","decision_date","ref","statement","name","contact","sent"];
+let current = null;
+
+const covers = (r, w) => w === r || w.startsWith(r + "-");
+const fmt = d => d.toLocaleDateString("en-GB", {day:"numeric", month:"long", year:"numeric", timeZone:"UTC"});
+const plural = c => `${c.n} ${c.unit}${c.n === 1 ? "" : "s"}`;
+function addPeriod(d, n, unit) {
+  if (unit === "day") return new Date(d.getTime() + n * 864e5);
+  const m = d.getUTCMonth() + n, y = d.getUTCFullYear() + Math.floor(m / 12), mm = ((m % 12) + 12) % 12;
+  const last = new Date(Date.UTC(y, mm + 1, 0)).getUTCDate();
+  return new Date(Date.UTC(y, mm, Math.min(d.getUTCDate(), last)));
+}
+const fill = (t, v) => t.replace(/\{(\w+)\}/g, (m, k) => k in v ? v[k] : m);
+
+function render() {
+  const r = current; if (!r) { $("letter").textContent = "No rights in the catalogue match this situation yet."; $("due").textContent = ""; return; }
+  const f = Object.fromEntries(FIELDS.map(k => [k, $(k).value.trim()]));
+  const sent = f.sent ? new Date(f.sent + "T00:00:00Z") : new Date();
+  const due = addPeriod(sent, r.clock.n, r.clock.unit);
+  const v = {
+    name: f.name || "[Your name]", contact: f.contact || "[Your address / email]", today: fmt(sent),
+    org: f.org || "[Organisation]", subject: r.subject, ref_line: f.ref ? ` | Ref. ${f.ref}` : "",
+    decision_date: f.decision_date || "[date of decision]", decision: (f.decision || "[what they did]").replace(/\.$/, ""),
+    law: r.law, basis: r.basis, statement: f.statement ? `\n\nMy point of view: ${f.statement}` : "",
+    asks: r.asks.map((a, i) => `${i + 1}. ${a}`).join("\n"),
+    clock_sentence: r.clock.statutory ? `You are required to respond within ${r.clock.label}.` : `Please respond within ${plural(r.clock)}.`,
+    due: fmt(due), escalate: r.escalate,
+  };
+  $("letter").textContent = fill(DATA.template, v);
+  $("due").textContent = `Reply due ${fmt(due)} · ${r.clock.statutory ? "statutory deadline" : "suggested deadline"}`;
+}
+
+function list() {
+  const w = $("where").value, a = $("about").value;
+  const hits = DATA.rights.filter(r => covers(r.region, w) && (r.domains.includes("*") || r.domains.includes(a)));
+  if (!hits.includes(current)) current = hits[0] || null;
+  $("rights").replaceChildren(...hits.map(r => {
+    const b = document.createElement("button");
+    b.className = "right"; b.setAttribute("aria-pressed", r === current);
+    b.innerHTML = `<b></b><small></small>`;
+    b.querySelector("b").textContent = r.title;
+    b.querySelector("small").textContent = `${DATA.regions[r.region]} · reply within ${plural(r.clock)}`;
+    b.onclick = () => { current = r; list(); };
+    return b;
+  }));
+  $("when").textContent = current ? `Use when: ${current.when}` : "";
+  $("note").textContent = current ? [current.your_deadline, current.notes].filter(Boolean).join(" ") : "";
+  $("src").innerHTML = current ? `Escalation: <a href="${current.escalate_link}" rel="noopener">${new URL(current.escalate_link).hostname}</a>` : "";
+  render();
+}
+
+for (const [k, label] of Object.entries(DATA.regions)) $("where").add(new Option(label, k));
+for (const d of DATA.domains) $("about").add(new Option(d[0].toUpperCase() + d.slice(1), d));
+$("sent").value = new Date().toISOString().slice(0, 10);
+$("reviewed").textContent = DATA.reviewed;
+$("where").onchange = $("about").onchange = list;
+FIELDS.forEach(k => $(k).addEventListener("input", render));
+$("copy").onclick = () => navigator.clipboard.writeText($("letter").textContent).then(() => { $("copy").textContent = "Copied"; setTimeout(() => $("copy").textContent = "Copy", 1200); });
+$("save").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([$("letter").textContent], {type: "text/plain"}));
+  a.download = `appeal-${current ? current.id : "letter"}.txt`; a.click();
+};
+list();
+</script>
+</body>
+</html>

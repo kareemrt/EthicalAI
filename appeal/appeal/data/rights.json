@@ -1,0 +1,301 @@
+{
+  "reviewed": "2026-12",
+  "domains": [
+    "credit",
+    "employment",
+    "housing",
+    "insurance",
+    "platform",
+    "benefits",
+    "education",
+    "healthcare",
+    "other"
+  ],
+  "regions": {
+    "eu": "European Union / EEA",
+    "uk": "United Kingdom",
+    "us": "United States (federal)",
+    "us-ca": "California, US",
+    "us-co": "Colorado, US",
+    "us-nyc": "New York City, US"
+  },
+  "template": "{name}\n{contact}\n{today}\n\nTo: {org}\nRe: {subject}{ref_line}\n\nTo whom it may concern,\n\nOn {decision_date}, {org} {decision}. I am writing to exercise my rights under {law}.\n\n{basis}{statement}\n\nI request that you:\n\n{asks}\n\n{clock_sentence} I therefore expect your full response by {due}.\n\nIf I do not receive an adequate response, I may {escalate}\n\nPlease confirm receipt of this request.\n\nSincerely,\n{name}\n",
+  "rights": [
+    {
+      "id": "eu-gdpr-adm",
+      "title": "Contest an automated decision",
+      "region": "eu",
+      "domains": [
+        "*"
+      ],
+      "when": "A decision with legal or similarly significant effect on you was made solely by automated means (including profiling), e.g. an online loan refusal or automated job rejection.",
+      "law": "Articles 15 and 22 of the EU General Data Protection Regulation (GDPR)",
+      "subject": "Request for human review and explanation of an automated decision (GDPR Arts. 15 and 22)",
+      "basis": "Article 22(3) GDPR entitles me to obtain human intervention, to express my point of view and to contest a decision based solely on automated processing. Article 15(1)(h) entitles me to meaningful information about the logic involved and the significance and envisaged consequences of such processing.",
+      "asks": [
+        "Have the decision reviewed by a person with the authority and competence to change it, taking into account the points I raise in this letter.",
+        "Provide meaningful information about the logic involved, including the main factors that led to this outcome in my case.",
+        "Provide a copy of the personal data you used to make the decision, and its source (Art. 15(1) and 15(1)(g)).",
+        "Correct any inaccurate personal data you hold about me (Art. 16)."
+      ],
+      "clock": {
+        "n": 1,
+        "unit": "month",
+        "statutory": true,
+        "label": "one month of receipt (Art. 12(3)), extendable by two further months only if you inform me of the extension and the reasons within the first month"
+      },
+      "escalate": "lodge a complaint with my national data protection authority (Art. 77 GDPR).",
+      "escalate_link": "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+      "sources": [
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      ]
+    },
+    {
+      "id": "uk-gdpr-adm",
+      "title": "Contest an automated decision",
+      "region": "uk",
+      "domains": [
+        "*"
+      ],
+      "when": "A significant decision about you was made by solely automated means, e.g. an automated credit, insurance or recruitment decision.",
+      "law": "Articles 15 and 22 of the UK GDPR (Articles 22A to 22D as amended by the Data (Use and Access) Act 2025, where in force)",
+      "subject": "Request for human review and explanation of an automated decision (UK GDPR)",
+      "basis": "The UK GDPR requires safeguards where significant decisions are taken by solely automated means, including the right to make representations, to obtain human intervention and to contest the decision. Article 15 entitles me to meaningful information about the logic involved in automated decision-making about me.",
+      "asks": [
+        "Have the decision reconsidered by a person with the authority to change it, taking into account the representations in this letter.",
+        "Explain the logic involved and the main factors that led to this outcome in my case.",
+        "Provide a copy of the personal data used to make the decision and where it came from.",
+        "Correct any inaccurate personal data you hold about me."
+      ],
+      "clock": {
+        "n": 1,
+        "unit": "month",
+        "statutory": true,
+        "label": "one month of receipt, extendable by up to two further months for complex requests"
+      },
+      "escalate": "complain to the Information Commissioner's Office (ICO).",
+      "escalate_link": "https://ico.org.uk/make-a-complaint/",
+      "sources": [
+        "https://ico.org.uk/for-the-public/"
+      ]
+    },
+    {
+      "id": "eu-ai-act-86",
+      "title": "Explanation of a decision made with a high-risk AI system",
+      "region": "eu",
+      "domains": [
+        "credit",
+        "employment",
+        "insurance",
+        "benefits",
+        "education",
+        "healthcare"
+      ],
+      "when": "A deployer used a high-risk AI system (EU AI Act Annex III, e.g. credit scoring, hiring, access to public benefits) to make or support a decision that adversely affects your health, safety or fundamental rights.",
+      "law": "Article 86 of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689)",
+      "subject": "Request for an explanation of an individual decision (EU AI Act Art. 86)",
+      "basis": "Article 86 of the AI Act gives affected persons the right to obtain from the deployer clear and meaningful explanations of the role of a high-risk AI system in the decision-making procedure and of the main elements of the decision taken.",
+      "asks": [
+        "Confirm whether a high-risk AI system was used in making this decision, and identify it.",
+        "Explain the role the AI system played in the decision-making procedure.",
+        "Explain the main elements of the decision taken in my case."
+      ],
+      "clock": {
+        "n": 30,
+        "unit": "day",
+        "statutory": false,
+        "label": "a reasonable period; this letter proposes 30 days"
+      },
+      "escalate": "complain to the competent national market surveillance authority (Art. 85 AI Act) and, where personal data is involved, to my data protection authority.",
+      "escalate_link": "https://artificialintelligenceact.eu/article/85/",
+      "notes": "Art. 86 applies once high-risk obligations apply to the system in question. The EU has proposed adjusting that timeline; check the current status before relying on it alone. Pair with eu-gdpr-adm, which already applies.",
+      "sources": [
+        "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      ]
+    },
+    {
+      "id": "eu-dsa-appeal",
+      "title": "Appeal a content-moderation or account decision",
+      "region": "eu",
+      "domains": [
+        "platform"
+      ],
+      "when": "An online platform removed your content, restricted visibility, or suspended or terminated your account (often by automated moderation).",
+      "law": "Articles 17, 20 and 21 of the EU Digital Services Act (Regulation (EU) 2022/2065)",
+      "subject": "Internal complaint against a moderation decision (DSA Art. 20)",
+      "basis": "Article 17 DSA requires a clear and specific statement of reasons for this restriction, including whether automated means were used. Article 20 entitles me to lodge a complaint through your internal complaint-handling system, which must be decided under the supervision of appropriately qualified staff and not solely by automated means (Art. 20(6)).",
+      "asks": [
+        "Treat this letter as a complaint under Article 20 DSA and reverse the decision without undue delay if it was not justified.",
+        "Provide the statement of reasons required by Article 17, including the specific rule relied on and whether automated means were used to detect or decide.",
+        "Ensure the complaint is reviewed by qualified staff and not solely by automated means.",
+        "Inform me of the outcome and of the out-of-court dispute settlement options available under Article 21."
+      ],
+      "clock": {
+        "n": 14,
+        "unit": "day",
+        "statutory": false,
+        "label": "a timely manner (Art. 20(4)); this letter proposes 14 days"
+      },
+      "escalate": "refer the dispute to a certified out-of-court dispute settlement body (Art. 21 DSA) or complain to my national Digital Services Coordinator (Art. 53).",
+      "escalate_link": "https://digital-strategy.ec.europa.eu/en/policies/dsa-out-of-court-dispute-settlement",
+      "your_deadline": "Platforms must accept complaints for at least six months after the decision.",
+      "sources": [
+        "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+      ]
+    },
+    {
+      "id": "us-ecoa-reasons",
+      "title": "Get the specific reasons for a credit denial",
+      "region": "us",
+      "domains": [
+        "credit"
+      ],
+      "when": "A lender denied your credit application, revoked or reduced credit, or refused to grant credit on the terms you asked for, and did not give specific reasons.",
+      "law": "the Equal Credit Opportunity Act (15 U.S.C. 1691(d)) and Regulation B (12 CFR 1002.9)",
+      "subject": "Request for statement of specific reasons for adverse action (Regulation B, 12 CFR 1002.9)",
+      "basis": "Regulation B requires a creditor to provide a statement of the specific principal reasons for adverse action upon request made within 60 days of notification. Statements that the action was based on internal standards or a failure to achieve a qualifying score are insufficient (12 CFR 1002.9(b)(2)). The requirement applies regardless of whether the decision was made by a person or a complex algorithm.",
+      "asks": [
+        "Provide a written statement of the specific principal reasons for the adverse action taken on my application.",
+        "Identify any consumer reporting agency whose report was used, so I can obtain and check it.",
+        "Reconsider my application if any of the information relied on was inaccurate."
+      ],
+      "clock": {
+        "n": 30,
+        "unit": "day",
+        "statutory": true,
+        "label": "30 days of receiving this request (12 CFR 1002.9(a)(2)(ii))"
+      },
+      "escalate": "submit a complaint to the Consumer Financial Protection Bureau and my state attorney general.",
+      "escalate_link": "https://www.consumerfinance.gov/complaint/",
+      "your_deadline": "Send this within 60 days of the adverse action notice.",
+      "sources": [
+        "https://www.ecfr.gov/current/title-12/chapter-X/part-1002/section-1002.9"
+      ]
+    },
+    {
+      "id": "us-fcra-dispute",
+      "title": "Get and dispute the report behind an adverse decision",
+      "region": "us",
+      "domains": [
+        "credit",
+        "employment",
+        "housing",
+        "insurance"
+      ],
+      "when": "You were denied credit, a job, an apartment or insurance (or got worse terms) based in part on a consumer report, such as a credit report, tenant screening or background check. Send this to the reporting agency named in the adverse action notice.",
+      "law": "the Fair Credit Reporting Act (15 U.S.C. 1681j, 1681m and 1681i)",
+      "subject": "Request for free file disclosure and dispute of inaccurate information (FCRA)",
+      "basis": "Because adverse action was taken against me based on a report you supplied, I am entitled to a free copy of my file if I request it within 60 days (15 U.S.C. 1681j(b), 1681m(a)). Under 15 U.S.C. 1681i you must conduct a reasonable reinvestigation of any information I dispute, free of charge, and record its current status or delete it.",
+      "asks": [
+        "Send me a free copy of my complete file, including the sources of the information.",
+        "Reinvestigate the following information, which I dispute as inaccurate or incomplete: [describe each item and why it is wrong].",
+        "Correct or delete any information you cannot verify, and notify me of the results."
+      ],
+      "clock": {
+        "n": 30,
+        "unit": "day",
+        "statutory": true,
+        "label": "30 days of receiving a dispute (15 U.S.C. 1681i(a)(1))"
+      },
+      "escalate": "submit a complaint to the Consumer Financial Protection Bureau and consider my remedies under 15 U.S.C. 1681n and 1681o.",
+      "escalate_link": "https://www.consumerfinance.gov/complaint/",
+      "your_deadline": "Request the free copy within 60 days of the adverse action notice.",
+      "sources": [
+        "https://www.ftc.gov/legal-library/browse/statutes/fair-credit-reporting-act"
+      ]
+    },
+    {
+      "id": "us-ca-ccpa",
+      "title": "Find out what data and automation were used about you",
+      "region": "us-ca",
+      "domains": [
+        "*"
+      ],
+      "when": "A business covered by the CCPA made or supported a decision about you (California residents), and you want the personal information it holds and how automated decision-making technology was used.",
+      "law": "the California Consumer Privacy Act as amended by the CPRA (Cal. Civ. Code 1798.100 et seq.) and its regulations",
+      "subject": "Consumer request to know and to correct (CCPA)",
+      "basis": "Under Cal. Civ. Code 1798.110 I have the right to know the specific pieces and categories of personal information you have collected about me and their sources. Under 1798.106 I have the right to correct inaccurate information. Under the California Privacy Protection Agency's regulations on automated decisionmaking technology, businesses using it for significant decisions must also explain how it was used, as those rules take effect.",
+      "asks": [
+        "Disclose the specific pieces and categories of personal information you hold about me, the sources, and the purposes for which it was used.",
+        "Explain whether and how automated decisionmaking technology was used in the decision about me, and how I can appeal it to a human reviewer.",
+        "Correct any inaccurate personal information you hold about me."
+      ],
+      "clock": {
+        "n": 45,
+        "unit": "day",
+        "statutory": true,
+        "label": "45 days of receipt, extendable once by a further 45 days with notice (Cal. Civ. Code 1798.130)"
+      },
+      "escalate": "file a complaint with the California Privacy Protection Agency or the California Attorney General.",
+      "escalate_link": "https://cppa.ca.gov/webapplications/complaint",
+      "notes": "Most ADMT duties in the CPPA regulations apply from January 1, 2027.",
+      "sources": [
+        "https://cppa.ca.gov/regulations/"
+      ]
+    },
+    {
+      "id": "us-co-ai-act",
+      "title": "Appeal an adverse high-risk AI decision",
+      "region": "us-co",
+      "domains": [
+        "credit",
+        "employment",
+        "housing",
+        "insurance",
+        "education",
+        "healthcare",
+        "benefits",
+        "other"
+      ],
+      "when": "A high-risk AI system was a substantial factor in an adverse consequential decision about you in Colorado (education, employment, lending, essential government services, healthcare, housing, insurance or legal services).",
+      "law": "the Colorado Artificial Intelligence Act (C.R.S. 6-1-1701 et seq.)",
+      "subject": "Request for reasons, data correction and appeal of an adverse consequential decision (C.R.S. 6-1-1703)",
+      "basis": "C.R.S. 6-1-1703(4) requires a deployer making an adverse consequential decision with a high-risk AI system to give me a statement of the principal reasons, including how the AI system contributed and the type and source of data it processed; an opportunity to correct incorrect personal data; and an opportunity to appeal, with human review if technically feasible.",
+      "asks": [
+        "Provide the principal reason or reasons for the decision, the degree and manner in which the AI system contributed, and the type and sources of data it processed.",
+        "Allow me to correct any incorrect personal data the system used.",
+        "Treat this letter as my appeal and have the decision reviewed by a human."
+      ],
+      "clock": {
+        "n": 30,
+        "unit": "day",
+        "statutory": false,
+        "label": "a reasonable period; this letter proposes 30 days"
+      },
+      "escalate": "report the matter to the Colorado Attorney General, who enforces the Act.",
+      "escalate_link": "https://coag.gov/file-complaint/",
+      "notes": "The Act's start date was postponed to June 30, 2026, and lawmakers have debated further changes. Check the current status.",
+      "sources": [
+        "https://leg.colorado.gov/bills/sb24-205"
+      ]
+    },
+    {
+      "id": "us-nyc-aedt",
+      "title": "Ask how an automated hiring tool assessed you",
+      "region": "us-nyc",
+      "domains": [
+        "employment"
+      ],
+      "when": "An employer or employment agency used an automated employment decision tool (AEDT) to screen you for a job or promotion in New York City.",
+      "law": "New York City Local Law 144 of 2021 (N.Y.C. Admin. Code 20-870 et seq.) and its rules (6 RCNY 5-300 et seq.)",
+      "subject": "Request for information about an automated employment decision tool (NYC Local Law 144)",
+      "basis": "Local Law 144 requires an employer using an automated employment decision tool to publish a bias audit summary, to notify candidates of its use and of the job qualifications it assesses, to allow candidates to request an alternative selection process or accommodation, and, on written request, to disclose the type of data collected, its source and the data retention policy within 30 days.",
+      "asks": [
+        "Disclose the type of data collected for the automated employment decision tool, the source of that data, and your data retention policy.",
+        "Tell me where your most recent bias audit summary for the tool is published.",
+        "Consider my application through an alternative selection process or with a reasonable accommodation."
+      ],
+      "clock": {
+        "n": 30,
+        "unit": "day",
+        "statutory": true,
+        "label": "30 days of a written request (N.Y.C. Admin. Code 20-871(b)(3))"
+      },
+      "escalate": "file a complaint with the NYC Department of Consumer and Worker Protection.",
+      "escalate_link": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
+      "sources": [
+        "https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-updated/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "appeal"
+version = "0.1.0"
+description = "Contest automated decisions: find your rights, draft the request, track the deadline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+appeal = "appeal.cli:main"
+
+[tool.setuptools]
+packages = ["appeal"]
+
+[tool.setuptools.package-data]
+appeal = ["data/*.json", "data/*.html"]
