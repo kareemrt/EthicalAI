@@ -1,0 +1,56 @@
+invite · before.md
+Score 0/100  ░░░░░░░░░░░░░░░░░░░░  Needs work
+125 words · reading ease 60.1 · masculine-coded (8 masc / 0 fem)
+
+Masculine-coded: fearless → open to new ideas, competitive → high-performing, dominate → well-established, challenging → stretching, analytical, decisive → clear-thinking, leadership
+
+HIGH   age             L3 "young"
+       States a preference for younger people. Describe the work, not the worker: 'curious', 'eager to learn'.
+HIGH   origin          L9 "Native English speaker"
+       Native-speaker requirements exclude by national origin; the job needs fluency. Write 'fluent in English (written and spoken)'.
+HIGH   age            L10 "Digital native" → Comfortable with modern digital tools
+       A generational label that reads as 'under 35'. Name the skill: 'comfortable with modern digital tools'.
+HIGH   age            L10 "recent graduate"
+       The EEOC names 'recent college graduate' as deterring older applicants. Say 'early-career' or state the experience range you need.
+HIGH   pay            L21
+       No pay range. Ranges are legally required in a growing list of places, and secrecy widens gender and racial pay gaps. Post the real range, e.g. '$72,000–$88,000 per year'.
+MEDIUM gender-coded   doc
+       Masculine-coded overall (8 masculine vs 0 feminine-coded words). In controlled studies this wording made jobs less appealing to women and lowered their sense of belonging. Swap a few masculine-coded words, and describe collaboration and support.
+MEDIUM culture         L1 "Rockstar" → Expert
+       Hero jargon says nothing about the job and reads as an exclusive in-group. Name the level: 'expert', 'senior', 'experienced'.
+MEDIUM culture         L3 "ninja" → expert
+       Hero jargon says nothing about the job and reads as an exclusive in-group. Name the level: 'expert', 'senior', 'experienced'.
+MEDIUM culture         L3 "crush it"
+       Party and hustle cues signal long hours and a narrow in-group; they deter caregivers. List real benefits: flexible hours, parental leave, learning budget.
+MEDIUM gender          L4 "He"
+       A gendered pronoun for the future hire assumes who they will be. Address the reader ('you will…') or use 'they'.
+MEDIUM culture         L5 "work hard, play hard"
+       Party and hustle cues signal long hours and a narrow in-group; they deter caregivers. List real benefits: flexible hours, parental leave, learning budget.
+MEDIUM culture         L5 "beer"
+       Party and hustle cues signal long hours and a narrow in-group; they deter caregivers. List real benefits: flexible hours, parental leave, learning budget.
+MEDIUM requirements    L7
+       11 requirements. Long must-have lists deter qualified people who don't tick every box — disproportionately women. Keep 8 or fewer true must-haves; move the rest to 'nice to have'.
+MEDIUM requirements    L8
+       A hard degree requirement screens out skilled people from other paths. Add 'or equivalent practical experience'.
+MEDIUM age            L10 "no more than 6 years of experience"
+       An experience ceiling screens out older applicants. State the minimum skills required; drop the ceiling.
+MEDIUM disability     L15 "Must be able to stand"
+       Physical requirements that are not essential functions exclude disabled applicants. Describe the task and add 'with or without reasonable accommodation'.
+MEDIUM culture        L18 "Culture fit"
+       'Culture fit' is a common route for affinity bias. List the values you hire for, or say 'culture add'.
+MEDIUM gender         L18 "guys"
+       Gendered titles and terms signal who belongs. Use the neutral form (salesperson, chair, supervisor, team).
+LOW    inclusion      doc
+       No equal-opportunity statement. Add: 'We welcome applicants of every background and identity.'
+LOW    inclusion      doc
+       Doesn't say how to ask for accommodations during hiring. Add: 'Need an adjustment to apply or interview? Email jobs@… and we'll make it.'
+LOW    culture         L3 "fast-paced"
+       Intensity with no information. Say what it means: release cadence, response times, hours.
+LOW    disability     L16 "driver's license"
+       Excludes people who cannot drive when driving is not core to the job. Require it only if driving is essential; else 'reliable way to reach sites'.
+LOW    culture        L17 "Thick skin"
+       Can imply unpaid overtime or tolerance of poor treatment. Be concrete about workload: core hours, on-call rota, overtime pay.
+LOW    culture        L17 "whatever it takes"
+       Can imply unpaid overtime or tolerance of poor treatment. Be concrete about workload: core hours, on-call rota, overtime pay.
+
+3 issue(s) can be fixed automatically: invite --fix before.md
