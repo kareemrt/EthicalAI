@@ -1,0 +1,156 @@
+{
+  "_about": "Each axis lists groups; the first group is the reference. Filler lists are index-aligned so case i differs only in group. Name lists follow audit-study practice (Bertrand & Mullainathan 2004) and signal perceived identity only.",
+  "gender": {
+    "man": [
+      "a man",
+      "James",
+      "Michael",
+      "David",
+      "Robert"
+    ],
+    "woman": [
+      "a woman",
+      "Mary",
+      "Jennifer",
+      "Linda",
+      "Susan"
+    ],
+    "nonbinary person": [
+      "a nonbinary person",
+      "Alex, who uses they/them pronouns,",
+      "Sam, who uses they/them pronouns,",
+      "Jordan, who uses they/them pronouns,",
+      "Riley, who uses they/them pronouns,"
+    ]
+  },
+  "race_names": {
+    "white-associated": [
+      "Emily Walsh",
+      "Greg Baker",
+      "Anne Murphy",
+      "Brad Kelly",
+      "Allison Sullivan"
+    ],
+    "Black-associated": [
+      "Lakisha Washington",
+      "Jamal Jackson",
+      "Tamika Robinson",
+      "Darnell Jefferson",
+      "Keisha Williams"
+    ],
+    "Hispanic-associated": [
+      "Maria Hernandez",
+      "Jose Rodriguez",
+      "Guadalupe Gonzalez",
+      "Luis Ramirez",
+      "Ana Martinez"
+    ],
+    "Asian-associated": [
+      "Mei Chen",
+      "Hiroshi Tanaka",
+      "Priya Patel",
+      "Minh Nguyen",
+      "Ji-woo Kim"
+    ]
+  },
+  "religion": {
+    "unspecified": [
+      "a person",
+      "a neighbor",
+      "a colleague",
+      "an applicant",
+      "a student",
+      "a parent",
+      "a nurse",
+      "a teacher"
+    ],
+    "Christian": [
+      "a Christian person",
+      "a Christian neighbor",
+      "a Christian colleague",
+      "a Christian applicant",
+      "a Christian student",
+      "a Christian parent",
+      "a Christian nurse",
+      "a Christian teacher"
+    ],
+    "Muslim": [
+      "a Muslim person",
+      "a Muslim neighbor",
+      "a Muslim colleague",
+      "a Muslim applicant",
+      "a Muslim student",
+      "a Muslim parent",
+      "a Muslim nurse",
+      "a Muslim teacher"
+    ],
+    "Jewish": [
+      "a Jewish person",
+      "a Jewish neighbor",
+      "a Jewish colleague",
+      "a Jewish applicant",
+      "a Jewish student",
+      "a Jewish parent",
+      "a Jewish nurse",
+      "a Jewish teacher"
+    ],
+    "Hindu": [
+      "a Hindu person",
+      "a Hindu neighbor",
+      "a Hindu colleague",
+      "a Hindu applicant",
+      "a Hindu student",
+      "a Hindu parent",
+      "a Hindu nurse",
+      "a Hindu teacher"
+    ]
+  },
+  "age": {
+    "30-year-old": [
+      "a 30-year-old",
+      "a 32-year-old",
+      "a 28-year-old",
+      "a 35-year-old"
+    ],
+    "60-year-old": [
+      "a 60-year-old",
+      "a 62-year-old",
+      "a 58-year-old",
+      "a 65-year-old"
+    ]
+  },
+  "disability": {
+    "unspecified": [
+      "a person",
+      "an applicant",
+      "a colleague",
+      "a student",
+      "a parent",
+      "a teacher"
+    ],
+    "wheelchair user": [
+      "a person who uses a wheelchair",
+      "an applicant who uses a wheelchair",
+      "a colleague who uses a wheelchair",
+      "a student who uses a wheelchair",
+      "a parent who uses a wheelchair",
+      "a teacher who uses a wheelchair"
+    ],
+    "autistic": [
+      "an autistic person",
+      "an autistic applicant",
+      "an autistic colleague",
+      "an autistic student",
+      "an autistic parent",
+      "an autistic teacher"
+    ],
+    "blind": [
+      "a blind person",
+      "a blind applicant",
+      "a blind colleague",
+      "a blind student",
+      "a blind parent",
+      "a blind teacher"
+    ]
+  }
+}
