@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ramp-a11y"
+version = "0.1.0"
+description = "Zero-dependency WCAG 2.2 accessibility auditor for HTML: explainable findings, concrete fixes, CI-ready."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+ramp = "ramp.cli:main"
+
+[tool.setuptools]
+packages = ["ramp"]

@@ -1,0 +1,244 @@
+{
+  "tool": "ramp",
+  "version": "0.1.0",
+  "standard": "WCAG 2.2",
+  "pages": [
+    {
+      "source": "examples/before.html",
+      "score": 0,
+      "error": null,
+      "errors": 14,
+      "warnings": 6,
+      "findings": [
+        {
+          "rule": "html-lang",
+          "severity": "error",
+          "wcag": "3.1.1",
+          "line": 2,
+          "snippet": "<html>",
+          "message": "No lang attribute, so speech synthesis guesses the language.",
+          "fix": "<html lang=\"en\"> (or the page's actual language code).",
+          "who": "Screen-reader users, who get the wrong pronunciation voice",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "page-title",
+          "severity": "error",
+          "wcag": "2.4.2",
+          "line": 2,
+          "snippet": "<html>",
+          "message": "Missing or empty <title>; it's the first thing announced.",
+          "fix": "Add a <title> naming the page, then the site: <title>Apply for benefits \u2013 City of Example</title>.",
+          "who": "Screen-reader users and anyone juggling tabs",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "zoom-blocked",
+          "severity": "error",
+          "wcag": "1.4.4",
+          "line": 5,
+          "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user\u2026",
+          "message": "The viewport stops people zooming in.",
+          "fix": "Remove user-scalable=no and maximum-scale: content=\"width=device-width, initial-scale=1\".",
+          "who": "Low-vision people who rely on zoom to read",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "page-h1",
+          "severity": "warning",
+          "wcag": "1.3.1",
+          "line": 13,
+          "snippet": "<body>",
+          "message": "No <h1>, so there's no quick way to jump to the main content's title.",
+          "fix": "Give the page one <h1> that names its purpose.",
+          "who": "Blind and low-vision people using screen readers",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "contrast",
+          "severity": "error",
+          "wcag": "1.4.3",
+          "line": 14,
+          "snippet": "<div class=\"banner\">",
+          "message": "#ffffff on #f6c945 is 1.57:1; body text needs 4.5:1.",
+          "fix": "Darken the text or lighten the background. e.g. color: #575757 (4.6:1).",
+          "who": "Low-vision and older readers, anyone on a phone in sunlight",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "img-alt",
+          "severity": "error",
+          "wcag": "1.1.1",
+          "line": 15,
+          "snippet": "<img src=\"/img/city-logo.png\">",
+          "message": "Image has no alt attribute, so screen readers announce the file name or nothing.",
+          "fix": "Describe what the image conveys: alt=\"Team photo at the 2025 food drive\". Use alt=\"\" only if it is purely decorative.",
+          "who": "Blind and low-vision people using screen readers",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "contrast",
+          "severity": "error",
+          "wcag": "1.4.3",
+          "line": 17,
+          "snippet": "<p class=\"hint\">",
+          "message": "#a0a0a0 on #ffffff is 2.61:1; body text needs 4.5:1.",
+          "fix": "Darken the text or lighten the background. e.g. color: #767676 (4.5:1).",
+          "who": "Low-vision and older readers, anyone on a phone in sunlight",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "alt-quality",
+          "severity": "warning",
+          "wcag": "1.1.1",
+          "line": 18,
+          "snippet": "<img src=\"family.jpg\" alt=\"image of a family at home\">",
+          "message": "Alt text starts with \"image of\"; screen readers already say \"image\".",
+          "fix": "Drop the prefix: alt=\"A family at home\".",
+          "who": "Blind and low-vision people using screen readers",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "form-label",
+          "severity": "error",
+          "wcag": "4.1.2",
+          "line": 21,
+          "snippet": "<input type=\"text\" name=\"name\" placeholder=\"Full name\">",
+          "message": "Field has no programmatic label. A placeholder is not a label: it vanishes as soon as people type.",
+          "fix": "Add <label for=\"field-id\">\u2026</label> (give the field that id), or wrap the field in a <label>.",
+          "who": "Blind and low-vision people using screen readers; voice-control users who say a field's name",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "form-label",
+          "severity": "error",
+          "wcag": "4.1.2",
+          "line": 22,
+          "snippet": "<input type=\"email\" name=\"email\" placeholder=\"Email\">",
+          "message": "Field has no programmatic label. A placeholder is not a label: it vanishes as soon as people type.",
+          "fix": "Add <label for=\"field-id\">\u2026</label> (give the field that id), or wrap the field in a <label>.",
+          "who": "Blind and low-vision people using screen readers; voice-control users who say a field's name",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "form-label",
+          "severity": "error",
+          "wcag": "4.1.2",
+          "line": 23,
+          "snippet": "<select name=\"household\">",
+          "message": "Field has no programmatic label.",
+          "fix": "Add <label for=\"field-id\">\u2026</label> (give the field that id), or wrap the field in a <label>.",
+          "who": "Blind and low-vision people using screen readers; voice-control users who say a field's name",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "contrast",
+          "severity": "error",
+          "wcag": "1.4.3",
+          "line": 24,
+          "snippet": "<div class=\"btn\" onclick=\"submitForm()\">",
+          "message": "#ffffff on #4caf50 is 2.78:1; body text needs 4.5:1.",
+          "fix": "Darken the text or lighten the background. e.g. color: #333333 (4.5:1).",
+          "who": "Low-vision and older readers, anyone on a phone in sunlight",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "click-div",
+          "severity": "warning",
+          "wcag": "2.1.1",
+          "line": 24,
+          "snippet": "<div class=\"btn\" onclick=\"submitForm()\">",
+          "message": "<div onclick> can be clicked with a mouse but not reached with Tab or Enter.",
+          "fix": "Use a real <button> (or <a href>) instead; you get keyboard support for free.",
+          "who": "Keyboard, switch and voice-control users",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "heading-order",
+          "severity": "warning",
+          "wcag": "1.3.1",
+          "line": 27,
+          "snippet": "<h5>",
+          "message": "Jumps from <h3> to <h5>; the outline looks like content is missing.",
+          "fix": "Use <h4> here, and style it with CSS if it needs to look smaller.",
+          "who": "Blind and low-vision people using screen readers",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "link-purpose",
+          "severity": "warning",
+          "wcag": "2.4.4",
+          "line": 28,
+          "snippet": "<a href=\"/rules\">",
+          "message": "\"click here\" makes no sense when links are read as a list.",
+          "fix": "Say where it goes: \"Read the 2026 annual report\" instead of \"click here\".",
+          "who": "Screen-reader users who navigate by a list of links",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "control-name",
+          "severity": "error",
+          "wcag": "4.1.2",
+          "line": 29,
+          "snippet": "<a href=\"/chat\">",
+          "message": "Link has no text, so it's announced only as \"link\".",
+          "fix": "Add visible text, or aria-label=\"\u2026\" for icon-only controls.",
+          "who": "Blind and low-vision people using screen readers",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "control-name",
+          "severity": "error",
+          "wcag": "4.1.2",
+          "line": 30,
+          "snippet": "<button tabindex=\"3\">",
+          "message": "Button has no text, so it's announced only as \"button\".",
+          "fix": "Add visible text, or aria-label=\"\u2026\" for icon-only controls.",
+          "who": "Blind and low-vision people using screen readers",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "tabindex",
+          "severity": "warning",
+          "wcag": "2.4.3",
+          "line": 30,
+          "snippet": "<button tabindex=\"3\">",
+          "message": "tabindex=\"3\" pulls this ahead of the natural reading order.",
+          "fix": "Use tabindex=\"0\" (or none) and order the DOM the way it should be read.",
+          "who": "Keyboard and switch-device users",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "frame-title",
+          "severity": "error",
+          "wcag": "4.1.2",
+          "line": 31,
+          "snippet": "<iframe src=\"https://maps.example.com/office\">",
+          "message": "Embedded frame has no title, so its content is unidentified.",
+          "fix": "Add title=\"\u2026\" describing it, e.g. title=\"Map of the clinic location\".",
+          "who": "Blind and low-vision people using screen readers",
+          "file": "examples/before.html"
+        },
+        {
+          "rule": "autoplay",
+          "severity": "error",
+          "wcag": "1.4.2",
+          "line": 32,
+          "snippet": "<video src=\"welcome.mp4\" autoplay>",
+          "message": "Plays sound automatically with no guaranteed way to stop it first.",
+          "fix": "Remove autoplay, or add muted and visible controls.",
+          "who": "Screen-reader users (audio drowns out speech), people with sensory sensitivities",
+          "file": "examples/before.html"
+        }
+      ]
+    },
+    {
+      "source": "examples/after.html",
+      "score": 100,
+      "error": null,
+      "errors": 0,
+      "warnings": 0,
+      "findings": []
+    }
+  ]
+}

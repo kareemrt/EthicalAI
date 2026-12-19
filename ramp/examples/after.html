@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apply for winter heating assistance – City of Example</title>
+  <style>
+    body { background: #ffffff; color: #333333; font-family: sans-serif; }
+    .hint { color: #595959; font-size: 13px; }
+    .banner { background: #f6c945; color: #1d1d1f; }
+    .btn { background: #1e6b3a; color: #ffffff; }
+  </style>
+</head>
+<body>
+  <div class="banner">Applications close Friday at 5pm</div>
+  <img src="/img/city-logo.png" alt="City of Example">
+  <h1>Apply for winter heating assistance</h1>
+  <p class="hint">Households earning under $42,000 a year may qualify.</p>
+  <img src="family.jpg" alt="A family reading together in a warm living room">
+
+  <form action="/apply" method="post">
+    <label for="name">Full name</label>
+    <input id="name" type="text" name="name" autocomplete="name">
+    <label for="email">Email</label>
+    <input id="email" type="email" name="email" autocomplete="email">
+    <label for="household">People in your household</label>
+    <select id="household" name="household"><option>1</option><option>2</option><option>3+</option></select>
+    <button class="btn" type="submit">Submit application</button>
+  </form>
+
+  <h2>Need help?</h2>
+  <p><a href="/rules">Read the eligibility rules</a>.</p>
+  <a href="/chat" aria-label="Chat with a caseworker"><i class="icon-chat"></i></a>
+  <button aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18"/></svg></button>
+  <iframe src="https://maps.example.com/office" title="Map to the benefits office"></iframe>
+  <video src="welcome.mp4" controls></video>
+</body>
+</html>

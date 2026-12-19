@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <style>
+    body { background: #ffffff; color: #333333; font-family: sans-serif; }
+    .hint { color: #a0a0a0; font-size: 13px; }
+    .banner { background: #f6c945; color: #ffffff; }
+    .btn { background: #4caf50; color: #ffffff; }
+  </style>
+</head>
+<body>
+  <div class="banner">Applications close Friday at 5pm</div>
+  <img src="/img/city-logo.png">
+  <h3>Apply for winter heating assistance</h3>
+  <p class="hint">Households earning under $42,000 a year may qualify.</p>
+  <img src="family.jpg" alt="image of a family at home">
+
+  <form action="/apply" method="post">
+    <input type="text" name="name" placeholder="Full name">
+    <input type="email" name="email" placeholder="Email">
+    <select name="household"><option>1</option><option>2</option><option>3+</option></select>
+    <div class="btn" onclick="submitForm()">Submit application</div>
+  </form>
+
+  <h5>Need help?</h5>
+  <p>To read eligibility rules, <a href="/rules">click here</a>.</p>
+  <a href="/chat"><i class="icon-chat"></i></a>
+  <button tabindex="3"><svg viewBox="0 0 24 24"><path d="M3 12h18"/></svg></button>
+  <iframe src="https://maps.example.com/office"></iframe>
+  <video src="welcome.mp4" autoplay></video>
+</body>
+</html>

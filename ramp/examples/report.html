@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Accessibility report</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#5f6368;--line:#e4e1da;--card:#fff;
+--err:#b3261e;--errbg:#fbe9e7;--warn:#8a5a00;--warnbg:#fdf3dc;--ok:#1e6b3a;--accent:#2d4bd1}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141416;--fg:#ececf1;
+--muted:#a1a1aa;--line:#2c2c31;--card:#1c1c20;--err:#ff8a80;--errbg:#3a1d1b;--warn:#f5c26b;
+--warnbg:#332713;--ok:#7bd88f;--accent:#9db0ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:920px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}.sub{color:var(--muted);margin:0 0 28px}
+.page{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:0 0 20px}
+.head{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.score{font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;min-width:84px}
+.src{font-weight:600;word-break:break-all}.counts{color:var(--muted);font-size:14px}
+.bars{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}
+.chip{font-size:12.5px;padding:3px 9px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.f{border-top:1px solid var(--line);padding:14px 0 4px}
+.f .top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.sev{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:2px 8px;border-radius:6px}
+.error .sev{color:var(--err);background:var(--errbg)}.warning .sev{color:var(--warn);background:var(--warnbg)}
+.rule{font-weight:600}.meta{color:var(--muted);font-size:13px}
+code{font:12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);
+border:1px solid var(--line);border-radius:6px;padding:2px 6px;display:inline-block;max-width:100%;overflow-x:auto}
+.fix{margin:6px 0 0}.fix b{color:var(--ok)}.who{color:var(--muted);font-size:13px;margin:4px 0 0}
+.clean{color:var(--ok);font-weight:600;margin:10px 0 0}
+</style></head><body><main><h1>Accessibility report</h1>
+<p class="sub">ramp 0.1.0 · WCAG 2.2 A/AA static checks · 2 page(s)</p>
+<section class="page"><div class="head">
+<div class="score" style="color:var(--err)">0</div>
+<div><div class="src">examples/before.html</div><div class="counts">14 errors · 6 warnings</div></div></div>
+<div class="bars"><span class="chip">Text contrast is too low · 3</span><span class="chip">Form field has no label · 3</span><span class="chip">Button or link has no name · 2</span><span class="chip">Page language not declared · 1</span><span class="chip">Page has no title · 1</span><span class="chip">Pinch-zoom is disabled · 1</span><span class="chip">Page has no main heading · 1</span><span class="chip">Image has no text alternative · 1</span><span class="chip">Alt text doesn&#x27;t describe the image · 1</span><span class="chip">Clickable element isn&#x27;t keyboard reachable · 1</span><span class="chip">Heading levels skip · 1</span><span class="chip">Link text is vague out of context · 1</span><span class="chip">Positive tabindex scrambles focus order · 1</span><span class="chip">Frame has no title · 1</span><span class="chip">Media autoplays with sound · 1</span></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Page language not declared</span><span class="meta">line 2 · WCAG 3.1.1 · html-lang</span></div>
+<p style="margin:6px 0">No lang attribute, so speech synthesis guesses the language.</p><code>&lt;html&gt;</code>
+<p class="fix"><b>Fix</b> &lt;html lang=&quot;en&quot;&gt; (or the page&#x27;s actual language code).</p><p class="who">Affects: Screen-reader users, who get the wrong pronunciation voice</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Page has no title</span><span class="meta">line 2 · WCAG 2.4.2 · page-title</span></div>
+<p style="margin:6px 0">Missing or empty &lt;title&gt;; it&#x27;s the first thing announced.</p><code>&lt;html&gt;</code>
+<p class="fix"><b>Fix</b> Add a &lt;title&gt; naming the page, then the site: &lt;title&gt;Apply for benefits – City of Example&lt;/title&gt;.</p><p class="who">Affects: Screen-reader users and anyone juggling tabs</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Pinch-zoom is disabled</span><span class="meta">line 5 · WCAG 1.4.4 · zoom-blocked</span></div>
+<p style="margin:6px 0">The viewport stops people zooming in.</p><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, maximum-scale=1, user…</code>
+<p class="fix"><b>Fix</b> Remove user-scalable=no and maximum-scale: content=&quot;width=device-width, initial-scale=1&quot;.</p><p class="who">Affects: Low-vision people who rely on zoom to read</p></div>
+<div class="f warning"><div class="top"><span class="sev">warning</span>
+<span class="rule">Page has no main heading</span><span class="meta">line 13 · WCAG 1.3.1 · page-h1</span></div>
+<p style="margin:6px 0">No &lt;h1&gt;, so there&#x27;s no quick way to jump to the main content&#x27;s title.</p><code>&lt;body&gt;</code>
+<p class="fix"><b>Fix</b> Give the page one &lt;h1&gt; that names its purpose.</p><p class="who">Affects: Blind and low-vision people using screen readers</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Text contrast is too low</span><span class="meta">line 14 · WCAG 1.4.3 · contrast</span></div>
+<p style="margin:6px 0">#ffffff on #f6c945 is 1.57:1; body text needs 4.5:1.</p><code>&lt;div class=&quot;banner&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Darken the text or lighten the background. e.g. color: #575757 (4.6:1).</p><p class="who">Affects: Low-vision and older readers, anyone on a phone in sunlight</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Image has no text alternative</span><span class="meta">line 15 · WCAG 1.1.1 · img-alt</span></div>
+<p style="margin:6px 0">Image has no alt attribute, so screen readers announce the file name or nothing.</p><code>&lt;img src=&quot;/img/city-logo.png&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Describe what the image conveys: alt=&quot;Team photo at the 2025 food drive&quot;. Use alt=&quot;&quot; only if it is purely decorative.</p><p class="who">Affects: Blind and low-vision people using screen readers</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Text contrast is too low</span><span class="meta">line 17 · WCAG 1.4.3 · contrast</span></div>
+<p style="margin:6px 0">#a0a0a0 on #ffffff is 2.61:1; body text needs 4.5:1.</p><code>&lt;p class=&quot;hint&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Darken the text or lighten the background. e.g. color: #767676 (4.5:1).</p><p class="who">Affects: Low-vision and older readers, anyone on a phone in sunlight</p></div>
+<div class="f warning"><div class="top"><span class="sev">warning</span>
+<span class="rule">Alt text doesn&#x27;t describe the image</span><span class="meta">line 18 · WCAG 1.1.1 · alt-quality</span></div>
+<p style="margin:6px 0">Alt text starts with &quot;image of&quot;; screen readers already say &quot;image&quot;.</p><code>&lt;img src=&quot;family.jpg&quot; alt=&quot;image of a family at home&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Drop the prefix: alt=&quot;A family at home&quot;.</p><p class="who">Affects: Blind and low-vision people using screen readers</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Form field has no label</span><span class="meta">line 21 · WCAG 4.1.2 · form-label</span></div>
+<p style="margin:6px 0">Field has no programmatic label. A placeholder is not a label: it vanishes as soon as people type.</p><code>&lt;input type=&quot;text&quot; name=&quot;name&quot; placeholder=&quot;Full name&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Add &lt;label for=&quot;field-id&quot;&gt;…&lt;/label&gt; (give the field that id), or wrap the field in a &lt;label&gt;.</p><p class="who">Affects: Blind and low-vision people using screen readers; voice-control users who say a field&#x27;s name</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Form field has no label</span><span class="meta">line 22 · WCAG 4.1.2 · form-label</span></div>
+<p style="margin:6px 0">Field has no programmatic label. A placeholder is not a label: it vanishes as soon as people type.</p><code>&lt;input type=&quot;email&quot; name=&quot;email&quot; placeholder=&quot;Email&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Add &lt;label for=&quot;field-id&quot;&gt;…&lt;/label&gt; (give the field that id), or wrap the field in a &lt;label&gt;.</p><p class="who">Affects: Blind and low-vision people using screen readers; voice-control users who say a field&#x27;s name</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Form field has no label</span><span class="meta">line 23 · WCAG 4.1.2 · form-label</span></div>
+<p style="margin:6px 0">Field has no programmatic label.</p><code>&lt;select name=&quot;household&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Add &lt;label for=&quot;field-id&quot;&gt;…&lt;/label&gt; (give the field that id), or wrap the field in a &lt;label&gt;.</p><p class="who">Affects: Blind and low-vision people using screen readers; voice-control users who say a field&#x27;s name</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Text contrast is too low</span><span class="meta">line 24 · WCAG 1.4.3 · contrast</span></div>
+<p style="margin:6px 0">#ffffff on #4caf50 is 2.78:1; body text needs 4.5:1.</p><code>&lt;div class=&quot;btn&quot; onclick=&quot;submitForm()&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Darken the text or lighten the background. e.g. color: #333333 (4.5:1).</p><p class="who">Affects: Low-vision and older readers, anyone on a phone in sunlight</p></div>
+<div class="f warning"><div class="top"><span class="sev">warning</span>
+<span class="rule">Clickable element isn&#x27;t keyboard reachable</span><span class="meta">line 24 · WCAG 2.1.1 · click-div</span></div>
+<p style="margin:6px 0">&lt;div onclick&gt; can be clicked with a mouse but not reached with Tab or Enter.</p><code>&lt;div class=&quot;btn&quot; onclick=&quot;submitForm()&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Use a real &lt;button&gt; (or &lt;a href&gt;) instead; you get keyboard support for free.</p><p class="who">Affects: Keyboard, switch and voice-control users</p></div>
+<div class="f warning"><div class="top"><span class="sev">warning</span>
+<span class="rule">Heading levels skip</span><span class="meta">line 27 · WCAG 1.3.1 · heading-order</span></div>
+<p style="margin:6px 0">Jumps from &lt;h3&gt; to &lt;h5&gt;; the outline looks like content is missing.</p><code>&lt;h5&gt;</code>
+<p class="fix"><b>Fix</b> Use &lt;h4&gt; here, and style it with CSS if it needs to look smaller.</p><p class="who">Affects: Blind and low-vision people using screen readers</p></div>
+<div class="f warning"><div class="top"><span class="sev">warning</span>
+<span class="rule">Link text is vague out of context</span><span class="meta">line 28 · WCAG 2.4.4 · link-purpose</span></div>
+<p style="margin:6px 0">&quot;click here&quot; makes no sense when links are read as a list.</p><code>&lt;a href=&quot;/rules&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Say where it goes: &quot;Read the 2026 annual report&quot; instead of &quot;click here&quot;.</p><p class="who">Affects: Screen-reader users who navigate by a list of links</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Button or link has no name</span><span class="meta">line 29 · WCAG 4.1.2 · control-name</span></div>
+<p style="margin:6px 0">Link has no text, so it&#x27;s announced only as &quot;link&quot;.</p><code>&lt;a href=&quot;/chat&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Add visible text, or aria-label=&quot;…&quot; for icon-only controls.</p><p class="who">Affects: Blind and low-vision people using screen readers</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Button or link has no name</span><span class="meta">line 30 · WCAG 4.1.2 · control-name</span></div>
+<p style="margin:6px 0">Button has no text, so it&#x27;s announced only as &quot;button&quot;.</p><code>&lt;button tabindex=&quot;3&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Add visible text, or aria-label=&quot;…&quot; for icon-only controls.</p><p class="who">Affects: Blind and low-vision people using screen readers</p></div>
+<div class="f warning"><div class="top"><span class="sev">warning</span>
+<span class="rule">Positive tabindex scrambles focus order</span><span class="meta">line 30 · WCAG 2.4.3 · tabindex</span></div>
+<p style="margin:6px 0">tabindex=&quot;3&quot; pulls this ahead of the natural reading order.</p><code>&lt;button tabindex=&quot;3&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Use tabindex=&quot;0&quot; (or none) and order the DOM the way it should be read.</p><p class="who">Affects: Keyboard and switch-device users</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Frame has no title</span><span class="meta">line 31 · WCAG 4.1.2 · frame-title</span></div>
+<p style="margin:6px 0">Embedded frame has no title, so its content is unidentified.</p><code>&lt;iframe src=&quot;https://maps.example.com/office&quot;&gt;</code>
+<p class="fix"><b>Fix</b> Add title=&quot;…&quot; describing it, e.g. title=&quot;Map of the clinic location&quot;.</p><p class="who">Affects: Blind and low-vision people using screen readers</p></div>
+<div class="f error"><div class="top"><span class="sev">error</span>
+<span class="rule">Media autoplays with sound</span><span class="meta">line 32 · WCAG 1.4.2 · autoplay</span></div>
+<p style="margin:6px 0">Plays sound automatically with no guaranteed way to stop it first.</p><code>&lt;video src=&quot;welcome.mp4&quot; autoplay&gt;</code>
+<p class="fix"><b>Fix</b> Remove autoplay, or add muted and visible controls.</p><p class="who">Affects: Screen-reader users (audio drowns out speech), people with sensory sensitivities</p></div></section><section class="page"><div class="head">
+<div class="score" style="color:var(--ok)">100</div>
+<div><div class="src">examples/after.html</div><div class="counts">0 errors · 0 warnings</div></div></div>
+<div class="bars"></div><p class="clean">No detectable barriers. Now test with a keyboard and a screen reader.</p></section></main></body></html>

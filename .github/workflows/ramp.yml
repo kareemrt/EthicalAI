@@ -1,0 +1,25 @@
+name: ramp
+on:
+  push:
+    paths: ["ramp/**", ".github/workflows/ramp.yml"]
+  pull_request:
+    paths: ["ramp/**", ".github/workflows/ramp.yml"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.13"]
+    defaults:
+      run:
+        working-directory: ramp
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - name: Fixed example page must pass
+        run: python -m ramp examples/after.html
+      - name: Broken example page must fail
+        run: "! python -m ramp examples/before.html"

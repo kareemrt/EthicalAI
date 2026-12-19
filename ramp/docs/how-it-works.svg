@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" font-family="system-ui,-apple-system,Segoe UI,sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How ramp works</title>
+  <desc id="d">HTML from files, folders or URLs is parsed into a tree, styles are resolved, 15 WCAG rules run, and findings are scored and rendered as text, JSON, Markdown or HTML with a CI exit code.</desc>
+  <style>
+    .box{fill:#ffffff;stroke:#d9d6ce;stroke-width:1.5}
+    .hd{font-size:15px;font-weight:700;fill:#1d1d1f}
+    .tx{font-size:12.5px;fill:#5f6368}
+    .ar{stroke:#2d4bd1;stroke-width:2;fill:none;marker-end:url(#m)}
+    .acc{fill:#2d4bd1}
+    @media (prefers-color-scheme:dark){.box{fill:#1c1c20;stroke:#34343a}.hd{fill:#ececf1}.tx{fill:#a1a1aa}.ar{stroke:#9db0ff}.acc{fill:#9db0ff}}
+  </style>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="acc"/></marker></defs>
+  <g transform="translate(10,30)">
+    <rect class="box" width="150" height="150" rx="14"/>
+    <text class="hd" x="18" y="34">1 · Load</text>
+    <text class="tx" x="18" y="62">.html files</text><text class="tx" x="18" y="82">whole folders</text><text class="tx" x="18" y="102">live URLs</text>
+    <text class="tx" x="18" y="130">scan.py</text>
+  </g>
+  <path class="ar" d="M166 105h32"/>
+  <g transform="translate(204,30)">
+    <rect class="box" width="150" height="150" rx="14"/>
+    <text class="hd" x="18" y="34">2 · Parse</text>
+    <text class="tx" x="18" y="62">tree + line numbers</text><text class="tx" x="18" y="82">accessible names</text><text class="tx" x="18" y="102">CSS colour cascade</text>
+    <text class="tx" x="18" y="130">dom.py · color.py</text>
+  </g>
+  <path class="ar" d="M360 105h32"/>
+  <g transform="translate(398,30)">
+    <rect class="box" width="180" height="150" rx="14"/>
+    <text class="hd" x="18" y="34">3 · Check</text>
+    <text class="tx" x="18" y="62">15 rules, each tied to</text><text class="tx" x="18" y="82">a WCAG 2.2 criterion,</text><text class="tx" x="18" y="102">who it blocks, and a fix</text>
+    <text class="tx" x="18" y="130">rules.py</text>
+  </g>
+  <path class="ar" d="M584 105h32"/>
+  <g transform="translate(622,30)">
+    <rect class="box" width="248" height="150" rx="14"/>
+    <text class="hd" x="18" y="34">4 · Report</text>
+    <text class="tx" x="18" y="62">score 0–100 per page</text><text class="tx" x="18" y="82">text · JSON · Markdown · HTML</text><text class="tx" x="18" y="102">exit 1 on errors → blocks the PR</text>
+    <text class="tx" x="18" y="130">report.py · cli.py</text>
+  </g>
+  <text class="tx" x="10" y="222">Pure Python standard library. No browser, no network calls unless you pass a URL, no data leaves your machine.</text>
+</svg>
