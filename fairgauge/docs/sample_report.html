@@ -1,0 +1,140 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Bias audit report</title><style>
+:root{--bg:#fff;--fg:#1f2328;--muted:#59636e;--line:#d1d9e0;--card:#f6f8fa;
+--ok:#1a7f37;--watch:#9a6700;--adverse:#cf222e}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--muted:#9198a1;
+--line:#3d444d;--card:#151b23;--ok:#3fb950;--watch:#d29922;--adverse:#f85149}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:18px;margin:36px 0 8px}
+.muted{color:var(--muted)}.card{background:var(--card);border:1px solid var(--line);
+border-left:6px solid var(--c);border-radius:10px;padding:16px 20px;margin:20px 0}
+.card b{color:var(--c);font-size:17px}.ok{--c:var(--ok)}.watch{--c:var(--watch)}.adverse{--c:var(--adverse)}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;
+font-variant-numeric:tabular-nums}th,td{padding:6px 10px;border-bottom:1px solid var(--line);
+text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:600}tr.s-adverse td:last-child{color:var(--adverse);font-weight:600}
+tr.s-watch td:last-child{color:var(--watch);font-weight:600}svg{max-width:100%;height:auto}
+footer{margin-top:40px;font-size:13px;color:var(--muted)}
+</style></head><body><main>
+<h1>Bias audit report</h1>
+<div class="muted">examples/hiring.csv · 2,000 decisions · overall selection rate 29.2% · 8 adverse · 0 watch</div>
+<div class="card adverse"><b>Adverse impact found</b><p>At least one group is selected at less than 80% of the rate of the most-selected group, and the gap is unlikely to be chance (p &lt; 0.05). Investigate before relying on this system for decisions about people.</p></div>
+<div class="wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 636" width="760" height="636" role="img" aria-label="Impact ratio by group">
+<style>
+text{font:12px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}
+.h{font-weight:600;font-size:13px}.m{fill:#59636e}.grid{stroke:#d1d9e0}
+.thr{stroke:#cf222e;stroke-dasharray:4 3}.track{fill:#eef1f4}
+.ok{fill:#2f81f7}.reference{fill:#1a7f37}.watch{fill:#d29922}.adverse{fill:#cf222e}.excluded{fill:#afb8c1}
+@media (prefers-color-scheme:dark){text{fill:#e6edf3}.m{fill:#9198a1}.grid{stroke:#3d444d}
+.track{fill:#262c36}.thr{stroke:#f85149}.adverse{fill:#f85149}}
+</style>
+<text class="h" x="16" y="22">Impact ratio by group</text>
+<text class="m" x="744" y="22" text-anchor="end">dashed line = 0.80 four-fifths threshold</text>
+<text class="h" x="16" y="63">sex</text>
+<text x="220" y="89" text-anchor="end">Male</text>
+<rect class="track" x="230" y="78" width="460" height="16" rx="3"/>
+<rect class="reference" x="230" y="78" width="460.0" height="16" rx="3"><title>Male: rate 32.0%, ratio 1.00 (reference)</title></rect>
+<text class="m" x="698" y="89">1.00 ref</text>
+<text x="220" y="113" text-anchor="end">Female</text>
+<rect class="track" x="230" y="102" width="460" height="16" rx="3"/>
+<rect class="ok" x="230" y="102" width="379.5" height="16" rx="3"><title>Female: rate 26.4%, ratio 0.83 (ok)</title></rect>
+<text class="m" x="698" y="113">0.83</text>
+<text x="220" y="137" text-anchor="end">Nonbinary</text>
+<rect class="track" x="230" y="126" width="460" height="16" rx="3"/>
+<rect class="excluded" x="230" y="126" width="403.8" height="16" rx="3"><title>Nonbinary: rate 28.1%, ratio 0.88 (excluded)</title></rect>
+<text class="m" x="698" y="137">0.88 n/a</text>
+<text class="h" x="16" y="165">race</text>
+<text x="220" y="191" text-anchor="end">Asian</text>
+<rect class="track" x="230" y="180" width="460" height="16" rx="3"/>
+<rect class="reference" x="230" y="180" width="460.0" height="16" rx="3"><title>Asian: rate 36.8%, ratio 1.00 (reference)</title></rect>
+<text class="m" x="698" y="191">1.00 ref</text>
+<text x="220" y="215" text-anchor="end">White</text>
+<rect class="track" x="230" y="204" width="460" height="16" rx="3"/>
+<rect class="ok" x="230" y="204" width="413.5" height="16" rx="3"><title>White: rate 33.1%, ratio 0.90 (ok)</title></rect>
+<text class="m" x="698" y="215">0.90</text>
+<text x="220" y="239" text-anchor="end">Black</text>
+<rect class="track" x="230" y="228" width="460" height="16" rx="3"/>
+<rect class="adverse" x="230" y="228" width="283.0" height="16" rx="3"><title>Black: rate 22.7%, ratio 0.62 (adverse)</title></rect>
+<text class="m" x="698" y="239">0.62 ▲</text>
+<text x="220" y="263" text-anchor="end">Hispanic</text>
+<rect class="track" x="230" y="252" width="460" height="16" rx="3"/>
+<rect class="adverse" x="230" y="252" width="265.4" height="16" rx="3"><title>Hispanic: rate 21.2%, ratio 0.58 (adverse)</title></rect>
+<text class="m" x="698" y="263">0.58 ▲</text>
+<text class="h" x="16" y="291">sex × race</text>
+<text x="220" y="317" text-anchor="end">Male · Asian</text>
+<rect class="track" x="230" y="306" width="460" height="16" rx="3"/>
+<rect class="reference" x="230" y="306" width="460.0" height="16" rx="3"><title>Male · Asian: rate 42.6%, ratio 1.00 (reference)</title></rect>
+<text class="m" x="698" y="317">1.00 ref</text>
+<text x="220" y="341" text-anchor="end">Male · White</text>
+<rect class="track" x="230" y="330" width="460" height="16" rx="3"/>
+<rect class="ok" x="230" y="330" width="394.4" height="16" rx="3"><title>Male · White: rate 36.5%, ratio 0.86 (ok)</title></rect>
+<text class="m" x="698" y="341">0.86</text>
+<text x="220" y="365" text-anchor="end">Female · Asian</text>
+<rect class="track" x="230" y="354" width="460" height="16" rx="3"/>
+<rect class="adverse" x="230" y="354" width="329.8" height="16" rx="3"><title>Female · Asian: rate 30.5%, ratio 0.72 (adverse)</title></rect>
+<text class="m" x="698" y="365">0.72 ▲</text>
+<text x="220" y="389" text-anchor="end">Female · White</text>
+<rect class="track" x="230" y="378" width="460" height="16" rx="3"/>
+<rect class="adverse" x="230" y="378" width="325.8" height="16" rx="3"><title>Female · White: rate 30.1%, ratio 0.71 (adverse)</title></rect>
+<text class="m" x="698" y="389">0.71 ▲</text>
+<text x="220" y="413" text-anchor="end">Male · Black</text>
+<rect class="track" x="230" y="402" width="460" height="16" rx="3"/>
+<rect class="adverse" x="230" y="402" width="290.7" height="16" rx="3"><title>Male · Black: rate 26.9%, ratio 0.63 (adverse)</title></rect>
+<text class="m" x="698" y="413">0.63 ▲</text>
+<text x="220" y="437" text-anchor="end">Female · Hispanic</text>
+<rect class="track" x="230" y="426" width="460" height="16" rx="3"/>
+<rect class="adverse" x="230" y="426" width="249.8" height="16" rx="3"><title>Female · Hispanic: rate 23.1%, ratio 0.54 (adverse)</title></rect>
+<text class="m" x="698" y="437">0.54 ▲</text>
+<text x="220" y="461" text-anchor="end">Male · Hispanic</text>
+<rect class="track" x="230" y="450" width="460" height="16" rx="3"/>
+<rect class="adverse" x="230" y="450" width="204.6" height="16" rx="3"><title>Male · Hispanic: rate 18.9%, ratio 0.44 (adverse)</title></rect>
+<text class="m" x="698" y="461">0.44 ▲</text>
+<text x="220" y="485" text-anchor="end">Female · Black</text>
+<rect class="track" x="230" y="474" width="460" height="16" rx="3"/>
+<rect class="adverse" x="230" y="474" width="199.1" height="16" rx="3"><title>Female · Black: rate 18.4%, ratio 0.43 (adverse)</title></rect>
+<text class="m" x="698" y="485">0.43 ▲</text>
+<text x="220" y="509" text-anchor="end">Nonbinary · Asian</text>
+<rect class="track" x="230" y="498" width="460" height="16" rx="3"/>
+<rect class="excluded" x="230" y="498" width="460.0" height="16" rx="3"><title>Nonbinary · Asian: rate 80.0%, ratio 1.88 (excluded)</title></rect>
+<text class="m" x="698" y="509">1.88 n/a</text>
+<text x="220" y="533" text-anchor="end">Nonbinary · Hispanic</text>
+<rect class="track" x="230" y="522" width="460" height="16" rx="3"/>
+<rect class="excluded" x="230" y="522" width="270.2" height="16" rx="3"><title>Nonbinary · Hispanic: rate 25.0%, ratio 0.59 (excluded)</title></rect>
+<text class="m" x="698" y="533">0.59 n/a</text>
+<text x="220" y="557" text-anchor="end">Nonbinary · White</text>
+<rect class="track" x="230" y="546" width="460" height="16" rx="3"/>
+<rect class="excluded" x="230" y="546" width="231.6" height="16" rx="3"><title>Nonbinary · White: rate 21.4%, ratio 0.50 (excluded)</title></rect>
+<text class="m" x="698" y="557">0.50 n/a</text>
+<text x="220" y="581" text-anchor="end">Nonbinary · Black</text>
+<rect class="track" x="230" y="570" width="460" height="16" rx="3"/>
+<rect class="excluded" x="230" y="570" width="1.0" height="16" rx="3"><title>Nonbinary · Black: rate 0.0%, ratio 0.00 (excluded)</title></rect>
+<text class="m" x="698" y="581">0.00 n/a</text>
+<line class="thr" x1="598.0" x2="598.0" y1="44" y2="590"/>
+<line class="grid" x1="230.0" x2="230.0" y1="590" y2="595"/>
+<text class="m" x="230.0" y="608" text-anchor="middle">0</text>
+<line class="grid" x1="345.0" x2="345.0" y1="590" y2="595"/>
+<text class="m" x="345.0" y="608" text-anchor="middle">0.25</text>
+<line class="grid" x1="460.0" x2="460.0" y1="590" y2="595"/>
+<text class="m" x="460.0" y="608" text-anchor="middle">0.5</text>
+<line class="grid" x1="575.0" x2="575.0" y1="590" y2="595"/>
+<text class="m" x="575.0" y="608" text-anchor="middle">0.75</text>
+<line class="grid" x1="690.0" x2="690.0" y1="590" y2="595"/>
+<text class="m" x="690.0" y="608" text-anchor="middle">1</text>
+<rect class="reference" x="16" y="617" width="10" height="10" rx="2"/><text class="m" x="31" y="626">reference</text>
+<rect class="ok" x="109" y="617" width="10" height="10" rx="2"/><text class="m" x="124" y="626">ok</text>
+<rect class="watch" x="153" y="617" width="10" height="10" rx="2"/><text class="m" x="168" y="626">watch</text>
+<rect class="adverse" x="218" y="617" width="10" height="10" rx="2"/><text class="m" x="233" y="626">adverse impact</text>
+<rect class="excluded" x="346" y="617" width="10" height="10" rx="2"/><text class="m" x="361" y="626">too small</text>
+</svg></div>
+<h2>sex</h2>
+<p class="muted">30 records with an unknown or blank category were left out of the comparison.</p>
+<div class="wrap"><table><thead><tr><th>Group</th><th>n</th><th>Selected</th><th>Rate</th><th>95% CI</th><th>Impact ratio</th><th>p</th><th>TPR</th><th>FPR</th><th>Status</th></tr></thead><tbody><tr class="s-reference"><td>Male</td><td>977</td><td>313</td><td>32.0%</td><td>29%–35%</td><td>1.00</td><td>—</td><td>66.5%</td><td>9.6%</td><td>reference</td></tr><tr class="s-ok"><td>Female</td><td>961</td><td>254</td><td>26.4%</td><td>24%–29%</td><td>0.83</td><td>0.007</td><td>58.4%</td><td>4.7%</td><td>ok</td></tr><tr class="s-excluded"><td>Nonbinary</td><td>32</td><td>9</td><td>28.1%</td><td>16%–45%</td><td>0.88</td><td>0.640</td><td>54.5%</td><td>14.3%</td><td>too small</td></tr></tbody></table></div>
+<h2>race</h2>
+<p class="muted">66 records with an unknown or blank category were left out of the comparison.</p>
+<div class="wrap"><table><thead><tr><th>Group</th><th>n</th><th>Selected</th><th>Rate</th><th>95% CI</th><th>Impact ratio</th><th>p</th><th>TPR</th><th>FPR</th><th>Status</th></tr></thead><tbody><tr class="s-reference"><td>Asian</td><td>315</td><td>116</td><td>36.8%</td><td>32%–42%</td><td>1.00</td><td>—</td><td>75.2%</td><td>10.2%</td><td>reference</td></tr><tr class="s-ok"><td>White</td><td>855</td><td>283</td><td>33.1%</td><td>30%–36%</td><td>0.90</td><td>0.233</td><td>68.3%</td><td>9.4%</td><td>ok</td></tr><tr class="s-adverse"><td>Black</td><td>331</td><td>75</td><td>22.7%</td><td>18%–27%</td><td>0.62</td><td>&lt;0.001</td><td>59.5%</td><td>2.8%</td><td>▲ adverse</td></tr><tr class="s-adverse"><td>Hispanic</td><td>433</td><td>92</td><td>21.2%</td><td>18%–25%</td><td>0.58</td><td>&lt;0.001</td><td>44.5%</td><td>4.4%</td><td>▲ adverse</td></tr></tbody></table></div>
+<h2>sex × race</h2>
+<p class="muted">95 records with an unknown or blank category were left out of the comparison.</p>
+<div class="wrap"><table><thead><tr><th>Group</th><th>n</th><th>Selected</th><th>Rate</th><th>95% CI</th><th>Impact ratio</th><th>p</th><th>TPR</th><th>FPR</th><th>Status</th></tr></thead><tbody><tr class="s-reference"><td>Male · Asian</td><td>148</td><td>63</td><td>42.6%</td><td>35%–51%</td><td>1.00</td><td>—</td><td>77.8%</td><td>16.5%</td><td>reference</td></tr><tr class="s-ok"><td>Male · White</td><td>422</td><td>154</td><td>36.5%</td><td>32%–41%</td><td>0.86</td><td>0.190</td><td>72.3%</td><td>13.3%</td><td>ok</td></tr><tr class="s-adverse"><td>Female · Asian</td><td>154</td><td>47</td><td>30.5%</td><td>24%–38%</td><td>0.72</td><td>0.030</td><td>70.5%</td><td>4.3%</td><td>▲ adverse</td></tr><tr class="s-adverse"><td>Female · White</td><td>408</td><td>123</td><td>30.1%</td><td>26%–35%</td><td>0.71</td><td>0.006</td><td>64.7%</td><td>5.5%</td><td>▲ adverse</td></tr><tr class="s-adverse"><td>Male · Black</td><td>171</td><td>46</td><td>26.9%</td><td>21%–34%</td><td>0.63</td><td>0.003</td><td>65.6%</td><td>3.7%</td><td>▲ adverse</td></tr><tr class="s-adverse"><td>Female · Hispanic</td><td>212</td><td>49</td><td>23.1%</td><td>18%–29%</td><td>0.54</td><td>&lt;0.001</td><td>46.2%</td><td>5.8%</td><td>▲ adverse</td></tr><tr class="s-adverse"><td>Male · Hispanic</td><td>206</td><td>39</td><td>18.9%</td><td>14%–25%</td><td>0.44</td><td>&lt;0.001</td><td>43.9%</td><td>2.4%</td><td>▲ adverse</td></tr><tr class="s-adverse"><td>Female · Black</td><td>152</td><td>28</td><td>18.4%</td><td>13%–25%</td><td>0.43</td><td>&lt;0.001</td><td>51.0%</td><td>2.0%</td><td>▲ adverse</td></tr><tr class="s-excluded"><td>Nonbinary · Asian</td><td>5</td><td>4</td><td>80.0%</td><td>38%–96%</td><td>1.88</td><td>0.097</td><td>100.0%</td><td>50.0%</td><td>too small</td></tr><tr class="s-excluded"><td>Nonbinary · Hispanic</td><td>8</td><td>2</td><td>25.0%</td><td>7%–59%</td><td>0.59</td><td>0.326</td><td>25.0%</td><td>25.0%</td><td>too small</td></tr><tr class="s-excluded"><td>Nonbinary · White</td><td>14</td><td>3</td><td>21.4%</td><td>8%–48%</td><td>0.50</td><td>0.124</td><td>50.0%</td><td>10.0%</td><td>too small</td></tr><tr class="s-excluded"><td>Nonbinary · Black</td><td>5</td><td>0</td><td>0.0%</td><td>0%–43%</td><td>0.00</td><td>0.057</td><td>—</td><td>0.0%</td><td>too small</td></tr></tbody></table></div>
+<footer>FairGauge is a screening tool, not a legal opinion. The four-fifths rule is a rule of thumb; a passing result does not prove a system is fair, and a failing one does not prove intent. Pair it with domain review and, where the law requires, an independent auditor.<br>Generated by fairgauge 0.1.0.</footer>
+</main></body></html>
