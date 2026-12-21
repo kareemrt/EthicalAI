@@ -1,0 +1,176 @@
+{
+  "takehome": "0.1.0",
+  "settings": {
+    "min_wage": 15.0,
+    "cost_per_mile": 0.7,
+    "max_gap_min": 45
+  },
+  "total": {
+    "label": "All weeks",
+    "trips": 643,
+    "hours": 286.53,
+    "gross": 6039.8,
+    "expenses": 1959.65,
+    "net": 4080.15,
+    "net_hourly": 14.24,
+    "waiting_share": 0.3723,
+    "take_rate": 0.3476
+  },
+  "weeks": [
+    {
+      "label": "2026-W37",
+      "trips": 53,
+      "hours": 23.73,
+      "gross": 524.13,
+      "expenses": 150.78,
+      "net": 373.35,
+      "net_hourly": 15.73,
+      "waiting_share": 0.4059,
+      "take_rate": 0.3088
+    },
+    {
+      "label": "2026-W38",
+      "trips": 53,
+      "hours": 22.18,
+      "gross": 552.2,
+      "expenses": 166.74,
+      "net": 385.46,
+      "net_hourly": 17.38,
+      "waiting_share": 0.3035,
+      "take_rate": 0.3007
+    },
+    {
+      "label": "2026-W39",
+      "trips": 51,
+      "hours": 22.28,
+      "gross": 456.27,
+      "expenses": 130.34,
+      "net": 325.93,
+      "net_hourly": 14.63,
+      "waiting_share": 0.4271,
+      "take_rate": 0.3309
+    },
+    {
+      "label": "2026-W40",
+      "trips": 57,
+      "hours": 24.42,
+      "gross": 554.51,
+      "expenses": 169.26,
+      "net": 385.25,
+      "net_hourly": 15.78,
+      "waiting_share": 0.3604,
+      "take_rate": 0.3296
+    },
+    {
+      "label": "2026-W41",
+      "trips": 53,
+      "hours": 23.3,
+      "gross": 500.33,
+      "expenses": 152.25,
+      "net": 348.08,
+      "net_hourly": 14.94,
+      "waiting_share": 0.382,
+      "take_rate": 0.3401
+    },
+    {
+      "label": "2026-W42",
+      "trips": 48,
+      "hours": 21.12,
+      "gross": 462.03,
+      "expenses": 157.99,
+      "net": 304.04,
+      "net_hourly": 14.4,
+      "waiting_share": 0.337,
+      "take_rate": 0.3346
+    },
+    {
+      "label": "2026-W43",
+      "trips": 56,
+      "hours": 24.65,
+      "gross": 522.05,
+      "expenses": 163.52,
+      "net": 358.53,
+      "net_hourly": 14.54,
+      "waiting_share": 0.3732,
+      "take_rate": 0.349
+    },
+    {
+      "label": "2026-W44",
+      "trips": 55,
+      "hours": 23.08,
+      "gross": 472.53,
+      "expenses": 145.39,
+      "net": 327.14,
+      "net_hourly": 14.17,
+      "waiting_share": 0.3682,
+      "take_rate": 0.3669
+    },
+    {
+      "label": "2026-W45",
+      "trips": 58,
+      "hours": 27.97,
+      "gross": 533.44,
+      "expenses": 195.23,
+      "net": 338.21,
+      "net_hourly": 12.09,
+      "waiting_share": 0.3957,
+      "take_rate": 0.364
+    },
+    {
+      "label": "2026-W46",
+      "trips": 61,
+      "hours": 27.75,
+      "gross": 545.01,
+      "expenses": 201.67,
+      "net": 343.34,
+      "net_hourly": 12.37,
+      "waiting_share": 0.3628,
+      "take_rate": 0.3695
+    },
+    {
+      "label": "2026-W47",
+      "trips": 55,
+      "hours": 25.53,
+      "gross": 488.0,
+      "expenses": 162.05,
+      "net": 325.95,
+      "net_hourly": 12.77,
+      "waiting_share": 0.4021,
+      "take_rate": 0.3722
+    },
+    {
+      "label": "2026-W48",
+      "trips": 43,
+      "hours": 20.52,
+      "gross": 429.3,
+      "expenses": 164.43,
+      "net": 264.87,
+      "net_hourly": 12.91,
+      "waiting_share": 0.3347,
+      "take_rate": 0.4014
+    }
+  ],
+  "same_work_index": [
+    100.0,
+    98.03,
+    96.31,
+    96.11,
+    95.07,
+    93.02,
+    93.46,
+    87.48,
+    87.12,
+    82.61,
+    86.95,
+    87.46
+  ],
+  "monthly_change": -0.0609,
+  "pay_explained_r2": 0.8215,
+  "findings": [
+    "After $0.70/mile in vehicle costs you earned $14.24/hour across 287 working hours (gross $21.08/hour).",
+    "9 of 12 weeks paid less than the $15.00 minimum wage after expenses (lowest: 2026-W45 at $12.09/hour).",
+    "37% of your working time (107 hours) was unpaid time waiting between jobs.",
+    "Pay for the same work fell about 6.1% every 4 weeks (last week's index: 87 vs. 100 in week one), after accounting for trip length.",
+    "On trips where the customer's price is known, the platform kept 35% of it."
+  ]
+}

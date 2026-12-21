@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "takehome"
+version = "0.1.0"
+description = "See what gig work really pays: a local, private pay audit for app-based workers."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+takehome = "takehome.cli:main"
+
+[tool.setuptools]
+packages = ["takehome"]
