@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" width="560" role="img" aria-label="Bad pipes found sooner" font-family="system-ui, sans-serif">
+<rect width="560" height="440" rx="8" fill="#ffffff"/>
+<text x="56.0" y="28.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Bad pipes found sooner</text>
+<text x="56.0" y="48.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Share of lead and galvanized lines found, by share of digs made</text>
+<path d="M56 384.0H526" stroke="#e6e6e6"/>
+<text x="48.0" y="388.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+<text x="56.0" y="404.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0%</text>
+<path d="M56 309.0H526" stroke="#e6e6e6"/>
+<text x="48.0" y="313.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">25%</text>
+<text x="173.5" y="404.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">25%</text>
+<path d="M56 234.0H526" stroke="#e6e6e6"/>
+<text x="48.0" y="238.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">50%</text>
+<text x="291.0" y="404.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">50%</text>
+<path d="M56 159.0H526" stroke="#e6e6e6"/>
+<text x="48.0" y="163.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">75%</text>
+<text x="408.5" y="404.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">75%</text>
+<path d="M56 84.0H526" stroke="#e6e6e6"/>
+<text x="48.0" y="88.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">100%</text>
+<text x="526.0" y="404.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">100%</text>
+<text x="291.0" y="424.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">digs made</text>
+<path d="M56 384L526 84" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="56.0,384.0 79.5,364.9 103.0,348.5 126.5,334.1 150.0,313.5 173.5,292.1 197.0,280.0 220.5,254.3 244.0,224.4 267.5,206.7 291.0,194.6 314.5,180.6 338.0,170.8 361.5,161.4 385.0,151.7 408.5,146.1 432.0,137.7 455.5,124.6 479.0,113.4 502.5,96.1 526.0,84.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="56.0" cy="384.0" r="10" fill="transparent"><title>oldest pipe first: 0% of digs finds 0%</title></circle>
+<circle cx="79.5" cy="364.9" r="10" fill="transparent"><title>oldest pipe first: 5% of digs finds 6%</title></circle>
+<circle cx="103.0" cy="348.5" r="10" fill="transparent"><title>oldest pipe first: 10% of digs finds 12%</title></circle>
+<circle cx="126.5" cy="334.1" r="10" fill="transparent"><title>oldest pipe first: 15% of digs finds 17%</title></circle>
+<circle cx="150.0" cy="313.5" r="10" fill="transparent"><title>oldest pipe first: 20% of digs finds 23%</title></circle>
+<circle cx="173.5" cy="292.1" r="10" fill="transparent"><title>oldest pipe first: 25% of digs finds 31%</title></circle>
+<circle cx="197.0" cy="280.0" r="10" fill="transparent"><title>oldest pipe first: 30% of digs finds 35%</title></circle>
+<circle cx="220.5" cy="254.3" r="10" fill="transparent"><title>oldest pipe first: 35% of digs finds 43%</title></circle>
+<circle cx="244.0" cy="224.4" r="10" fill="transparent"><title>oldest pipe first: 40% of digs finds 53%</title></circle>
+<circle cx="267.5" cy="206.7" r="10" fill="transparent"><title>oldest pipe first: 45% of digs finds 59%</title></circle>
+<circle cx="291.0" cy="194.6" r="10" fill="transparent"><title>oldest pipe first: 50% of digs finds 63%</title></circle>
+<circle cx="314.5" cy="180.6" r="10" fill="transparent"><title>oldest pipe first: 55% of digs finds 68%</title></circle>
+<circle cx="338.0" cy="170.8" r="10" fill="transparent"><title>oldest pipe first: 60% of digs finds 71%</title></circle>
+<circle cx="361.5" cy="161.4" r="10" fill="transparent"><title>oldest pipe first: 65% of digs finds 74%</title></circle>
+<circle cx="385.0" cy="151.7" r="10" fill="transparent"><title>oldest pipe first: 70% of digs finds 77%</title></circle>
+<circle cx="408.5" cy="146.1" r="10" fill="transparent"><title>oldest pipe first: 75% of digs finds 79%</title></circle>
+<circle cx="432.0" cy="137.7" r="10" fill="transparent"><title>oldest pipe first: 80% of digs finds 82%</title></circle>
+<circle cx="455.5" cy="124.6" r="10" fill="transparent"><title>oldest pipe first: 85% of digs finds 86%</title></circle>
+<circle cx="479.0" cy="113.4" r="10" fill="transparent"><title>oldest pipe first: 90% of digs finds 90%</title></circle>
+<circle cx="502.5" cy="96.1" r="10" fill="transparent"><title>oldest pipe first: 95% of digs finds 96%</title></circle>
+<circle cx="526.0" cy="84.0" r="10" fill="transparent"><title>oldest pipe first: 100% of digs finds 100%</title></circle>
+<polyline points="56.0,384.0 79.5,344.8 103.0,314.9 126.5,289.8 150.0,262.7 173.5,244.5 197.0,231.0 220.5,217.4 244.0,207.6 267.5,195.0 291.0,179.2 314.5,164.7 338.0,148.4 361.5,137.2 385.0,129.3 408.5,118.5 432.0,107.8 455.5,98.0 479.0,91.5 502.5,87.3 526.0,84.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="56.0" cy="384.0" r="10" fill="transparent"><title>firstdig: 0% of digs finds 0%</title></circle>
+<circle cx="79.5" cy="344.8" r="10" fill="transparent"><title>firstdig: 5% of digs finds 13%</title></circle>
+<circle cx="103.0" cy="314.9" r="10" fill="transparent"><title>firstdig: 10% of digs finds 23%</title></circle>
+<circle cx="126.5" cy="289.8" r="10" fill="transparent"><title>firstdig: 15% of digs finds 31%</title></circle>
+<circle cx="150.0" cy="262.7" r="10" fill="transparent"><title>firstdig: 20% of digs finds 40%</title></circle>
+<circle cx="173.5" cy="244.5" r="10" fill="transparent"><title>firstdig: 25% of digs finds 47%</title></circle>
+<circle cx="197.0" cy="231.0" r="10" fill="transparent"><title>firstdig: 30% of digs finds 51%</title></circle>
+<circle cx="220.5" cy="217.4" r="10" fill="transparent"><title>firstdig: 35% of digs finds 56%</title></circle>
+<circle cx="244.0" cy="207.6" r="10" fill="transparent"><title>firstdig: 40% of digs finds 59%</title></circle>
+<circle cx="267.5" cy="195.0" r="10" fill="transparent"><title>firstdig: 45% of digs finds 63%</title></circle>
+<circle cx="291.0" cy="179.2" r="10" fill="transparent"><title>firstdig: 50% of digs finds 68%</title></circle>
+<circle cx="314.5" cy="164.7" r="10" fill="transparent"><title>firstdig: 55% of digs finds 73%</title></circle>
+<circle cx="338.0" cy="148.4" r="10" fill="transparent"><title>firstdig: 60% of digs finds 79%</title></circle>
+<circle cx="361.5" cy="137.2" r="10" fill="transparent"><title>firstdig: 65% of digs finds 82%</title></circle>
+<circle cx="385.0" cy="129.3" r="10" fill="transparent"><title>firstdig: 70% of digs finds 85%</title></circle>
+<circle cx="408.5" cy="118.5" r="10" fill="transparent"><title>firstdig: 75% of digs finds 88%</title></circle>
+<circle cx="432.0" cy="107.8" r="10" fill="transparent"><title>firstdig: 80% of digs finds 92%</title></circle>
+<circle cx="455.5" cy="98.0" r="10" fill="transparent"><title>firstdig: 85% of digs finds 95%</title></circle>
+<circle cx="479.0" cy="91.5" r="10" fill="transparent"><title>firstdig: 90% of digs finds 98%</title></circle>
+<circle cx="502.5" cy="87.3" r="10" fill="transparent"><title>firstdig: 95% of digs finds 99%</title></circle>
+<circle cx="526.0" cy="84.0" r="10" fill="transparent"><title>firstdig: 100% of digs finds 100%</title></circle>
+<path d="M56 66h20" stroke="#257de0" stroke-width="2" stroke-dasharray=""/>
+<text x="82.0" y="70.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">firstdig</text>
+<path d="M196 66h20" stroke="#f47230" stroke-width="2" stroke-dasharray=""/>
+<text x="222.0" y="70.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">oldest pipe first</text>
+<path d="M336 66h20" stroke="#666666" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="362.0" y="70.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">no ranking</text>
+</svg>
