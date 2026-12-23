@@ -1,0 +1,336 @@
+id,name,lat,lon,open
+open-6,Surprise Resource Center,33.62640,-112.33206,yes
+open-7,Vista del Camino Community Center,33.45877,-111.91373,yes
+open-8,Agave Library,33.69939,-112.13988,yes
+open-9,Century Library,33.50598,-112.04342,yes
+open-10,Prickly Pear Library,33.37656,-112.13876,yes
+open-11,Cholla Library,33.57824,-112.11964,yes
+open-12,Desert Broom Library,33.75449,-111.99227,yes
+open-13,Desert Sage Library,33.47397,-112.22329,yes
+open-14,Harmon Library,33.43591,-112.08006,yes
+open-15,Ironwood Library,33.30483,-111.98948,yes
+open-16,Juniper Library,33.65416,-112.09829,yes
+open-17,Mesquite Library,33.60468,-111.98340,yes
+open-18,Ocotillo Library,33.39252,-112.07475,yes
+open-19,Palo Verde Library,33.50042,-112.16991,yes
+open-20,Saguaro Library,33.47869,-111.98291,yes
+open-21,Yucca Library,33.51981,-112.09160,yes
+open-22,Acacia Library,33.56618,-112.06309,yes
+open-24,Stapley Drive Integrated Care,33.39499,-111.80458,yes
+open-25,Downtown Family Health Clinic,33.44538,-112.08858,yes
+open-27,Mustang Library,33.57776,-111.88453,yes
+open-30,Appaloosa Library,33.69517,-111.92239,yes
+open-38,Burton Barr Central Library,33.46252,-112.07312,yes
+open-39,South Mountain Community Library,33.38213,-112.03130,yes
+open-45,Mitchell Clinic,33.48883,-112.07177,yes
+open-49,AZCEND,33.29804,-111.84344,yes
+open-51,Glendale Adult Center,33.57966,-112.18960,yes
+open-52,Foothills Recreation & Aquatics Center,33.65492,-112.17808,yes
+open-53,Glendale Main Library,33.57743,-112.18724,yes
+open-54,Foothills Library,33.65937,-112.17998,yes
+open-55,Chandler Downtown Library,33.30344,-111.83833,yes
+open-56,Sunset Library,33.32141,-111.92512,yes
+open-57,Hamilton Library,33.25327,-111.84251,yes
+open-58,Basha Library,33.21995,-111.75665,yes
+open-59,Heroes Regional Library,33.52506,-112.23588,yes
+open-60,Tumbleweed Recreation Center,33.27626,-111.82924,yes
+open-61,Chandler Nature Center,33.23502,-111.77079,yes
+open-66,Scottsdale Congregational United Church of Christ,33.50093,-111.90018,yes
+open-73,Surprise Regional Public Library,33.62995,-112.37622,yes
+open-74,Asante Library,33.69757,-112.41835,yes
+open-75,Mesa Dining Room,33.40744,-111.83361,yes
+open-76,Arabian Library,33.62768,-111.86342,yes
+open-82,"First United Methodist Church of Mesa, Outreach Center",33.41224,-111.83080,yes
+open-83,Valle del Sol Central,33.49198,-112.06464,yes
+open-84,Valle del Sol South Phoenix,33.43562,-112.07470,yes
+open-85,Valle del Sol - Indian School,33.49602,-112.15400,yes
+open-86,Valle del Sol - East Valley,33.43451,-111.83898,yes
+open-96,Civic Center Library,33.49194,-111.92050,yes
+open-97,Phoenix Dining room,33.44476,-112.08649,yes
+open-106,Family & Youth Heat Center at Melabiz Community Hub,33.40817,-111.96204,yes
+open-113,White Tank Library,33.56699,-112.49769,yes
+open-114,Litchfield Park Library,33.51365,-112.35861,yes
+open-115,Guadalupe Library,33.36217,-111.96247,yes
+open-116,Ed Robson Library,33.21832,-111.88163,yes
+open-117,Aguila Library,33.94238,-113.17212,yes
+open-118,Perry Library,33.26266,-111.74782,yes
+open-119,Fountain Hills Library,33.60296,-111.72171,yes
+open-120,North Valley Regional Library,33.85236,-112.13991,yes
+open-121,El Mirage Library,33.60700,-112.32434,yes
+open-122,Georgia T. Lord Library,33.46752,-112.38536,yes
+school-3524,Silvestre S. Herrera Elementary School,33.43508,-112.05910,no
+school-3525,Solano Elementary School,33.51718,-112.09298,no
+school-3526,Sonoran Foothills School,33.77545,-112.10527,no
+school-3536,Creighton Academy,33.46621,-112.02022,no
+school-3537,Maricopa Institute Of Technology,33.41209,-112.17886,no
+school-3538,Stetson Hills Elementary School,33.71797,-112.15043,no
+school-3539,Sweetwater School,33.60408,-112.15680,no
+school-3540,Sweet Water Community School,33.60652,-111.98992,no
+school-3541,Sunnyslope School,33.57455,-112.07080,no
+school-3542,T.G. Barr Academy Of Global Studies,33.38546,-112.03652,no
+school-3543,Sunset Ridge School,33.80877,-112.13124,no
+school-3544,Sunland Stem Academy,33.39719,-112.08166,no
+school-3546,Villa De Paz Elementary School,33.50675,-112.28415,no
+school-3547,Valley View Leadership Academy,33.37206,-112.08488,no
+school-3548,Edison Elementary School,33.45741,-112.04412,no
+school-3550,Union Park School,33.71856,-112.10738,no
+school-3558,Westwood Elementary School,33.50653,-112.10804,no
+school-3560,Whittier Elementary School,33.46967,-112.04815,no
+school-3561,William R. Sullivan Elementary School,33.44857,-112.12656,no
+school-3562,Vista Del Sur Accelerated Academy,33.37088,-112.14474,no
+school-3563,Westwind Elementary School,33.50241,-112.25144,no
+school-3564,Wilson Primary School,33.45307,-112.01681,no
+school-3565,Clarendon Elementary School,33.49105,-112.08796,no
+school-3566,Palomino Intermediate School,33.63071,-112.01903,no
+school-3567,Echo Mountain Intermediate School,33.65071,-112.04446,no
+school-3570,Granada Elementary School - East Campus,33.50256,-112.12516,no
+school-3572,Wilson Elementary School,33.45429,-112.01771,no
+school-3575,Sevilla West School,33.51645,-112.14397,no
+school-3579,Encanto Elementary School,33.48864,-112.09019,no
+school-3581,Sevilla Elementary School - East Campus,33.51604,-112.14146,no
+school-3582,Granada Elementary School - West Campus,33.50253,-112.12785,no
+school-3583,Palomino Primary School,33.63217,-112.01929,no
+school-3584,Alta E. Butler School,33.45835,-112.14199,no
+school-3585,Union Elementary School,33.41098,-112.25588,no
+school-3587,Martin Luther King Jr Elementary School,33.40423,-112.03368,no
+school-3588,Echo Mountain Primary School,33.64992,-112.04278,no
+school-3589,Madison Camelview Elementary School,33.50293,-112.03798,no
+school-3593,C.O. Greenfield Academy Of Design And Innovation,33.38215,-112.05802,no
+school-3599,Orangedale Early Learning Center,33.47334,-111.97218,no
+school-3603,Lowell School,33.43639,-112.07686,no
+school-3605,Liberty Elementary School,33.62075,-111.96977,no
+school-3606,Sunrise Middle School,33.61946,-111.97141,no
+school-3608,Cesar Chavez High School,33.37611,-112.14520,no
+school-3609,Sunnyslope High School,33.56734,-112.07552,no
+school-3610,Kyrene De Los Cerritos School,33.31266,-112.05667,no
+school-3611,Sunburst Elementary,33.61503,-112.16058,no
+school-3612,Indian Bend Elementary School,33.61273,-112.00372,no
+school-3613,Jame P. Lee Early Childhood Learning Center,33.62340,-111.99962,no
+school-3614,Sunrise Elementary School,33.64553,-112.12648,no
+school-3615,Washington Elementary School,33.55493,-112.11597,no
+school-3616,Ocotillo Elementary,33.53414,-112.12787,no
+school-3617,Desert Sage Elementary School,33.70497,-112.14711,no
+school-3618,Richard E Miller Elementary,33.56122,-112.10022,no
+school-3620,Arroyo Elementary School,33.58850,-112.15761,no
+school-3621,Horseshoe Trails Elementary School,33.73309,-111.96580,no
+school-3622,Larry C. Kennedy School,33.48805,-112.02226,no
+school-3623,Copper Canyon Elementary School,33.64699,-111.96482,no
+school-3624,Joseph Zito Elementary School,33.47249,-112.15667,no
+school-3625,Kyrene De La Sierra School,33.29589,-112.05872,no
+school-3626,Kyrene De La Esperanza School,33.31165,-111.99353,no
+school-3628,Griffith Elementary School,33.46895,-111.98436,no
+school-3629,Eagle Ridge Elementary School,33.66644,-112.05434,no
+school-3630,"Manuel Pena, Jr. Elementary School",33.47648,-112.23008,no
+school-3631,Acacia School,33.61656,-112.12379,no
+school-3632,Chaparral Elementary School,33.60748,-112.14045,no
+school-3633,Tumbleweed Elementary School,33.59399,-112.14443,no
+school-3635,Bret Tarver Leadership Academy,33.49890,-112.17034,no
+school-3637,Desert Shadows Elementary School,33.60568,-111.95353,no
+school-3639,Esperanza Elementary School (Dv),33.67395,-112.07729,no
+school-3640,Desert Trails Elementary School,33.69072,-111.97954,no
+school-3641,Campo Bello Elementary School,33.64745,-112.02550,no
+school-3642,Moon Mountain Elementary,33.60779,-112.09795,no
+school-3643,"Augustus H. Shaw, Jr. Montessori School",33.44920,-112.05373,no
+school-3644,Mountain Shadows Elementary School,33.66335,-112.15858,no
+school-3645,Park Meadows Elementary School,33.66642,-112.13532,no
+school-3646,Mitchell Elementary School,33.46832,-112.14832,no
+school-3647,Sun Canyon Elementary School,33.43067,-112.23510,no
+school-3648,Manzanita Elementary School,33.55977,-112.14345,no
+school-3649,North Ranch Elementary School,33.63554,-111.94975,no
+school-3650,Kyrene Monte Vista School,33.30836,-112.02648,no
+school-3651,Holiday Park Elementary School,33.50022,-112.20161,no
+school-3652,Orangewood Elementary School,33.54490,-112.09692,no
+school-3653,Longview Elementary School,33.49371,-112.05552,no
+school-3654,Sunridge Elementary School,33.45912,-112.19431,no
+school-3655,Whispering Wind School,33.63136,-111.98914,no
+school-3656,Cactus View Elementary School,33.64652,-112.07472,no
+school-3657,Peralta Elementary School,33.47276,-112.21296,no
+school-3660,Brunson Lee Elementary School,33.46316,-111.97915,no
+school-3661,Alta Vista Elementary School,33.56473,-112.12599,no
+school-3662,Fireside Elementary School,33.68106,-112.00171,no
+school-3664,Cactus Wren Elementary School,33.57395,-112.14333,no
+school-3665,David Crockett School,33.45457,-112.00381,no
+school-3666,Desert View Elementary School,33.56267,-112.06900,no
+school-3667,Sunset Elementary School (Cartwright),33.48801,-112.20005,no
+school-3668,Tomahawk Elementary School,33.49960,-112.22833,no
+school-3669,Hopi Elementary School,33.49664,-111.96919,no
+school-3670,Roadrunner School (Pv),33.59032,-112.00345,no
+school-3671,Shaw Butte Elementary,33.59730,-112.10424,no
+school-3672,Kyrene Del Milenio School,33.29860,-111.98352,no
+school-3673,J. B. Sutton Elementary School,33.45897,-112.12562,no
+school-3675,Heatherbrae Elementary School,33.49893,-112.21116,no
+school-3676,Las Brisas School,33.70463,-112.18506,no
+school-3677,Tavan Elementary School,33.48889,-111.98197,no
+school-3678,Kyrene De Las Lomas School,33.33956,-111.99477,no
+school-3679,Lookout Mountain Elementary,33.62532,-112.07692,no
+school-3680,Desert Cove Elementary School,33.58724,-112.02267,no
+school-3681,Tuscano Elementary School,33.41475,-112.23117,no
+school-3682,Sunset Canyon School,33.65830,-112.02325,no
+school-3683,Fowler Elementary School,33.45123,-112.20511,no
+school-3684,Roadrunner Elementary School (Washington),33.55028,-112.14335,no
+school-3685,Mirage Elementary School,33.64895,-112.14396,no
+school-3686,Arthur M. Hamilton School,33.42989,-112.10298,no
+school-3687,Ironwood Elementary School,33.61979,-112.14315,no
+school-3688,Desert Willow Elementary School,33.76875,-111.98752,no
+school-3691,"Cloves C. Campbell, Sr. Elementary School",33.37116,-112.02588,no
+school-3692,Country Place Elementary School,33.41767,-112.27883,no
+school-3694,Desert Oasis Elementary School,33.46581,-112.24980,no
+school-3695,Dos Rios Elementary,33.42843,-112.24764,no
+school-3696,Desert Horizon Elementary School,33.48662,-112.24464,no
+school-3697,Cordova Elementary School,33.51924,-112.13383,no
+school-3698,Copper King Elementary School,33.50233,-112.29230,no
+school-3701,Faith North Preschool,33.44860,-112.06163,no
+school-3703,Global Academy Of Phoenix,33.53253,-112.14163,no
+school-3705,Inspiration Mountain School,33.73108,-112.18191,no
+school-3706,Loma Linda Elementary School,33.49161,-112.03727,no
+school-3707,Irene Lopez School,33.40400,-112.05625,no
+school-3708,Ed And Verma Pastor Elementary School,33.38815,-112.10456,no
+school-3709,Machan School,33.47708,-112.03554,no
+school-3712,James W. Rice Elementary School,33.50303,-112.15939,no
+school-3713,Garfield Middle School,33.45758,-112.05376,no
+school-3715,Ignacio Conchos Elementary School,33.38536,-112.09531,no
+school-3716,Hurley Ranch Elementary School,33.41281,-112.25188,no
+school-3717,Kuban Elementary School,33.43978,-112.12797,no
+school-3720,Glenn L. Downs Elementary School,33.48961,-112.16055,no
+school-3721,Gateway School,33.46215,-112.00645,no
+school-3722,Kenilworth Elementary School,33.46236,-112.08071,no
+school-3724,Madison Meadows Middle School,33.53382,-112.07647,no
+school-3725,Madison #1 Middle School,33.51812,-112.04590,no
+school-3726,Maxine O. Bush Elementary School,33.36578,-112.06860,no
+school-3727,Maryland School,33.53275,-112.10282,no
+school-3728,Monte Vista Elementary School,33.48734,-112.00541,no
+school-3729,Bethune Elementary School,33.43462,-112.09226,no
+school-3730,Madison Simis Elementary School,33.54280,-112.06200,no
+school-3731,Madison Park Middle School,33.50155,-112.05025,no
+school-3732,Magnet Traditional School,33.47718,-112.10874,no
+school-3733,Maie Bartlett Heard Elementary School,33.47990,-112.10915,no
+school-3734,Madison Traditional Academy,33.53071,-112.06120,no
+school-3735,Madrid Neighborhood School,33.48801,-112.13931,no
+school-3736,Mountain View School,33.58150,-112.08386,no
+school-3738,Madison Rose Lane Elementary School,33.52572,-112.05736,no
+school-3741,Maurice C. Cash School,33.40017,-112.14068,no
+school-3743,North Canyon High School,33.65669,-112.04344,no
+school-3746,Palm Lane Elementary School,33.47036,-112.19766,no
+school-3747,Norterra Canyon School,33.73027,-112.10613,no
+school-3751,Iron Mountain Academy,33.47029,-112.00382,no
+school-3753,Paseo Hills Elementary,33.68609,-112.12942,no
+school-3754,Percy L. Julian School,33.40304,-112.03543,no
+school-3756,Pendergast Elementary School,33.49016,-112.25819,no
+school-3757,Riverside Elementary School,33.43369,-112.17061,no
+school-3759,Emerson Elementary School,33.46911,-112.06152,no
+school-3762,Pueblo Del Sol,33.48917,-112.14200,no
+school-3764,King's Ridge Preparatory Academy,33.41524,-112.19931,no
+school-3765,Shadow Mountain High School,33.58287,-112.01940,no
+school-3766,Sheely Farms Elementary School,33.47353,-112.26249,no
+school-3769,Bernard Black Entrepreneurial School,33.38767,-112.11713,no
+school-3770,Biltmore Preparatory Academy,33.50503,-112.00916,no
+school-3771,Frank Borman Elementary School,33.49031,-112.17737,no
+school-3773,Mountain Pointe High School,33.32596,-111.99100,no
+school-3776,Kyrene Centennial Middle School,33.32103,-112.00650,no
+school-3777,Laveen Elementary School,33.35700,-112.14928,no
+school-3778,Betty Fairfax High School,33.37151,-112.18271,no
+school-3779,Laveen Leadership Academy At Cheatham Farms,33.36924,-112.16066,no
+school-3780,Desert Meadows Elementary School,33.37188,-112.20510,no
+school-3782,Tres Rios Elementary School,33.40083,-112.27933,no
+school-3783,Trailside Point Performing Arts Academy,33.38512,-112.21475,no
+school-3784,Rogers Ranch Stem Academy,33.38602,-112.15927,no
+school-3785,Capitol Elementary School,33.45195,-112.09492,no
+school-3786,Canyon Springs Stem Academy,33.87395,-112.15545,no
+school-3788,Cartwright Elementary School,33.47856,-112.18596,no
+school-3790,Catalina Ventura School,33.53005,-112.14209,no
+school-3791,Cesar E. Chavez Community School,33.41096,-112.06742,no
+school-3793,Charles W. Harris Elementary School,33.47254,-112.17820,no
+school-3796,Kyrene De Los Lagos School,33.29241,-112.00834,no
+school-3797,Richard E. Miller Elementary School,33.56341,-112.10218,no
+school-3799,John Jacobs Elementary School,33.61766,-112.10937,no
+school-3800,Esperanza Elementary School (Isaac),33.46504,-112.12541,no
+school-3801,Quail Run Elementary School,33.66131,-112.01005,no
+school-3802,G. Frank Davidson Elementary School,33.48692,-112.21109,no
+school-3803,Lone Mountain Elementary School,33.76375,-111.96800,no
+school-3805,John F. Kennedy Elementary School,33.38415,-112.05790,no
+school-3806,Traditional Academy At Bellair,33.64678,-112.16100,no
+school-3807,Larkspur Elementary School,33.60083,-112.02924,no
+school-3808,Sahuaro Elementary,33.60276,-112.12960,no
+school-3809,Desert Springs Elementary School,33.62069,-111.95245,no
+school-3810,Hidden Hills Elementary School,33.61088,-112.04298,no
+school-3811,Boulder Creek Elementary School,33.69360,-112.03554,no
+school-3812,Madison Heights Elementary School,33.54128,-112.03510,no
+school-3813,Sonoran Sky Elementary School (Pendergast),33.51626,-112.27810,no
+school-3814,Constitution Elementary School,33.65294,-112.09230,no
+school-3816,Village Meadows Elementary School,33.64888,-112.10383,no
+school-3817,Nevitt Elementary School,33.38745,-111.98465,no
+school-3818,Justine Spitalny Elementary School,33.48567,-112.15747,no
+school-3819,Sandpiper Elementary School,33.61567,-111.93599,no
+school-3823,Estrella Foothills Global Academy,33.34177,-112.17625,no
+school-3824,Alhambra Preschool Academy,33.50294,-112.16196,no
+school-3825,Southwest Elementary School,33.36222,-112.08840,no
+school-3830,Byron A. Berry Preschool,33.47524,-112.18814,no
+school-3831,Cartwright Early Childhood Center,33.50304,-112.17562,no
+school-3832,Austin Centers For Exceptional Students,33.59048,-112.00472,no
+school-3836,Vista Peak Elementary School,33.66718,-112.09080,no
+school-3837,Wildfire Elementary School,33.69323,-111.98824,no
+school-3838,Lakeview Elementary School,33.58954,-112.12451,no
+school-3839,Starlight Park Elementary School,33.48748,-112.22968,no
+school-3840,John F. Long Elementary School,33.50124,-112.17689,no
+school-3842,Mercury Mine Elementary School,33.57372,-112.02225,no
+school-3843,Sky Crossing Elementary School,33.68825,-112.01057,no
+school-3853,Abraham Lincoln Traditional School,33.58075,-112.14387,no
+school-3855,Amberlea Neighborhood School,33.47600,-112.24070,no
+school-3856,Alhambra Traditional School,33.52171,-112.11646,no
+school-3860,Barry Goldwater High School,33.67745,-112.11957,no
+school-3862,Desert Sands Middle School,33.50238,-112.19588,no
+school-3864,Greenway Middle School,33.62306,-112.01660,no
+school-3865,Tillman Middle School,33.46171,-111.99070,no
+school-3868,Morris K. Udall Escuela De Bellas Artes,33.45835,-112.13950,no
+school-3869,Arcadia High School,33.49418,-111.98186,no
+school-3870,Osborn Middle School,33.50627,-112.08768,no
+school-3873,Western Valley Middle School,33.43053,-112.19434,no
+school-3875,Franklin Police And Fire High School,33.46552,-112.09504,no
+school-3876,Sierra Linda High School,33.41787,-112.20486,no
+school-3879,Isaac Middle School,33.46677,-112.13273,no
+school-3880,Santa Maria Middle School,33.42365,-112.21571,no
+school-3882,Palo Verde Middle School,33.54664,-112.14332,no
+school-3883,Paradise Valley High School,33.64123,-111.99775,no
+school-3884,Moon Valley High School,33.59595,-112.13724,no
+school-3887,Maryvale High School,33.48879,-112.18600,no
+school-3888,Desert Foothills Junior High,33.61990,-112.13026,no
+school-3891,Mountain Sky Junior High,33.63191,-112.08218,no
+school-3892,Trevor G. Browne High School,33.48249,-112.21968,no
+school-3894,Central High School,33.50249,-112.07332,no
+school-3895,Vista Verde Middle School,33.64817,-112.02099,no
+school-3896,Explorer Middle School,33.68890,-111.98525,no
+school-3898,Camelback High School,33.50325,-112.02274,no
+school-3900,Horizon High School,33.62490,-111.95956,no
+school-3901,Ingleside Middle School,33.48834,-111.96429,no
+school-3903,Wilson College Prep,33.45465,-112.01665,no
+school-3904,Linda Abril Education Academy,33.48369,-112.10045,no
+school-3905,Phoenix Coding Academy,33.50092,-112.07250,no
+school-3906,Phoenix Educator Preparatory,33.50888,-112.13992,no
+school-3909,Shea Middle School,33.58286,-112.02287,no
+school-3910,Desiderata,33.48128,-112.13309,no
+school-3911,Cortez High School,33.56667,-112.12600,no
+school-3912,Kyrene Akimel A-Al Middle School,33.29368,-112.02324,no
+school-3917,Sonoran Trails Middle School,33.73300,-111.96243,no
+school-3918,Washington High School,33.53811,-112.10703,no
+school-3919,Metro Tech Vocational Institute Of Phoenix,33.48123,-112.10225,no
+school-3920,North High School,33.47947,-112.05799,no
+school-3921,South Mountain High School,33.39858,-112.06276,no
+school-3922,Royal Palm Middle School,33.56122,-112.10022,no
+school-3923,Choice Learning Academy,33.51652,-112.10882,no
+school-3925,Bioscience High School,33.45589,-112.06686,no
+school-3929,Greenway High School,33.62573,-112.14531,no
+school-3930,Sandra Day Oconnor High School,33.71789,-112.13817,no
+school-3931,Marc T. Atkinson Middle School,33.49912,-112.17279,no
+school-3934,Alhambra High School,33.50888,-112.13992,no
+school-3935,Thunderbird High School,33.61241,-112.09632,no
+school-3936,Estrella Middle School,33.49045,-112.21989,no
+school-3937,Pinnacle High School,33.68128,-112.00876,no
+school-3941,Cholla Middle School,33.59079,-112.12646,no
+school-3942,Raul H Castro Middle School,33.47838,-112.22982,no
+school-3943,Desert Shadows Middle School,33.60666,-111.95347,no
+school-3944,Mountain Trail Middle School,33.69363,-112.03266,no
+school-3947,Kyrene Altadena Middle School,33.31266,-112.05667,no
+school-3948,Carl Hayden Community High School,33.45830,-112.13228,no
+school-3950,Deer Valley Middle School,33.68125,-112.11795,no
+school-3953,Desert Vista High School,33.29674,-112.01676,no
+school-3954,Bostrom Alternative Center,33.48871,-112.11649,no

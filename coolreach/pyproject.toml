@@ -1,0 +1,17 @@
+[project]
+name = "coolreach"
+version = "0.1.0"
+description = "Place cooling centres where the people most at risk can walk to them"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+coolreach = "coolreach.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["coolreach"]
