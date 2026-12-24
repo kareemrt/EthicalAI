@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Holdover: outage plan for home medical devices</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Holdover</h1>
+    <p>How long your backup power will last, what to unplug, and when to leave.</p>
+    <p id="example" class="note" hidden>
+      <span>Example only: this is a made-up household. Replace it with yours.</span>
+      <button type="button" id="clear">Start blank</button>
+    </p>
+  </header>
+
+  <main>
+    <section id="inputs" aria-label="Your situation">
+      <fieldset>
+        <legend>The outage</legend>
+        <div class="row">
+          <label>Power goes out at <input type="datetime-local" id="start"></label>
+          <button type="button" id="now">Now</button>
+        </div>
+        <div class="row">
+          <label>Plan for (hours) <input type="number" id="outageHours" min="0.25" max="134" step="any"></label>
+          <label>Travel to powered place (hours) <input type="number" id="travelHours" min="0" max="48" step="any"></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Devices</legend>
+        <p class="hint">Use the watts on the label, or volts × amps. List extras in the order you’d want to keep them.</p>
+        <div id="devices"></div>
+        <label class="add">Add a device <select id="addDevice"></select></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Batteries</legend>
+        <p class="hint">Use the capacity printed on the battery. Losses are taken off for you.</p>
+        <div id="batteries"></div>
+        <button type="button" id="addBattery">Add a battery</button>
+      </fieldset>
+
+      <details>
+        <summary>How long will an oxygen cylinder last?</summary>
+        <div class="row">
+          <label>Size <select id="cylSize"></select></label>
+          <label>Gauge (psi) <input type="number" id="cylPsi" min="0" value="2000"></label>
+          <label>Flow (L/min) <input type="number" id="cylFlow" min="0" step="any" value="2"></label>
+        </div>
+        <p id="cylOut" aria-live="polite"></p>
+      </details>
+
+      <label class="block">People to call, and where you’ll go
+        <textarea id="contacts" rows="4" placeholder="Neighbour, equipment supplier, utility, clinic, nearest powered shelter"></textarea>
+      </label>
+    </section>
+
+    <section id="results" aria-label="Your plan">
+      <div id="answer"></div>
+      <button type="button" id="print">Print this plan</button>
+      <aside>
+        <h2>Always</h2>
+        <ul>
+          <li>If someone is struggling to breathe, call your emergency number. Don’t wait for the leave-by time.</li>
+          <li>Keep one phone charged for emergency calls. Top it up in short bursts or from a car.</li>
+          <li>Run a generator outdoors only, at least 20 feet (6 m) from doors, windows and vents.</li>
+          <li>Keep oxygen away from candles, stoves and cigarettes.</li>
+          <li>Ask your equipment supplier before changing any setting to save power.</li>
+        </ul>
+        <p class="hint">An estimate, not medical advice. Check it before you need it: with the mains still on and someone with you, run on the battery for an hour and see how far it falls.</p>
+      </aside>
+    </section>
+  </main>
+
+  <script src="engine.js"></script>
+  <script src="presets.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
