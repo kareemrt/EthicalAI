@@ -103,14 +103,15 @@
   function verdict(p, start) {
     const at = (hours) => clock(new Date(+start + hours * HOUR));
     const leaveAt = new Date(+start + p.leaveIn * HOUR);
-    if (p.covered) {
+    // Covered only holds for the planned outage; past that, the clock decides.
+    const overran = new Date() >= Math.max(leaveAt, +start + state.outageHours * HOUR);
+    if (p.covered && !overran) {
       return h("div", { className: "verdict good" },
         h("p", { className: "tag", textContent: "✓ Covered" }),
         h("p", { className: "hero", textContent: "You can stay put" }),
-        h("p", { textContent: `Your backup covers the ${duration(state.outageHours)} you planned for. If power still isn’t back, leave by ${
-          p.capped ? "the end of the week" : at(p.leaveIn)}.` }));
+        h("p", { textContent: `Your backup covers the ${duration(state.outageHours)} you planned for. ${p.capped ? "" : `If it looks like lasting longer, leave by ${at(p.leaveIn)}.`}` }));
     }
-    const late = leaveAt <= new Date() || p.leaveIn === 0;
+    const late = overran || leaveAt <= new Date() || p.leaveIn === 0;
     return h("div", { className: "verdict bad" },
       h("p", { className: "tag", textContent: "⚠ Not covered" }),
       h("p", { className: "hero", textContent: late ? "Leave now" : `Leave by ${clock(leaveAt)}` }),
