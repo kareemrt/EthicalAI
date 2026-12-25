@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breathable"
+version = "0.1.0"
+description = "Decide which rooms get the air cleaners when wildfire smoke arrives"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+breathable = "breathable.cli:main"
+
+[tool.setuptools]
+packages = ["breathable"]

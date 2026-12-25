@@ -1,0 +1,17 @@
+room,people,hours,area_m2,height_m,air,weight,ratio
+Nursery,18,7,48,2.7,windows,2,
+Reception class,26,6,58,2.7,windows,2,
+Year 1,28,6,56,2.7,windows,,
+Year 2,29,6,56,2.7,windows,,
+Year 3,30,6,60,2.7,aircon,,
+Year 4,30,6,60,2.7,aircon,,
+Year 5,31,6,62,2.7,aircon,,
+Year 6,31,6,62,2.7,aircon,,
+Portable classroom,24,6,52,2.5,windows,,0.8
+Special needs room,9,6,30,2.7,windows,2,
+Nurse's room,3,6,14,2.7,windows,2,
+Library,20,3,90,3.0,aircon,,
+Dining hall,110,1,180,4.0,windows,,
+Gym,45,4,300,6.0,windows,,
+Staff room,10,2,35,2.7,windows,,
+Front office,4,8,24,2.7,aircon,,
