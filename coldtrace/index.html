@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coldtrace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Coldtrace</h1>
+  <p>The fridge went wrong. Which vaccines were harmed?</p>
+</header>
+
+<main>
+  <section class="bar no-print" aria-label="Files">
+    <label class="button primary">Open fridge log<input type="file" id="log-file" accept=".csv,.txt,.tsv"></label>
+    <label class="button">Open stock list<input type="file" id="stock-file" accept=".csv,.txt,.tsv"></label>
+    <button id="save">Save stock list</button>
+    <button id="print">Print</button>
+    <button id="demo">Show example</button>
+  </section>
+  <p id="message" role="status"></p>
+
+  <section id="results" hidden>
+    <div id="tiles"></div>
+
+    <h2>What to do</h2>
+    <div class="scroll"><table id="batches">
+      <thead><tr><th>Action</th><th>Vaccine</th><th class="num">Doses</th><th>Why</th><th>Heat life used</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <p class="note"><strong>Always check the vial.</strong> The VVM on the vial and your supervisor overrule this page. It only knows the readings it was given.</p>
+
+    <h2>What the fridge did</h2>
+    <p id="fridge"></p>
+    <figure id="chart"></figure>
+
+    <h2>If the power goes off now</h2>
+    <p>Estimated time until the first batch reaches its VVM discard point, if the vaccines sit at
+      <label><input type="number" id="ambient" value="32" min="9" max="50"> °C</label>:
+      <strong id="outlook"></strong></p>
+  </section>
+
+  <section class="no-print">
+    <h2>Stock in this fridge</h2>
+    <div class="scroll"><table id="stock">
+      <thead><tr><th>Vaccine</th><th>Doses</th><th>VVM type</th><th>If frozen</th><th>Arrived</th><th>Heat life used on arrival, %</th><th>Expires</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <button id="add">Add a batch</button>
+    <p class="note">Saved only in this browser. Nothing is sent anywhere.</p>
+  </section>
+</main>
+
+<script src="engine.js"></script>
+<script src="demo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
