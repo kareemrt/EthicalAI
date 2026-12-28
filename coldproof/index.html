@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Blocks every network request, so a log cannot leave this page. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; form-action 'none'">
+<title>Coldproof: heat-law evidence from a thermometer log</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Coldproof</h1>
+    <p>Is your apartment colder than the law allows? Turn a thermometer’s log into evidence, and find out when an inspector should come.</p>
+  </header>
+
+  <form id="form" class="noprint">
+    <label>Where you live <select id="place"></select></label>
+    <label>Allow for thermometer error
+      <select id="margin"><option value="0.5">±0.5°F</option><option value="1" selected>±1°F (most home sensors)</option><option value="2">±2°F</option></select>
+    </label>
+    <label>Indoor log (CSV) <input id="indoor" type="file" accept=".csv,.txt,text/csv"></label>
+    <label id="outdoorField">Outdoor temperatures (CSV) <input id="outdoor" type="file" accept=".csv,.txt,text/csv"></label>
+    <p id="measure" class="hint"></p>
+    <p class="hint"><button type="button" id="demo">Try it with made-up data</button> Your files stay on this device. The page cannot send them anywhere.</p>
+  </form>
+
+  <p id="message" role="status"></p>
+
+  <section id="result" hidden>
+    <p id="demoNote" class="note" hidden>This is made-up demo data, not a real apartment.</p>
+    <h2 id="verdict"></h2>
+    <p id="context"></p>
+    <ul id="notes" class="note"></ul>
+
+    <h3>When to ask for an inspection</h3>
+    <p id="inspect"></p>
+
+    <h3>Every hour of the log</h3>
+    <div id="legend" class="legend"></div>
+    <div id="chart"></div>
+    <div id="tip" hidden></div>
+
+    <h3>Periods below the legal limit</h3>
+    <div class="scroll"><table>
+      <thead><tr><th>Started</th><th>Ended</th><th>Hours</th><th>Lowest</th></tr></thead>
+      <tbody id="episodes"></tbody>
+    </table></div>
+
+    <div id="letterBox">
+      <h3>Letter to your landlord</h3>
+      <div class="fields noprint">
+        <label>Your name <input id="name" autocomplete="name"></label>
+        <label>Address and apartment <input id="address" autocomplete="street-address"></label>
+      </div>
+      <pre id="letter"></pre>
+    </div>
+    <p class="noprint"><button type="button" id="copy">Copy letter</button> <button type="button" id="print">Print or save as PDF</button></p>
+  </section>
+
+  <footer>
+    <p id="rule"></p>
+    <p>Coldproof organises your evidence. It is not legal advice, and an inspector or judge decides what counts as a violation. If you have no heat, never use an oven or stove to warm a room: it can cause carbon monoxide poisoning.</p>
+  </footer>
+</main>
+<script src="rules.js"></script>
+<script src="core.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
