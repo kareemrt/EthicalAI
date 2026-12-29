@@ -1,0 +1,21 @@
+name,address,lat,lon,seats,wheelchairs,load_min,first,note
+Rosa Lindqvist,4 Church Row,45.0312,7.0105,1,0,5,no,Walks with a frame
+The Okafor family,18 Mill Rise,45.0335,7.0162,4,0,8,no,Two children under five
+Mr Hale,2 Weir Cottages,45.0291,7.0038,0,1,12,yes,Home oxygen. Bring the spare cylinder
+Ines and Paulo,31 Station Road,45.0268,7.0121,2,0,5,no,
+Greta Moss,9 Top Lane,45.0350,7.0251,1,0,8,no,Hard of hearing. Knock on the window
+The Tran household,22 Orchard Way,45.0302,7.0290,2,1,12,no,Powered chair needs a ramp
+Sam Whitlock,5 Ferry Street,45.0221,7.0064,1,0,5,no,
+Mrs Adeyemi,14C Quay Court,45.0199,7.0142,1,0,10,no,Second floor and no lift
+Birch Lane group home,40 Birch Lane,45.0244,7.0227,2,2,15,no,Two staff travel with residents
+Lena Kowalski,7 Beacon Road,45.0283,7.0344,1,0,5,no,Guide dog travels too
+The Farouk family,63 Orchard Way,45.0215,7.0301,3,0,6,no,
+Old Mill flat 2,Flat 2 Old Mill,45.0174,7.0236,2,0,6,no,
+Old Mill flat 5,Flat 5 Old Mill,45.0176,7.0240,0,1,12,no,Manual chair
+Joan Peake,27 Top Lane,45.0378,7.0180,1,0,8,no,Dementia. Ask for her daughter first
+Ravi Menon,11 Weir Road,45.0362,7.0070,0,1,10,no,
+The Sorensen farm,Sorensen Farm Track,45.0431,7.0322,3,0,6,no,Long gravel track
+Hill Road 14,14 Hill Road,45.0405,7.0248,2,0,5,no,
+Mr and Mrs Duarte,3 Low Street,45.0153,7.0089,2,0,8,no,
+Kit Barlow,88 Beacon Road,45.0259,7.0410,1,0,5,no,
+Nurse Amara's patient,52 Beacon Road,45.0236,7.0372,0,1,15,yes,Cannot sit up for long

@@ -1,0 +1,5 @@
+name,lat,lon,seats,wheelchairs,ready,note
+Dana (hatchback),45.0305,7.0198,4,0,14:00,
+Luis (minivan),45.0190,7.0105,6,0,14:10,
+Community van,45.0055,7.0205,3,2,14:20,Ramp at the rear
+Priya (saloon),45.0265,7.0330,4,0,14:00,
