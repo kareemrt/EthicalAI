@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The browser itself blocks every network request, so results cannot leave this page. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; form-action 'none'; base-uri 'none'">
+<title>firstdraw: which school taps to fix first</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>firstdraw</h1>
+  <p>Turn school lead test results into an ordered list of taps to fix. Nothing you enter leaves this page.</p>
+</header>
+
+<main>
+  <section class="controls" aria-label="Your results">
+    <label class="button">Open CSV<input type="file" id="file" accept=".csv,text/csv"></label>
+    <button id="sample">Load example</button>
+    <button id="blank">Start blank</button>
+    <label>Lead limit
+      <select id="limit">
+        <option value="1">1 ppb (pediatricians' goal)</option>
+        <option value="5" selected>5 ppb (New York schools)</option>
+        <option value="10">10 ppb</option>
+        <option value="15">15 ppb</option>
+      </select>
+    </label>
+    <button id="print">Print plan</button>
+    <details>
+      <summary>Edit results</summary>
+      <label for="csv">One row per visit to a tap. List untested taps too, with the results left blank.</label>
+      <textarea id="csv" rows="12" spellcheck="false" wrap="off"></textarea>
+    </details>
+  </section>
+
+  <div id="errors" role="alert"></div>
+  <div id="report" aria-live="polite"></div>
+</main>
+
+<footer>Follows EPA's voluntary 3Ts guidance. Your state may set a different limit or required steps. A plan is not a certificate that water is safe.</footer>
+<div id="tip" hidden></div>
+<script src="core.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
