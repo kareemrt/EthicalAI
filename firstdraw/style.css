@@ -93,4 +93,7 @@ pre { padding: 16px 20px; font: inherit; white-space: pre-wrap; background: var(
   :root { color-scheme: light; }
   .controls, .letter, #tip { display: none; }
   svg { min-width: 0; }
+  .badge i, .key { print-color-adjust: exact; }
+  h2, .legend { break-after: avoid; }
+  .scroll { overflow: visible; }
 }
