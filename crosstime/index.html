@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'">
+<title>crosstime</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>crosstime</h1>
+  <p>Does this walk signal give everyone enough time to cross?</p>
+</header>
+
+<main>
+<form id="form" autocomplete="off">
+  <section>
+    <h2>1. Time the signal</h2>
+    <p>Stay on the sidewalk and watch. Don't time it while you cross.</p>
+    <button type="button" id="tap" aria-describedby="hint">Start: tap when WALK appears</button>
+    <p id="hint" role="status">You'll tap four times. Or type the seconds below.</p>
+    <div class="fields">
+      <label>WALK shows <span><input id="walk" type="number" inputmode="decimal" min="1" step="any"> seconds</span></label>
+      <label>Hand flashes <span><input id="flash" type="number" inputmode="decimal" min="0" step="any"> seconds</span></label>
+      <label>Steady hand until cross traffic gets green <span><input id="buffer" type="number" inputmode="decimal" min="0" step="any" placeholder="?"> seconds</span></label>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Measure the road</h2>
+    <p>Curb to curb, along the crosswalk. The measuring tool in an online map is safest.</p>
+    <div class="fields">
+      <label>Road width <span><input id="width" type="number" inputmode="decimal" min="0" step="any"> <b data-unit>ft</b></span></label>
+      <label>Button or waiting spot to curb <span><input id="setback" type="number" inputmode="decimal" min="0" step="any"> <b data-unit>ft</b></span></label>
+      <label>Units <select id="units"><option value="ft">Feet</option><option value="m">Metres</option></select></label>
+    </div>
+    <p class="note">If there's an island with its own signal and button, check each half separately.</p>
+  </section>
+
+  <section>
+    <h2>3. Add details <small>optional</small></h2>
+    <div class="fields">
+      <label>Crossing name <input id="name" maxlength="120"></label>
+      <label><span>Your own pace: time to walk <span data-pace>20 ft</span></span> <span><input id="pace" type="number" inputmode="decimal" min="0" step="any"> seconds</span></label>
+    </div>
+    <button type="button" id="clear" class="plain">Clear everything</button>
+  </section>
+</form>
+
+<div id="errors" role="alert"></div>
+
+<article id="report" hidden>
+  <p id="example" class="note">This is an invented example. Time a signal or type over it to check your own.</p>
+  <h2 id="headline"></h2>
+  <p id="summary"></p>
+
+  <section>
+    <h3>Who makes it across</h3>
+    <fieldset id="when">
+      <legend>They start walking</legend>
+      <label><input type="radio" name="when" value="early" checked> as WALK appears</label>
+      <label><input type="radio" name="when" value="late"> as WALK ends</label>
+    </fieldset>
+    <div id="chart"></div>
+    <p class="note">Speeds are averages, so many people in each group are slower. This shows who is still in the road, not who gets hit.</p>
+  </section>
+
+  <section>
+    <h3>Against the US guidance</h3>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">Check</th><th scope="col">Needs</th><th scope="col">Has</th><th scope="col">Result</th></tr></thead>
+      <tbody id="checks"></tbody>
+    </table></div>
+    <p class="note">MUTCD 11th edition, Section 4I.06. The steady hand minimum is a requirement. The rest is guidance.</p>
+  </section>
+
+  <section>
+    <h3>Ask for more time</h3>
+    <label>Enough time for <select id="target"></select></label>
+    <p id="ask"></p>
+    <pre id="letter" tabindex="0" aria-label="Draft letter"></pre>
+    <p class="actions"><button type="button" id="copy">Copy letter</button> <button type="button" id="print" class="plain">Print</button></p>
+  </section>
+</article>
+</main>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
