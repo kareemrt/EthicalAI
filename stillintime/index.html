@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The browser itself blocks this page from sending anything anywhere. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; form-action 'none'; base-uri 'none'">
+<title>Still in Time: measles contact call list</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Still in Time</h1>
+  <p>Who to call first after a measles exposure, while treatment can still work.</p>
+  <nav>
+    <label class="button primary">Open contact list<input type="file" id="file" accept=".csv,text/csv"></label>
+    <button id="demo">Show example</button>
+    <button id="template">Blank list</button>
+    <button id="save" disabled>Save plan</button>
+    <button id="print" disabled>Print</button>
+  </nav>
+</header>
+
+<form id="settings" aria-label="Settings">
+  <label>Time now <input type="datetime-local" id="now" required></label>
+  <label>People calling <input type="number" id="callers" min="1" max="500" value="2" required></label>
+  <label>Minutes per call <input type="number" id="minutes" min="1" max="240" value="20" required></label>
+  <label>Hours from call to dose <input type="number" id="lead" min="0" max="72" step="0.5" value="2" required></label>
+  <label>Open from <input type="time" id="open" value="09:00" required></label>
+  <label>until <input type="time" id="close" value="17:00" required></label>
+  <fieldset id="weekdays"><legend>Open on</legend></fieldset>
+  <label>Also closed <input type="text" id="closed" placeholder="2027-01-18" title="Holidays, separated by spaces"></label>
+  <label>Rash began <input type="date" id="rash"></label>
+</form>
+
+<main>
+  <p id="stale" role="status"></p>
+  <section id="summary" aria-live="polite">
+    <p class="empty">Open a contact list, or show the example. The list stays on this computer.</p>
+  </section>
+  <section id="problems" hidden></section>
+  <section id="calls" hidden></section>
+  <section id="rest" hidden></section>
+</main>
+
+<footer>
+  Supports trained staff working under local health department orders. It does not replace clinical judgement.
+  Rules: CDC guidance, checked January 2027.
+</footer>
+
+<script src="src/rules.js"></script>
+<script src="src/queue.js"></script>
+<script src="src/roster.js"></script>
+<script src="src/demo.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
