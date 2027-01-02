@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Blocks the page from sending anything anywhere. -->
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'none'; form-action 'none'; frame-src 'none'">
+  <meta name="color-scheme" content="light dark">
+  <title>Stay Covered</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Stay Covered</h1>
+      <p>Medicaid now asks many adults to show 80 hours of work or other activity a month. Most people already qualify, often without counting hours. Find the simplest way to prove it.</p>
+    </div>
+    <div class="actions">
+      <button id="example">Show example</button>
+      <button id="open">Open saved</button>
+      <button id="save">Save a copy</button>
+      <button id="clear">Clear</button>
+      <input id="file" type="file" accept=".json" hidden>
+    </div>
+  </header>
+
+  <main>
+    <form id="form" autocomplete="off">
+      <section>
+        <h2>1. Your situation</h2>
+        <div class="row">
+          <label>State <select id="state"></select></label>
+          <label>I am <select id="kind"><option value="renew">already on Medicaid</option><option value="apply">applying for Medicaid</option></select></label>
+        </div>
+        <p id="state-note" class="note" hidden></p>
+        <div class="row">
+          <label id="since-field">Approved or last renewed in <select id="since"></select></label>
+          <label><span id="month-label">Renewal due in</span> <select id="month"></select></label>
+        </div>
+        <div class="row">
+          <label>Months you must show <select id="needed"></select><small>Your letter says how many. If you have no letter, leave it at 1.</small></label>
+          <label>Date on a warning letter, if you got one <input id="notice" type="date"><small>A letter saying they could not confirm you meet the rule.</small></label>
+        </div>
+        <p id="range-error" class="note warn" role="alert" hidden></p>
+      </section>
+
+      <section>
+        <h2>2. Does the rule apply to you?</h2>
+        <p>Tick anything that is true now. One is enough.</p>
+        <div id="exclusions"></div>
+      </section>
+
+      <section>
+        <h2>3. Your months</h2>
+        <p>Fill in what you know. Work includes gig jobs, unpaid trial shifts, internships, and work done for rent or meals.</p>
+        <p>Household income means taxable income for everyone in your tax household: pay before tax, tips, self-employment profit, unemployment benefits. Leave out SSI, SNAP and child support.</p>
+        <label class="check"><input id="seasonal" type="checkbox"><span>My work is seasonal, like farm work or holiday retail<small>Your income can then be averaged over 6 months.</small></span></label>
+        <div id="earlier"></div>
+        <div id="months"></div>
+      </section>
+    </form>
+
+    <aside id="answer" aria-live="polite"></aside>
+  </main>
+
+  <footer>
+    <p>Not legal advice, and not a government site. Follows federal rules as of <span id="as-of"></span>. Your state's letter comes first. Nothing you type leaves this page.</p>
+  </footer>
+
+  <script src="src/rules.js"></script>
+  <script src="src/plan.js"></script>
+  <script src="src/states.js"></script>
+  <script src="src/demo.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
